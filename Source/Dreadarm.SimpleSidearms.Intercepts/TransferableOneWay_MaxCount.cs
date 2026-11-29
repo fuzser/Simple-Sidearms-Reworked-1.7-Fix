@@ -3,7 +3,7 @@ using RimWorld;
 
 namespace Dreadarm.SimpleSidearms.Intercepts;
 
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(TransferableOneWay), nameof(TransferableOneWay.MaxCount), MethodType.Getter)]
 public static class TransferableOneWay_MaxCount
 {
 	[HarmonyPostfix]

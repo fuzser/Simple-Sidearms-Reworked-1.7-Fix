@@ -6,7 +6,7 @@ using Verse;
 
 namespace Dreadarm.SimpleSidearms.Intercepts;
 
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(Pawn_DraftController), nameof(Pawn_DraftController.Drafted), MethodType.Setter)]
 public static class Pawn_DraftController_Drafted_Setter_Postfix
 {
 	[HarmonyPrefix]

@@ -9,7 +9,7 @@ using Verse;
 
 namespace Dreadarm.SimpleSidearms.Intercepts;
 
-[HarmonyPatch(/*Could not decode attribute arguments.*/)]
+[HarmonyPatch(typeof(Pawn_InventoryTracker), nameof(Pawn_InventoryTracker.FirstUnloadableThing), MethodType.Getter)]
 internal static class InventoryUnloadPatch
 {
 	[HarmonyTranspiler]

@@ -4,6 +4,8 @@ An independent RimWorld 1.7 compatibility fix by WorldLeader for **Simple Sidear
 
 ## Fix
 
+The RimWorld 1.7 build restores the inventory-unload, draft-state, and caravan-transfer Harmony patch targets lost during source reconstruction, preventing the mod from failing during startup.
+
 Automatic dropped-weapon retrieval now applies the same per-weapon-limit exemption to every remembered missing sidearm that the upstream implementation already applies to remembered primary choices. This fixes the case where the primary weapon is recovered but remembered secondary weapons never receive a retrieval job.
 
 Total slot or weight limits, physical carrying capacity, equip restrictions, reachability, forbidden and reservation checks, fire, incapacitation, and the combat/out-of-combat settings continue to apply.
@@ -29,6 +31,8 @@ Existing remembered loadouts are retained, but back up saves before switching ed
 这是 WorldLeader 为 Dreadarm 重制的 **Simple Sidearms - Reworked** 制作的独立 RimWorld 1.7 兼容性修复；原始 **Simple Sidearms** 由 PeteTimesSix 制作。
 
 ## 修复内容
+
+RimWorld 1.7 构建恢复了源码重建时丢失的物品卸载、征召状态和商队转移 Harmony 补丁目标，防止模组在启动期间加载失败。
 
 自动找回掉落武器时，现在会让每一件已记忆且遗失的副武器享有与上游已记忆主武器选择相同的“单件武器限制”豁免。此修复解决了主武器能够找回，但已记忆的副武器始终不会获得找回任务的问题。
 

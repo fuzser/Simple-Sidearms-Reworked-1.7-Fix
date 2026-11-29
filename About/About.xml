@@ -3,7 +3,7 @@
   <name>Simple Sidearms - Reworked - 1.7 Fix (Continued) — Original by PeteTimesSix; Reworked by Dreadarm</name>
   <author>WorldLeader</author>
   <packageId>worldleader.simplesidearmsreworked</packageId>
-  <modVersion>1.6.1-fix.1</modVersion>
+  <modVersion>1.6.1-fix.2</modVersion>
   <url>https://github.com/fuzser/Simple-Sidearms-Reworked-1.7-Fix</url>
   <supportedVersions>
     <li>1.7</li>
@@ -27,6 +27,7 @@
 Simple Sidearms - Reworked lets pawns carry additional ranged weapons, melee sidearms, and work tools, switch between them, and retrieve remembered weapons.
 
 Fix in this edition:
+- Restored the inventory-unload, draft-state, and caravan-transfer Harmony patch targets lost during source reconstruction. This prevents the mod from failing during startup on RimWorld 1.7.
 - Automatic dropped-weapon retrieval now gives every remembered missing sidearm the same per-weapon-limit exemption already used for remembered primary choices. This prevents a secondary weapon from staying visibly remembered while only the primary weapon receives a retrieval job.
 - Retrieval still respects the total weapon slot or weight limits, the pawn's physical carrying capacity, weapon ownership and equip restrictions, reachability, forbidden status, reservation, fire, incapacitation, and the configured combat/out-of-combat retrieval toggles.
 
@@ -48,6 +49,7 @@ Credits and licensing:
 Simple Sidearms - Reworked 允许角色携带额外的远程武器、近战副武器和工作工具，在它们之间切换，并找回已记忆的武器。
 
 本版本修复：
+- 恢复了源码重建时丢失的物品卸载、征召状态和商队转移 Harmony 补丁目标。这可防止模组在 RimWorld 1.7 启动期间加载失败。
 - 自动找回掉落武器时，现在会让每一件已记忆且遗失的副武器享有与已记忆主武器选择相同的“单件武器限制”豁免。这可避免副武器仍显示为已记忆，却始终只有主武器获得找回任务。
 - 找回仍会遵守武器总槽位或总重量限制、角色实际负重、武器所有权和装备限制、可达性、禁用状态、预留状态、燃烧状态、角色行动能力，以及战斗内/战斗外找回开关。
 
