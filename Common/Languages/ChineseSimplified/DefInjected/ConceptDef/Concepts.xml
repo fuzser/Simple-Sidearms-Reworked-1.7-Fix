@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Concept_SimpleSidearmsBasic.label>SS: 副武器</Concept_SimpleSidearmsBasic.label>
+  <Concept_SimpleSidearmsBasic.helpText>Simple Sidearms\n\n要将武器装备为副武器，右键点击武器并选择“装备……（作为副武器）”选项。\n\n默认情况下，殖民者会使用自己最擅长或最感兴趣的武器类型。使用远程武器的角色在近身战斗时还会切换到近战武器。这些行为可以在 Mod 设置中更改。</Concept_SimpleSidearmsBasic.helpText>
+
+  <Concept_SidearmsDropping.label>SS: 丢下副武器</Concept_SidearmsDropping.label>
+  <Concept_SidearmsDropping.helpText>灰色背景的副武器目前在殖民者的物品栏中，可以使用。右键点击可丢下。</Concept_SidearmsDropping.helpText>
+
+  <Concept_SidearmsMissing.label>SS: 遗失副武器</Concept_SidearmsMissing.label>
+  <Concept_SidearmsMissing.helpText>深紫色背景的副武器目前不在殖民者的装备中。只要能找到，他们会尽早补上。右键点击可忘记该副武器。</Concept_SidearmsMissing.helpText>
+
+  <Concept_SimpleSidearmsPreference.label>SS: 武器偏好</Concept_SimpleSidearmsPreference.label>
+  <Concept_SimpleSidearmsPreference.helpText>可以为每个殖民者单独设置副武器的使用方式。选项有：\n使用远程武器\n使用殖民者感兴趣或擅长的武器\n使用近战武器</Concept_SimpleSidearmsPreference.helpText>
+
+  <Concept_SimpleSidearmsAdvancedRanged.label>SS: 高级控制（远程）</Concept_SimpleSidearmsAdvancedRanged.label>
+  <Concept_SimpleSidearmsAdvancedRanged.helpText>左键点击携带的远程武器，将其设为默认远程武器。如果殖民者的武器偏好设为远程（或设为技能且该殖民者更擅长远程武器），殖民者在非战斗状态下会装备这件武器。打猎时也会使用它。\n\n再次点击默认远程武器，可无视射程和DPS强制使用它。\n\n右键点击可取消强制使用或默认状态。</Concept_SimpleSidearmsAdvancedRanged.helpText>
+
+  <Concept_SimpleSidearmsAdvancedMelee.label>SS: 高级控制（近战）</Concept_SimpleSidearmsAdvancedMelee.label>
+  <Concept_SimpleSidearmsAdvancedMelee.helpText>左键点击携带的近战武器，将其设为首选近战武器。在启用自动化时，如果武器偏好设为近战（或设为技能且该殖民者更擅长近战武器），或被迫进行近身战斗，殖民者会使用这件武器。\n\n再次点击首选近战武器，可始终强制使用它。\n\n右键点击可取消强制使用或首选设置。</Concept_SimpleSidearmsAdvancedMelee.helpText>
+
+  <Concept_SimpleSidearmsAdvancedDrafted.label>SS: 高级控制（征召）</Concept_SimpleSidearmsAdvancedDrafted.label>
+  <Concept_SimpleSidearmsAdvancedDrafted.helpText>征召状态下左键点击携带的武器，可强制使用它直到战斗结束。\n\n注意，大多数副武器装备的更改都要求角色处于未征召状态。</Concept_SimpleSidearmsAdvancedDrafted.helpText>
+
+  <Concept_SimpleSidearmsLosingWeapons.label>SS: 丢失武器</Concept_SimpleSidearmsLosingWeapons.label>
+  <Concept_SimpleSidearmsLosingWeapons.helpText>根据设置，Simple Sidearms 可能会让殖民者在多种情况下掉落武器（默认为遭受近战攻击时）。别担心，战斗结束后殖民者会找回他们的武器。\n\n这是一个可自定义的功能，请查看 Mod 设置对话框了解详情。</Concept_SimpleSidearmsLosingWeapons.helpText>
+
+</LanguageData>

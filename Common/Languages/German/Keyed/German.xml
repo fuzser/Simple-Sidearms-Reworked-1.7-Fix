@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<FirstTimeSettingsWarning>Simple Sidearms zum ersten Mal gestartet?
+
+Dieses Symbol zeigt an, dass die Einstellungen der Mod noch nicht konfiguriert wurden. Es verschwindet, sobald das Einstellungsmenü zum ersten Mal geöffnet wurde.
+
+Klicke hier, um jetzt zu den Einstellungen zu gehen.</FirstTimeSettingsWarning>
+
+<ActiveTab_desc></ActiveTab_desc>
+<ActiveTab_title>Einstellungsreiter</ActiveTab_title>
+<ToolAutoSwitch_desc>Sollen Spielfiguren für ihre aktuelle Arbeit automatisch zu Werkzeugen oder Waffen mit passenden Werteboni wechseln?</ToolAutoSwitch_desc>
+<ToolAutoSwitch_title>Automatischer Werkzeugwechsel</ToolAutoSwitch_title>
+<OptimalMelee_desc>Sollen Spielfiguren automatisch zu einer Nahkampfwaffe mit höherem Schaden pro Sekunde wechseln?</OptimalMelee_desc>
+<OptimalMelee_title>Beste Nahkampfwaffe nutzen</OptimalMelee_title>
+<CQCAutoSwitch_desc>Sollen Spielfiguren zu ihren Nahkampf-Seitenwaffen wechseln, wenn sie im Nahkampf angegriffen werden?</CQCAutoSwitch_desc>
+<CQCAutoSwitch_title>Automatischer Nahkampfwechsel</CQCAutoSwitch_title>
+<CQCTargetOnly_desc>Sollen Spielfiguren nur auf Angriffe ihres aktuellen Ziels reagieren?</CQCTargetOnly_desc>
+<CQCTargetOnly_title>Nur bei Angriffen des Ziels wechseln</CQCTargetOnly_title>
+
+<DropMode_desc>In welchen Situationen können Spielfiguren beim Waffenwechsel patzen und ihre Waffe fallen lassen, statt sie ins Inventar zu stecken?</DropMode_desc>
+<DropMode_title>Kriterien für verpatzte Waffenwechsel</DropMode_title>
+<FumbleRecoveryChance_title>Chance, einen verpatzten Waffenwechsel zu vermeiden</FumbleRecoveryChance_title>
+<FumbleRecoveryChance_hint>Vertikale Achse: Chance, das Verpatzen zu vermeiden
+Horizontale Achse: Nahkampf- oder Fernkampf-Fertigkeit (der höhere Wert)</FumbleRecoveryChance_hint>
+<SS_CurveAddPoint>Punkt bei [{0} - {1}] hinzufügen</SS_CurveAddPoint>
+<SS_CurveMovePoint>Punkt von [{0} - {1}] nach [{2} - {3}] verschieben</SS_CurveMovePoint>
+<SS_CurveRemovePoint>Punkt bei [{0} - {1}] entfernen</SS_CurveRemovePoint>
+
+<ReEquipOutOfCombat_desc>Rüstet eine fallen gelassene Waffe nach dem Kampf automatisch wieder aus, sobald keine unmittelbare Gefahr mehr besteht.</ReEquipOutOfCombat_desc>
+<ReEquipOutOfCombat_title>Fallen gelassene Waffen wieder ausrüsten</ReEquipOutOfCombat_title>
+<ReEquipBest_desc>Beim automatischen Wiederausrüsten wird die beste verfügbare Waffe gesucht (statt der nächstgelegenen).</ReEquipBest_desc>
+<ReEquipBest_title>Beste verfügbare Waffe ausrüsten</ReEquipBest_title>
+<ReEquipInCombat_desc>Rüstet Waffen auch während eines Kampfes automatisch wieder aus, solange die Spielfigur nicht aktiv kämpft.</ReEquipInCombat_desc>
+<ReEquipInCombat_title>Im Kampf wieder ausrüsten</ReEquipInCombat_title>
+
+<SkipDangerousWeapons_desc>Rüstet gefährliche Waffen (Molotowcocktails, Splitterhandgranaten, Raketenwerfer usw.) nicht automatisch aus.</SkipDangerousWeapons_desc>
+<SkipDangerousWeapons_title>Gefährliche Waffen überspringen</SkipDangerousWeapons_title>
+<SkipEMPWeapons_desc>Rüstet EMP-Waffen nicht automatisch aus, auch nicht bei der Waffenwahl außerhalb des Kampfes (im Kampf rüsten Spielfiguren EMP-Waffen nur gegen Mechanoiden automatisch aus).</SkipEMPWeapons_desc>
+<SkipEMPWeapons_title>EMP-Waffen überspringen</SkipEMPWeapons_title>
+
+<PreserveInventoryInCaravans_desc>Behält Seitenwaffen bei der Rückkehr von Karawanen im richtigen Inventar. (Experimentell, umgesetzt von XT-0xFF)</PreserveInventoryInCaravans_desc>
+<PreserveInventoryInCaravans_title>Seitenwaffen in Karawanen behalten</PreserveInventoryInCaravans_title>
+
+<HideSidearmsInCaravanDialogs_desc>Blendet Seitenwaffen in Karawanendialogen aus, damit sie nicht versehentlich verkauft werden. (Experimentell, umgesetzt von XT-0xFF)</HideSidearmsInCaravanDialogs_desc>
+<HideSidearmsInCaravanDialogs_title>Seitenwaffen in Karawanendialogen ausblenden</HideSidearmsInCaravanDialogs_title>
+
+<ShowAlertsMissingSidearm_desc>Zeigt Warnungen für Kolonisten an, die sich an Seitenwaffen erinnern, die sie nicht mehr haben und für die sie keinen Ersatz finden.</ShowAlertsMissingSidearm_desc>
+<ShowAlertsMissingSidearm_title>Warnungen für fehlende Seitenwaffen</ShowAlertsMissingSidearm_title>
+
+<SidearmsPlaySounds_desc>Spielt beim Waffenwechsel Geräusche ab.</SidearmsPlaySounds_desc>
+<SidearmsPlaySounds_title>Geräusche abspielen</SidearmsPlaySounds_title>
+<ColonyMechSidearms_desc>Lässt deine Kolonie-Mechs wie Kolonisten Seitenwaffen tragen und wechseln, mit Seitenwaffen-Gedächtnis, Seitenwaffen-Symbol und automatischem Wechsel. Mechs mit eingebauter Waffe werden übersprungen, und Mechs holen nie Seitenwaffen aus dem Lager. Bereits vorhandene Mechs erhalten Seitenwaffen, nachdem der Spielstand neu geladen wurde. Beim Ausschalten bleiben getragene Waffen in ihrem Inventar.</ColonyMechSidearms_desc>
+<ColonyMechSidearms_title>Seitenwaffen für Kolonie-Mechs</ColonyMechSidearms_title>
+
+<ShowBrainscope_desc>Zeigt ein Entwickler-Symbol an, das den internen Zustand der ausgewählten Spielfiguren offenlegt.</ShowBrainscope_desc>
+<ShowBrainscope_title>Brainscope anzeigen</ShowBrainscope_title>
+
+<AllowBlockedWeaponUse_desc>Erlaubt die Nutzung von normalerweise gesperrten Waffen (etwa Personawaffen, biokodierte Waffen und durch Ideologie-Rollen eingeschränkte Waffen), siehe XKCD #1172</AllowBlockedWeaponUse_desc>
+<AllowBlockedWeaponUse_title>Gesperrte Waffen erlauben</AllowBlockedWeaponUse_title>
+
+<LimitCarryInfo_title>Immer durch die Tragekapazität der Spielfigur begrenzt</LimitCarryInfo_title>
+
+
+<LimitModeAmount_title>Begrenzung aller Seitenwaffen</LimitModeAmount_title>
+<LimitModeAmountMelee_title>Begrenzung aller Nahkampf-Seitenwaffen</LimitModeAmountMelee_title>
+<LimitModeAmountRanged_title>Begrenzung aller Fernkampf-Seitenwaffen</LimitModeAmountRanged_title>
+<LimitModeAmount_desc>Welche Beschränkungen gelten für alle Seitenwaffen zusammen?</LimitModeAmount_desc>
+<LimitModeAmountMelee_desc>Welche Beschränkungen gelten für alle Nahkampf-Seitenwaffen zusammen?</LimitModeAmountMelee_desc>
+<LimitModeAmountRanged_desc>Welche Beschränkungen gelten für alle Fernkampf-Seitenwaffen zusammen?</LimitModeAmountRanged_desc>
+<LimitModeSingle_title>Begrenzung einzelner Seitenwaffen</LimitModeSingle_title>
+<LimitModeSingleMelee_title>Begrenzung einzelner Nahkampf-Seitenwaffen</LimitModeSingleMelee_title>
+<LimitModeSingleRanged_title>Begrenzung einzelner Fernkampf-Seitenwaffen</LimitModeSingleRanged_title>
+<LimitModeSingle_desc>Welche Beschränkungen gelten für jede einzelne Seitenwaffe?</LimitModeSingle_desc>
+<LimitModeSingleMelee_desc>Welche Beschränkungen gelten für jede einzelne Nahkampf-Seitenwaffe?</LimitModeSingleMelee_desc>
+<LimitModeSingleRanged_desc>Welche Beschränkungen gelten für jede einzelne Fernkampf-Seitenwaffe?</LimitModeSingleRanged_desc>
+
+<LimitModeAmountTotal_title>Begrenzung aller Seitenwaffen</LimitModeAmountTotal_title>
+<LimitModeAmountTotal_desc>Welche Beschränkungen gelten für alle Seitenwaffen zusammen?</LimitModeAmountTotal_desc>
+
+<MaximumMassAmountAbsolute_desc>Maximale Gesamtmasse an Seitenwaffen, die eine Spielfigur tragen kann.</MaximumMassAmountAbsolute_desc>
+<MaximumMassAmountAbsolute_title>Max. Masse der Seitenwaffen</MaximumMassAmountAbsolute_title>
+<MaximumMassAmountRelative_desc>Maximale Gesamtmasse an Seitenwaffen, die eine Spielfigur tragen kann, im Verhältnis zu ihrer Tragekapazität.</MaximumMassAmountRelative_desc>
+<MaximumMassAmountRelative_title>Max. Masse der Seitenwaffen</MaximumMassAmountRelative_title>
+<MaximumMassSingleAbsolute_desc>Maximale Masse einer einzelnen Seitenwaffe, die eine Spielfigur tragen kann.</MaximumMassSingleAbsolute_desc>
+<MaximumMassSingleAbsolute_title>Max. Masse pro Seitenwaffe</MaximumMassSingleAbsolute_title>
+<MaximumMassSingleRelative_desc>Maximale Masse einer einzelnen Seitenwaffe, die eine Spielfigur tragen kann, im Verhältnis zu ihrer Tragekapazität.</MaximumMassSingleRelative_desc>
+<MaximumMassSingleRelative_title>Max. Masse pro Seitenwaffe</MaximumMassSingleRelative_title>
+<MaximumSlots_desc>Wie viele Seitenwaffen eine Spielfigur tragen kann.</MaximumSlots_desc>
+<MaximumSlots_title>Plätze</MaximumSlots_title>
+<RangedCombatAutoSwitchMaxWarmup_desc>Ab welchem Anteil der Anvisierungsdauer weigert sich eine Spielfigur, ihren Angriff für einen Wechsel zu einer Seitenwaffe zu unterbrechen?</RangedCombatAutoSwitchMaxWarmup_desc>
+<RangedCombatAutoSwitchMaxWarmup_title>Maximaler Anvisierungsanteil</RangedCombatAutoSwitchMaxWarmup_title>
+<RangedCombatAutoSwitch_desc>Sollen Spielfiguren bei Fernangriffen zu einer für die Entfernung passenden Fernkampf-Seitenwaffe wechseln?</RangedCombatAutoSwitch_desc>
+<RangedCombatAutoSwitch_title>Beste Fernkampfwaffe nutzen</RangedCombatAutoSwitch_title>
+<SeparateModes_desc>Sollen Nahkampf- und Fernkampfwaffen gemeinsame oder getrennte Beschränkungen haben?</SeparateModes_desc>
+<SeparateModes_title>Nahkampf/Fernkampf trennen</SeparateModes_title>
+<SpeedSelectionBiasMelee_desc>Neigung der Spielfiguren, Waffen mit höherer Angriffsgeschwindigkeit zu wählen.</SpeedSelectionBiasMelee_desc>
+<SpeedSelectionBiasMelee_title>Tempovorliebe (Nahkampf)</SpeedSelectionBiasMelee_title>
+<SpeedSelectionBiasRanged_desc>Neigung der Spielfiguren, Waffen mit kürzerer Aufwärmzeit zu wählen.</SpeedSelectionBiasRanged_desc>
+<SpeedSelectionBiasRanged_title>Tempovorliebe (Fernkampf)</SpeedSelectionBiasRanged_title>
+<MaximumMassAmountRelative_hint>Die Liste geht von einer normalen Tragekapazität von 35 kg aus</MaximumMassAmountRelative_hint>
+
+<SidearmSpawnChance_desc>Die Chance, dass eine Spielfigur, die mit einer Waffe erscheint, zusätzlich eine Seitenwaffe hat.</SidearmSpawnChance_desc>
+<SidearmSpawnChance_title>Chance auf Seitenwaffe</SidearmSpawnChance_title>
+<SidearmSpawnChanceDropoff_desc>Um wie viel die Chance auf eine Seitenwaffe mit jeder weiteren Seitenwaffe sinkt.</SidearmSpawnChanceDropoff_desc>
+<SidearmSpawnChanceDropoff_title>Abnahme der Chance pro Seitenwaffe</SidearmSpawnChanceDropoff_title>
+<SidearmBudgetMultiplier_desc>Wie viel eine Seitenwaffe wert sein darf, bezogen auf die Standard-Hauptwaffe.</SidearmBudgetMultiplier_desc>
+<SidearmBudgetMultiplier_title>Budget-Multiplikator für Seitenwaffen</SidearmBudgetMultiplier_title>
+<SidearmBudgetDropoff_desc>Um wie viel das Budget mit jeder weiteren Seitenwaffe sinkt.</SidearmBudgetDropoff_desc>
+<SidearmBudgetDropoff_title>Budgetabnahme pro Seitenwaffe</SidearmBudgetDropoff_title>
+<ColonistDefaultWeaponMode_desc>Die standardmäßige Waffenvorliebe für vom Spieler gesteuerte Spielfiguren.</ColonistDefaultWeaponMode_desc>
+<ColonistDefaultWeaponMode_title>Standard-Waffenmodus für Kolonisten</ColonistDefaultWeaponMode_title>
+<NPCDefaultWeaponMode_desc>Die standardmäßige Waffenvorliebe für NPC-Spielfiguren.</NPCDefaultWeaponMode_desc>
+<NPCDefaultWeaponMode_title>Standard-Waffenmodus für NPCs</NPCDefaultWeaponMode_title>
+
+<PrimaryWeaponMode_option_Ranged>Fernkampf</PrimaryWeaponMode_option_Ranged>
+<PrimaryWeaponMode_option_Melee>Nahkampf</PrimaryWeaponMode_option_Melee>
+<PrimaryWeaponMode_option_BySkill>Nach Fertigkeit</PrimaryWeaponMode_option_BySkill>
+<PrimaryWeaponMode_option_ByGenerated>Nach Hauptwaffe</PrimaryWeaponMode_option_ByGenerated>
+
+
+<LimitModeSingle_option_None>Keine Grenze</LimitModeSingle_option_None>
+<LimitModeSingle_option_RelativeWeight>Masse relativ</LimitModeSingle_option_RelativeWeight>
+<LimitModeSingle_option_AbsoluteWeight>Masse absolut</LimitModeSingle_option_AbsoluteWeight>
+<LimitModeSingle_option_Selection>Bestimmte Waffen</LimitModeSingle_option_Selection>
+
+<LimitModeAmount_option_None>Keine Grenze</LimitModeAmount_option_None>
+<LimitModeAmount_option_RelativeWeight>Masse relativ</LimitModeAmount_option_RelativeWeight>
+<LimitModeAmount_option_AbsoluteWeight>Masse absolut</LimitModeAmount_option_AbsoluteWeight>
+<LimitModeAmount_option_Slots>Plätze</LimitModeAmount_option_Slots>
+
+<ActiveTab_option_Presets>Vorlagen</ActiveTab_option_Presets>
+<ActiveTab_option_Automation>Auslöser</ActiveTab_option_Automation>
+<ActiveTab_option_Allowances>Grenzen</ActiveTab_option_Allowances>
+<ActiveTab_option_Spawning>Erscheinen</ActiveTab_option_Spawning>
+<ActiveTab_option_Misc>Diverses</ActiveTab_option_Misc>
+
+<DropMode_option_Never>Nie</DropMode_option_Never>
+<DropMode_option_InDistress>In Bedrängnis</DropMode_option_InDistress>
+<DropMode_option_InCombat>Im Kampf</DropMode_option_InCombat>
+<DropMode_option_Always>Immer</DropMode_option_Always>
+
+<Fumbled>Verpatzt!</Fumbled>
+<Fumbled_dev>Verpatzt! ({0})</Fumbled_dev>
+
+
+
+<PresetCustom_title>Benutzerdefiniert</PresetCustom_title>
+<PresetCustom_desc>Eigene Einstellungen. Wird automatisch gewählt, sobald etwas geändert wird.</PresetCustom_desc>
+<Preset0_title>Deaktiviert</Preset0_title>
+<Preset0_desc>Alle Optionen deaktiviert. Eine gute Grundlage für Konfigurationen, die nur einen kleinen Teil der Funktionen der Mod nutzen.</Preset0_desc>
+<Preset1half_title>Leicht</Preset1half_title>
+<Preset1half_desc>Erlaubt eine einzelne leichte Waffe als Seitenwaffe.</Preset1half_desc>
+<Preset1_title>Nur Ausrüstung</Preset1_title>
+<Preset1_desc>Erlaubt das Ausrüsten von Seitenwaffen, sonst nichts. Im Grunde eine praktische Inventarerweiterung.</Preset1_desc>
+<Preset2_title>Einfach</Preset2_title>
+<Preset2_desc>Eine einfache Einstellung. Spielfiguren können ein paar leichte Waffen nutzen und versuchen, sie in passenden Situationen einzusetzen.</Preset2_desc>
+<Preset3_title>Fortgeschritten</Preset3_title>
+<Preset3_desc>Spielfiguren gehen kreativer mit ihrer Waffenwahl um, bleiben aber im Rahmen dessen, was man von normalen Menschen erwarten würde, die auf einer gefährlichen Randwelt ums Überleben kämpfen.</Preset3_desc>
+<Preset4_title>Übertrieben</Preset4_title>
+<Preset4_desc>Nimm alles mit! Minigun? Nimm zwei! Speere? Ich hab eine ganze Sammlung im Rucksack!</Preset4_desc>
+<Preset5_title>Raufbold-Modus</Preset5_title>
+<Preset5_desc>Nahkampf-Seitenwaffen für alle.</Preset5_desc>
+
+
+<SidearmPickupFail_NoFreeSpace>Kein freier Platz</SidearmPickupFail_NoFreeSpace>
+<SidearmPickupFail_TooHeavyForSidearmMelee>Zu schwer für eine Nahkampf-Seitenwaffe</SidearmPickupFail_TooHeavyForSidearmMelee>
+<SidearmPickupFail_TooHeavyForSidearmRanged>Zu schwer für eine Fernkampf-Seitenwaffe</SidearmPickupFail_TooHeavyForSidearmRanged>
+<SidearmPickupFail_TooHeavyForSidearm>Zu schwer für eine Seitenwaffe</SidearmPickupFail_TooHeavyForSidearm>
+<SidearmPickupFail_SidearmsTooHeavyMelee>Nahkampfausrüstung zu schwer</SidearmPickupFail_SidearmsTooHeavyMelee>
+<SidearmPickupFail_SidearmsTooHeavyRanged>Fernkampfausrüstung zu schwer</SidearmPickupFail_SidearmsTooHeavyRanged>
+<SidearmPickupFail_SidearmsTooHeavyInTotal>Ausrüstung zu schwer</SidearmPickupFail_SidearmsTooHeavyInTotal>
+<SidearmPickupFail_NotASidearm>Keine Seitenwaffe</SidearmPickupFail_NotASidearm>
+<SidearmPickupFail_NotASidearmMelee>Keine Seitenwaffe</SidearmPickupFail_NotASidearmMelee>
+<SidearmPickupFail_NotASidearmRanged>Keine Seitenwaffe</SidearmPickupFail_NotASidearmRanged>
+<SidearmPickupFail_AllSlotsFull>Plätze voll</SidearmPickupFail_AllSlotsFull>
+<SidearmPickupFail_MeleeSlotsFull>Nahkampfplätze voll</SidearmPickupFail_MeleeSlotsFull>
+<SidearmPickupFail_RangedSlotsFull>Fernkampfplätze voll</SidearmPickupFail_RangedSlotsFull>
+<SidearmPickupFail_NotAToolForPacifist>Kein Werkzeug. {0} verweigert Gewalt.</SidearmPickupFail_NotAToolForPacifist>
+<SidearmPickupFail_NotYetBladelinkBonded>Noch nicht gebunden</SidearmPickupFail_NotYetBladelinkBonded>
+<SidearmPickupPass>Kein Problem</SidearmPickupPass>
+<AsSidearm> als Seitenwaffe</AsSidearm>
+<AsTool> als Werkzeug</AsTool>
+
+
+
+
+<ConsideredSidearms>Seitenwaffen</ConsideredSidearms>
+<NotConsideredSidearms>Keine Seitenwaffen</NotConsideredSidearms>
+
+
+
+<DrawSidearm_gizmoTitle>Seitenwaffen</DrawSidearm_gizmoTitle>
+<DrawSidearm_gizmoTooltip>Linksklick auf eine Waffe, um sie zu bevorzugen oder zu ziehen.
+Rechtsklick auf eine Waffe, um sie fallen zu lassen oder die Vorliebe zu entfernen.</DrawSidearm_gizmoTooltip>
+<SidearmPreference_Ranged>Fernkampfwaffen nutzen.</SidearmPreference_Ranged>
+<SidearmPreference_Skill>Waffen nach eigener Fertigkeit oder Hingabe nutzen.</SidearmPreference_Skill>
+<SidearmPreference_Melee>Nahkampfwaffen nutzen.</SidearmPreference_Melee>
+<DrawSidearm_gizmoTooltipRanged>Linksklick, um {0} als Standard-Fernkampfwaffe festzulegen.
+Rechtsklick, um {0} fallen zu lassen.</DrawSidearm_gizmoTooltipRanged>
+<DrawSidearm_gizmoTooltipMelee>Linksklick, um {0} als bevorzugte Nahkampfwaffe festzulegen.
+Rechtsklick, um {0} fallen zu lassen.</DrawSidearm_gizmoTooltipMelee>
+<DrawSidearm_gizmoTooltipRangedDefault>Linksklick, um die Nutzung von {0} zu erzwingen.
+Rechtsklick, um {0} nicht mehr als Standard-Fernkampfwaffe zu nutzen.</DrawSidearm_gizmoTooltipRangedDefault>
+<DrawSidearm_gizmoTooltipMeleePreferred>Linksklick, um die Nutzung von {0} zu erzwingen.
+Rechtsklick, um {0} nicht mehr als Nahkampfwaffe zu bevorzugen.</DrawSidearm_gizmoTooltipMeleePreferred>
+<DrawSidearm_gizmoTooltipForced>Rechtsklick, um die erzwungene Nutzung von {0} aufzuheben.</DrawSidearm_gizmoTooltipForced>
+<DrawSidearm_gizmoTooltipWhileDrafted>Linksklick, um die Nutzung von {0} bis zum Ende des Kampfes zu erzwingen.</DrawSidearm_gizmoTooltipWhileDrafted>
+<DrawSidearm_gizmoTooltipForcedWhileDrafted>Rechtsklick, um die erzwungene Nutzung von {0} aufzuheben.</DrawSidearm_gizmoTooltipForcedWhileDrafted>
+<DrawSidearm_gizmoTooltipMemory>Rechtsklick, um {0} zu vergessen.</DrawSidearm_gizmoTooltipMemory>
+<DrawSidearm_gizmoTooltipMemoryWhileDrafted>Im Kampfmodus nicht möglich.</DrawSidearm_gizmoTooltipMemoryWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmed>Linksklick, um waffenlosen Kampf als bevorzugte Nahkampfoption festzulegen.</DrawSidearm_gizmoTooltipUnarmed>
+<DrawSidearm_gizmoTooltipUnarmedPreferred>Linksklick, um waffenlosen Kampf zu erzwingen.
+Rechtsklick, um waffenlosen Kampf nicht mehr als Nahkampfoption zu bevorzugen.</DrawSidearm_gizmoTooltipUnarmedPreferred>
+<DrawSidearm_gizmoTooltipUnarmedForced>Rechtsklick, um den erzwungenen waffenlosen Kampf aufzuheben.</DrawSidearm_gizmoTooltipUnarmedForced>
+<DrawSidearm_gizmoTooltipUnarmedWhileDrafted>Linksklick, um waffenlosen Kampf bis zum Ende des Kampfes zu erzwingen.</DrawSidearm_gizmoTooltipUnarmedWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>Rechtsklick, um den erzwungenen waffenlosen Kampf aufzuheben.</DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>
+<DrawSidearm_blocked>Waffe nicht nutzbar</DrawSidearm_blocked>
+
+<Alert_MissingSidearm_label>Kolonist ohne Seitenwaffe</Alert_MissingSidearm_label>
+
+<Alert_MissingSidearm_desc>Diesen Kolonisten fehlen eine oder mehrere ihrer Seitenwaffen:\n\n{0}</Alert_MissingSidearm_desc>
+
+<Brainscope_PawnNull>Spielfigur ist null</Brainscope_PawnNull>
+<Brainscope_Idle>Untätig:</Brainscope_Idle>
+<Brainscope_Job>Aufgabe:</Brainscope_Job>
+<Brainscope_LastJob>Letzte Aufg.:</Brainscope_LastJob>
+<Brainscope_JobDriver>JobDriver:</Brainscope_JobDriver>
+<Brainscope_DefaultRanged>Std. Fernk.:</Brainscope_DefaultRanged>
+<Brainscope_PreferredMelee>Bev. Nahk.:</Brainscope_PreferredMelee>
+<Brainscope_Forced>Erzwungen:</Brainscope_Forced>
+<Brainscope_NoneYet>noch keine</Brainscope_NoneYet>
+
+</LanguageData>

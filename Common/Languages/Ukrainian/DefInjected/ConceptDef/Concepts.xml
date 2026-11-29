@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Concept_SimpleSidearmsBasic.label>SS: запасна зброя</Concept_SimpleSidearmsBasic.label>
+  <Concept_SimpleSidearmsBasic.helpText>Simple Sidearms\n\nЩоб узяти зброю як запасну, клацніть по ній правою кнопкою миші й виберіть «Спорядити ... як запасну зброю».\n\nСтандартно колоністи користуються тим типом зброї, до якого мають кращу навичку або зацікавленість. Стрільці також перемикаються на зброю ближнього бою, коли їх атакують зблизька. Цю поведінку можна змінити в налаштуваннях мода.</Concept_SimpleSidearmsBasic.helpText>
+
+  <Concept_SidearmsDropping.label>SS: викидання запасної зброї</Concept_SidearmsDropping.label>
+  <Concept_SidearmsDropping.helpText>Запасна зброя на сірому тлі зараз лежить в інвентарі колоніста й готова до використання. Клацніть правою кнопкою миші, щоб викинути її.</Concept_SidearmsDropping.helpText>
+
+  <Concept_SidearmsMissing.label>SS: втрачена запасна зброя</Concept_SidearmsMissing.label>
+  <Concept_SidearmsMissing.helpText>Запасної зброї на темно-фіолетовому тлі зараз немає в спорядженні колоніста. Колоніст спробує замінити її за першої нагоди, якщо знайде відповідну. Клацніть правою кнопкою миші, щоб забути про цю зброю.</Concept_SidearmsMissing.helpText>
+
+  <Concept_SimpleSidearmsPreference.label>SS: перевага зброї</Concept_SimpleSidearmsPreference.label>
+  <Concept_SimpleSidearmsPreference.helpText>Використання запасної зброї можна налаштувати для кожного колоніста окремо. Варіанти: \nВикористовувати зброю дальнього бою\nВикористовувати зброю, до якої колоніст має зацікавленість або навичку \nВикористовувати зброю ближнього бою</Concept_SimpleSidearmsPreference.helpText>
+
+  <Concept_SimpleSidearmsAdvancedRanged.label>SS: розширене керування (дальній бій)</Concept_SimpleSidearmsAdvancedRanged.label>
+  <Concept_SimpleSidearmsAdvancedRanged.helpText>Клацніть лівою кнопкою миші по зброї дальнього бою в інвентарі, щоб зробити її стандартною зброєю дальнього бою. Якщо колоніст надає перевагу дальньому бою (або вибрано режим за навичкою, а дальній бій у нього розвинений краще), він триматиме цю зброю в руках поза активним боєм. Її також використовують на полюванні. \n\nКлацніть по стандартній зброї дальнього бою ще раз, щоб використовувати її примусово, незалежно від дистанції та шкоди за секунду. \n\nКлацання правою кнопкою миші скасовує примусове використання або статус стандартної зброї.</Concept_SimpleSidearmsAdvancedRanged.helpText>
+
+  <Concept_SimpleSidearmsAdvancedMelee.label>SS: розширене керування (ближній бій)</Concept_SimpleSidearmsAdvancedMelee.label>
+  <Concept_SimpleSidearmsAdvancedMelee.helpText>Клацніть лівою кнопкою миші по зброї ближнього бою в інвентарі, щоб зробити її бажаною зброєю ближнього бою. Колоніст використовуватиме її, якщо надає перевагу ближньому бою (або вибрано режим за навичкою, а ближній бій у нього розвинений краще), а також коли його змушують вступити в ближній бій, поки ввімкнено автоматизацію. \n\nКлацніть по бажаній зброї ближнього бою ще раз, щоб завжди використовувати її примусово. \n\nКлацання правою кнопкою миші скасовує примусове використання або перевагу.</Concept_SimpleSidearmsAdvancedMelee.helpText>
+
+  <Concept_SimpleSidearmsAdvancedDrafted.label>SS: розширене керування (бойовий режим)</Concept_SimpleSidearmsAdvancedDrafted.label>
+  <Concept_SimpleSidearmsAdvancedDrafted.helpText>Клацніть лівою кнопкою миші по зброї в інвентарі персонажа в бойовому режимі, щоб використовувати її примусово до кінця бою. \n\nЗверніть увагу, що більшість змін у наборі запасної зброї можливі, лише коли персонаж не в бойовому режимі.</Concept_SimpleSidearmsAdvancedDrafted.helpText>
+
+  <Concept_SimpleSidearmsLosingWeapons.label>SS: втрата зброї</Concept_SimpleSidearmsLosingWeapons.label>
+  <Concept_SimpleSidearmsLosingWeapons.helpText>Залежно від налаштувань Simple Sidearms може змушувати колоністів впускати зброю в різних ситуаціях (стандартно під час атак у ближньому бою). Не хвилюйтеся: після бою колоністи підберуть свою зброю. \n\nЦю функцію можна налаштувати: докладніше дивіться у вікні налаштувань мода.</Concept_SimpleSidearmsLosingWeapons.helpText>
+
+</LanguageData>

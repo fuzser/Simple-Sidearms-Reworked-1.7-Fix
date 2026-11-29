@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<FirstTimeSettingsWarning>È la prima volta che usi Simple Sidearms?
+
+Questa icona indica che le impostazioni della mod non sono ancora state configurate. Sparirà alla prima apertura del menu delle impostazioni.
+
+Clicca per aprire subito le impostazioni.</FirstTimeSettingsWarning>
+
+<ActiveTab_desc></ActiveTab_desc>
+<ActiveTab_title>Schede di configurazione</ActiveTab_title>
+<ToolAutoSwitch_desc>I coloni devono passare a strumenti o armi che migliorano le statistiche per il lavoro in corso?</ToolAutoSwitch_desc>
+<ToolAutoSwitch_title>Cambio automatico degli strumenti</ToolAutoSwitch_title>
+<OptimalMelee_desc>I coloni devono passare automaticamente a un'arma da mischia con più DPS?</OptimalMelee_desc>
+<OptimalMelee_title>Usa la migliore arma da mischia</OptimalMelee_title>
+<CQCAutoSwitch_desc>I coloni devono passare alle armi secondarie da mischia quando vengono attaccati in mischia?</CQCAutoSwitch_desc>
+<CQCAutoSwitch_title>Cambio automatico in mischia</CQCAutoSwitch_title>
+<CQCTargetOnly_desc>I coloni devono reagire solo agli attacchi del loro bersaglio attuale?</CQCTargetOnly_desc>
+<CQCTargetOnly_title>Cambia solo se attaccato dal bersaglio</CQCTargetOnly_title>
+
+<DropMode_desc>In quali situazioni i coloni possono perdere la presa e lasciar cadere l'arma invece di riporla nell'inventario?</DropMode_desc>
+<DropMode_title>Criteri di perdita dell'arma</DropMode_title>
+<FumbleRecoveryChance_title>Probabilità di non perdere l'arma</FumbleRecoveryChance_title>
+<FumbleRecoveryChance_hint>L'asse verticale è la probabilità di non perdere l'arma
+L'asse orizzontale è l'abilità in mischia o a distanza (la più alta)</FumbleRecoveryChance_hint>
+<SS_CurveAddPoint>Aggiungi punto in [{0} - {1}]</SS_CurveAddPoint>
+<SS_CurveMovePoint>Sposta il punto da [{0} - {1}] a [{2} - {3}]</SS_CurveMovePoint>
+<SS_CurveRemovePoint>Rimuovi il punto in [{0} - {1}]</SS_CurveRemovePoint>
+
+<ReEquipOutOfCombat_desc>Dopo aver lasciato cadere un'arma, la riequipaggia automaticamente a fine combattimento, una volta fuori pericolo immediato.</ReEquipOutOfCombat_desc>
+<ReEquipOutOfCombat_title>Riequipaggia le armi cadute</ReEquipOutOfCombat_title>
+<ReEquipBest_desc>Il riequipaggiamento automatico cerca la migliore arma disponibile (invece della più vicina)</ReEquipBest_desc>
+<ReEquipBest_title>Riequipaggia la migliore disponibile</ReEquipBest_title>
+<ReEquipInCombat_desc>Riequipaggia automaticamente le armi anche in combattimento, quando non si sta combattendo attivamente.</ReEquipInCombat_desc>
+<ReEquipInCombat_title>Riequipaggia durante il combattimento</ReEquipInCombat_title>
+
+<SkipDangerousWeapons_desc>Impedisce l'equipaggiamento automatico di armi pericolose (molotov, granate a frammentazione, lanciarazzi, ecc.)</SkipDangerousWeapons_desc>
+<SkipDangerousWeapons_title>Ignora le armi pericolose</SkipDangerousWeapons_title>
+<SkipEMPWeapons_desc>Impedisce l'equipaggiamento automatico di armi EMP, anche nella scelta dell'arma da inattivi (in combattimento, i coloni equipaggiano automaticamente armi EMP solo contro i meccanoidi).</SkipEMPWeapons_desc>
+<SkipEMPWeapons_title>Ignora le armi EMP</SkipEMPWeapons_title>
+
+<PreserveInventoryInCaravans_desc>Mantiene le armi secondarie nell'inventario giusto al ritorno dalle carovane. (Sperimentale, realizzato da XT-0xFF)</PreserveInventoryInCaravans_desc>
+<PreserveInventoryInCaravans_title>Conserva le armi secondarie nelle carovane</PreserveInventoryInCaravans_title>
+
+<HideSidearmsInCaravanDialogs_desc>Nasconde le armi secondarie nelle finestre delle carovane, per evitare di venderle per sbaglio. (Sperimentale, realizzato da XT-0xFF)</HideSidearmsInCaravanDialogs_desc>
+<HideSidearmsInCaravanDialogs_title>Nascondi le armi secondarie nelle carovane</HideSidearmsInCaravanDialogs_title>
+
+<ShowAlertsMissingSidearm_desc>Mostra avvisi per i coloni che ricordano di avere armi secondarie che non hanno più e per cui non trovano un sostituto.</ShowAlertsMissingSidearm_desc>
+<ShowAlertsMissingSidearm_title>Mostra avvisi per armi secondarie mancanti</ShowAlertsMissingSidearm_title>
+
+<SidearmsPlaySounds_desc>Riproduce suoni quando si cambia arma.</SidearmsPlaySounds_desc>
+<SidearmsPlaySounds_title>Riproduci suoni</SidearmsPlaySounds_title>
+<ColonyMechSidearms_desc>Permette ai mech della colonia di portare e cambiare armi secondarie come i coloni, con la memoria delle armi secondarie, il pulsante delle armi secondarie e il cambio automatico. I mech con un'arma integrata vengono saltati, e i mech non prendono mai armi secondarie dal magazzino. I mech già presenti ricevono le armi secondarie dopo aver ricaricato il salvataggio. Disattivandola, le armi portate restano nel loro inventario.</ColonyMechSidearms_desc>
+<ColonyMechSidearms_title>Armi secondarie per i mech della colonia</ColonyMechSidearms_title>
+
+<ShowBrainscope_desc>Mostra un pulsante di sviluppo che rivela lo stato interno dei coloni selezionati.</ShowBrainscope_desc>
+<ShowBrainscope_title>Mostra Brainscope</ShowBrainscope_title>
+
+<AllowBlockedWeaponUse_desc>Consente l'uso di armi normalmente bloccate (come armi personali, armi biocodificate e armi riservate a un ruolo di Ideology), vedi XKCD #1172</AllowBlockedWeaponUse_desc>
+<AllowBlockedWeaponUse_title>Consenti l'uso di armi bloccate</AllowBlockedWeaponUse_title>
+
+<LimitCarryInfo_title>Sempre limitato dalla capacità di trasporto del colono</LimitCarryInfo_title>
+
+
+<LimitModeAmount_title>Modalità di limite totale delle armi secondarie</LimitModeAmount_title>
+<LimitModeAmountMelee_title>Modalità di limite totale delle armi secondarie da mischia</LimitModeAmountMelee_title>
+<LimitModeAmountRanged_title>Modalità di limite totale delle armi secondarie a distanza</LimitModeAmountRanged_title>
+<LimitModeAmount_desc>Quali limiti valgono per tutte le armi secondarie.</LimitModeAmount_desc>
+<LimitModeAmountMelee_desc>Quali limiti valgono per tutte le armi secondarie da mischia.</LimitModeAmountMelee_desc>
+<LimitModeAmountRanged_desc>Quali limiti valgono per tutte le armi secondarie a distanza.</LimitModeAmountRanged_desc>
+<LimitModeSingle_title>Modalità di limite per singola arma secondaria</LimitModeSingle_title>
+<LimitModeSingleMelee_title>Modalità di limite per singola arma secondaria da mischia</LimitModeSingleMelee_title>
+<LimitModeSingleRanged_title>Modalità di limite per singola arma secondaria a distanza</LimitModeSingleRanged_title>
+<LimitModeSingle_desc>Quali limiti valgono per ogni singola arma secondaria.</LimitModeSingle_desc>
+<LimitModeSingleMelee_desc>Quali limiti valgono per ogni singola arma secondaria da mischia.</LimitModeSingleMelee_desc>
+<LimitModeSingleRanged_desc>Quali limiti valgono per ogni singola arma secondaria a distanza.</LimitModeSingleRanged_desc>
+
+<LimitModeAmountTotal_title>Modalità di limite totale delle armi secondarie</LimitModeAmountTotal_title>
+<LimitModeAmountTotal_desc>Quali limiti valgono per tutte le armi secondarie.</LimitModeAmountTotal_desc>
+
+<MaximumMassAmountAbsolute_desc>Peso totale massimo di armi secondarie che un colono può trasportare.</MaximumMassAmountAbsolute_desc>
+<MaximumMassAmountAbsolute_title>Peso max. armi secondarie</MaximumMassAmountAbsolute_title>
+<MaximumMassAmountRelative_desc>Peso totale massimo di armi secondarie che un colono può trasportare, in rapporto alla sua capacità di trasporto.</MaximumMassAmountRelative_desc>
+<MaximumMassAmountRelative_title>Peso max. armi secondarie</MaximumMassAmountRelative_title>
+<MaximumMassSingleAbsolute_desc>Peso massimo di una singola arma secondaria che un colono può trasportare.</MaximumMassSingleAbsolute_desc>
+<MaximumMassSingleAbsolute_title>Peso max. per arma secondaria</MaximumMassSingleAbsolute_title>
+<MaximumMassSingleRelative_desc>Peso massimo di una singola arma secondaria che un colono può trasportare, in rapporto alla sua capacità di trasporto.</MaximumMassSingleRelative_desc>
+<MaximumMassSingleRelative_title>Peso max. per arma secondaria</MaximumMassSingleRelative_title>
+<MaximumSlots_desc>Quante armi secondarie può trasportare un colono.</MaximumSlots_desc>
+<MaximumSlots_title>Slot</MaximumSlots_title>
+<RangedCombatAutoSwitchMaxWarmup_desc>Oltre quale soglia un colono si rifiuta di interrompere l'attacco per passare a un'arma secondaria?</RangedCombatAutoSwitchMaxWarmup_desc>
+<RangedCombatAutoSwitchMaxWarmup_title>Percentuale massima di mira</RangedCombatAutoSwitchMaxWarmup_title>
+<RangedCombatAutoSwitch_desc>I coloni devono passare ad armi secondarie a distanza adatte alla gittata quando attaccano a distanza?</RangedCombatAutoSwitch_desc>
+<RangedCombatAutoSwitch_title>Usa la migliore arma a distanza</RangedCombatAutoSwitch_title>
+<SeparateModes_desc>Le armi da mischia e a distanza devono avere limiti condivisi o separati?</SeparateModes_desc>
+<SeparateModes_title>Separa mischia/distanza</SeparateModes_title>
+<SpeedSelectionBiasMelee_desc>Tendenza dei coloni a scegliere armi con una velocità d'attacco più alta.</SpeedSelectionBiasMelee_desc>
+<SpeedSelectionBiasMelee_title>Preferenza velocità (mischia)</SpeedSelectionBiasMelee_title>
+<SpeedSelectionBiasRanged_desc>Tendenza dei coloni a scegliere armi con un tempo di mira più breve.</SpeedSelectionBiasRanged_desc>
+<SpeedSelectionBiasRanged_title>Preferenza velocità (distanza)</SpeedSelectionBiasRanged_title>
+<MaximumMassAmountRelative_hint>L'elenco presuppone una capacità di trasporto standard di 35 kg</MaximumMassAmountRelative_hint>
+
+<SidearmSpawnChance_desc>La probabilità che chiunque compaia con un'arma abbia anche un'arma secondaria.</SidearmSpawnChance_desc>
+<SidearmSpawnChance_title>Probabilità di comparsa delle armi secondarie</SidearmSpawnChance_title>
+<SidearmSpawnChanceDropoff_desc>Di quanto si riduce la probabilità di comparsa per ogni arma secondaria aggiuntiva.</SidearmSpawnChanceDropoff_desc>
+<SidearmSpawnChanceDropoff_title>Riduzione probabilità per arma aggiuntiva</SidearmSpawnChanceDropoff_title>
+<SidearmBudgetMultiplier_desc>Quanto può valere un'arma secondaria, in base all'arma primaria predefinita.</SidearmBudgetMultiplier_desc>
+<SidearmBudgetMultiplier_title>Moltiplicatore budget armi secondarie</SidearmBudgetMultiplier_title>
+<SidearmBudgetDropoff_desc>Di quanto si riduce il budget per ogni arma secondaria aggiuntiva.</SidearmBudgetDropoff_desc>
+<SidearmBudgetDropoff_title>Riduzione budget per arma aggiuntiva</SidearmBudgetDropoff_title>
+<ColonistDefaultWeaponMode_desc>La modalità di preferenza d'arma predefinita per i coloni controllati dal giocatore.</ColonistDefaultWeaponMode_desc>
+<ColonistDefaultWeaponMode_title>Modalità d'arma predefinita dei coloni</ColonistDefaultWeaponMode_title>
+<NPCDefaultWeaponMode_desc>La modalità di preferenza d'arma predefinita per i PNG.</NPCDefaultWeaponMode_desc>
+<NPCDefaultWeaponMode_title>Modalità d'arma predefinita dei PNG</NPCDefaultWeaponMode_title>
+
+<PrimaryWeaponMode_option_Ranged>Distanza</PrimaryWeaponMode_option_Ranged>
+<PrimaryWeaponMode_option_Melee>Mischia</PrimaryWeaponMode_option_Melee>
+<PrimaryWeaponMode_option_BySkill>Per abilità</PrimaryWeaponMode_option_BySkill>
+<PrimaryWeaponMode_option_ByGenerated>Per arma primaria</PrimaryWeaponMode_option_ByGenerated>
+
+
+<LimitModeSingle_option_None>Nessun limite</LimitModeSingle_option_None>
+<LimitModeSingle_option_RelativeWeight>Peso relativo</LimitModeSingle_option_RelativeWeight>
+<LimitModeSingle_option_AbsoluteWeight>Peso assoluto</LimitModeSingle_option_AbsoluteWeight>
+<LimitModeSingle_option_Selection>Armi specifiche</LimitModeSingle_option_Selection>
+
+<LimitModeAmount_option_None>Nessun limite</LimitModeAmount_option_None>
+<LimitModeAmount_option_RelativeWeight>Peso relativo</LimitModeAmount_option_RelativeWeight>
+<LimitModeAmount_option_AbsoluteWeight>Peso assoluto</LimitModeAmount_option_AbsoluteWeight>
+<LimitModeAmount_option_Slots>Slot</LimitModeAmount_option_Slots>
+
+<ActiveTab_option_Presets>Preimpostazioni</ActiveTab_option_Presets>
+<ActiveTab_option_Automation>Attivazioni</ActiveTab_option_Automation>
+<ActiveTab_option_Allowances>Limiti</ActiveTab_option_Allowances>
+<ActiveTab_option_Spawning>Comparsa</ActiveTab_option_Spawning>
+<ActiveTab_option_Misc>Varie</ActiveTab_option_Misc>
+
+<DropMode_option_Never>Mai</DropMode_option_Never>
+<DropMode_option_InDistress>In difficoltà</DropMode_option_InDistress>
+<DropMode_option_InCombat>In combattimento</DropMode_option_InCombat>
+<DropMode_option_Always>Sempre</DropMode_option_Always>
+
+<Fumbled>Arma persa!</Fumbled>
+<Fumbled_dev>Arma persa! ({0})</Fumbled_dev>
+
+
+
+<PresetCustom_title>Personalizzata</PresetCustom_title>
+<PresetCustom_desc>Impostazioni personalizzate. Selezionata automaticamente quando si cambia qualcosa.</PresetCustom_desc>
+<Preset0_title>Disattivata</Preset0_title>
+<Preset0_desc>Tutte le opzioni disattivate. Una buona base per configurazioni che usano solo una piccola parte delle funzioni della mod.</Preset0_desc>
+<Preset1half_title>Leggera</Preset1half_title>
+<Preset1half_desc>Consente una sola arma leggera come arma secondaria.</Preset1half_desc>
+<Preset1_title>Solo equipaggiamento</Preset1_title>
+<Preset1_desc>Consente di equipaggiare armi secondarie, ma nient'altro. In pratica un comodo ampliamento dell'inventario.</Preset1_desc>
+<Preset2_title>Base</Preset2_title>
+<Preset2_desc>Una configurazione semplice. I coloni possono usare alcune armi leggere e cercheranno di usarle nelle situazioni adatte.</Preset2_desc>
+<Preset3_title>Avanzata</Preset3_title>
+<Preset3_desc>I coloni diventano più creativi nella scelta delle armi, ma restano entro ciò che ci si aspetterebbe da persone comuni che cercano di sopravvivere su un pericoloso mondo dell'orlo.</Preset3_desc>
+<Preset4_title>Esagerata</Preset4_title>
+<Preset4_desc>Porta tutto! Una minigun? Portane due! Lance? Ne ho un'intera collezione nello zaino!</Preset4_desc>
+<Preset5_title>Modalità attaccabrighe</Preset5_title>
+<Preset5_desc>Armi secondarie da mischia per tutti.</Preset5_desc>
+
+
+<SidearmPickupFail_NoFreeSpace>Nessuno spazio libero</SidearmPickupFail_NoFreeSpace>
+<SidearmPickupFail_TooHeavyForSidearmMelee>Troppo pesante come arma secondaria da mischia</SidearmPickupFail_TooHeavyForSidearmMelee>
+<SidearmPickupFail_TooHeavyForSidearmRanged>Troppo pesante come arma secondaria a distanza</SidearmPickupFail_TooHeavyForSidearmRanged>
+<SidearmPickupFail_TooHeavyForSidearm>Troppo pesante come arma secondaria</SidearmPickupFail_TooHeavyForSidearm>
+<SidearmPickupFail_SidearmsTooHeavyMelee>Equipaggiamento da mischia troppo pesante</SidearmPickupFail_SidearmsTooHeavyMelee>
+<SidearmPickupFail_SidearmsTooHeavyRanged>Equipaggiamento a distanza troppo pesante</SidearmPickupFail_SidearmsTooHeavyRanged>
+<SidearmPickupFail_SidearmsTooHeavyInTotal>Equipaggiamento troppo pesante</SidearmPickupFail_SidearmsTooHeavyInTotal>
+<SidearmPickupFail_NotASidearm>Non è un'arma secondaria</SidearmPickupFail_NotASidearm>
+<SidearmPickupFail_NotASidearmMelee>Non è un'arma secondaria</SidearmPickupFail_NotASidearmMelee>
+<SidearmPickupFail_NotASidearmRanged>Non è un'arma secondaria</SidearmPickupFail_NotASidearmRanged>
+<SidearmPickupFail_AllSlotsFull>Slot pieni</SidearmPickupFail_AllSlotsFull>
+<SidearmPickupFail_MeleeSlotsFull>Slot da mischia pieni</SidearmPickupFail_MeleeSlotsFull>
+<SidearmPickupFail_RangedSlotsFull>Slot a distanza pieni</SidearmPickupFail_RangedSlotsFull>
+<SidearmPickupFail_NotAToolForPacifist>Non è uno strumento. {0} è incapace di violenza.</SidearmPickupFail_NotAToolForPacifist>
+<SidearmPickupFail_NotYetBladelinkBonded>Non ancora legata</SidearmPickupFail_NotYetBladelinkBonded>
+<SidearmPickupPass>Nessun problema</SidearmPickupPass>
+<AsSidearm> come arma secondaria</AsSidearm>
+<AsTool> come strumento</AsTool>
+
+
+
+
+<ConsideredSidearms>Armi secondarie</ConsideredSidearms>
+<NotConsideredSidearms>Non armi secondarie</NotConsideredSidearms>
+
+
+
+<DrawSidearm_gizmoTitle>Armi secondarie</DrawSidearm_gizmoTitle>
+<DrawSidearm_gizmoTooltip>Clic sinistro su un'arma per impostarla come preferita o impugnarla.
+Clic destro su un'arma per lasciarla a terra o rimuovere la preferenza.</DrawSidearm_gizmoTooltip>
+<SidearmPreference_Ranged>Usa armi a distanza.</SidearmPreference_Ranged>
+<SidearmPreference_Skill>Usa armi in base alla propria abilità o passione.</SidearmPreference_Skill>
+<SidearmPreference_Melee>Usa armi da mischia.</SidearmPreference_Melee>
+<DrawSidearm_gizmoTooltipRanged>Clic sinistro per impostare {0} come arma a distanza predefinita.
+Clic destro per lasciare a terra {0}.</DrawSidearm_gizmoTooltipRanged>
+<DrawSidearm_gizmoTooltipMelee>Clic sinistro per impostare {0} come arma da mischia preferita.
+Clic destro per lasciare a terra {0}.</DrawSidearm_gizmoTooltipMelee>
+<DrawSidearm_gizmoTooltipRangedDefault>Clic sinistro per forzare l'uso di {0}.
+Clic destro per togliere {0} come arma a distanza predefinita.</DrawSidearm_gizmoTooltipRangedDefault>
+<DrawSidearm_gizmoTooltipMeleePreferred>Clic sinistro per forzare l'uso di {0}.
+Clic destro per rimuovere {0} come arma da mischia preferita.</DrawSidearm_gizmoTooltipMeleePreferred>
+<DrawSidearm_gizmoTooltipForced>Clic destro per rimuovere l'uso forzato di {0}.</DrawSidearm_gizmoTooltipForced>
+<DrawSidearm_gizmoTooltipWhileDrafted>Clic sinistro per forzare l'uso di {0} fino alla fine del combattimento.</DrawSidearm_gizmoTooltipWhileDrafted>
+<DrawSidearm_gizmoTooltipForcedWhileDrafted>Clic destro per rimuovere l'uso forzato di {0}.</DrawSidearm_gizmoTooltipForcedWhileDrafted>
+<DrawSidearm_gizmoTooltipMemory>Clic destro per dimenticare {0}.</DrawSidearm_gizmoTooltipMemory>
+<DrawSidearm_gizmoTooltipMemoryWhileDrafted>Nessuna interazione mentre è mobilitato.</DrawSidearm_gizmoTooltipMemoryWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmed>Clic sinistro per impostare il combattimento a mani nude come opzione da mischia preferita.</DrawSidearm_gizmoTooltipUnarmed>
+<DrawSidearm_gizmoTooltipUnarmedPreferred>Clic sinistro per forzare il combattimento a mani nude.
+Clic destro per rimuovere il combattimento a mani nude come opzione da mischia preferita.</DrawSidearm_gizmoTooltipUnarmedPreferred>
+<DrawSidearm_gizmoTooltipUnarmedForced>Clic destro per rimuovere il combattimento a mani nude forzato.</DrawSidearm_gizmoTooltipUnarmedForced>
+<DrawSidearm_gizmoTooltipUnarmedWhileDrafted>Clic sinistro per forzare il combattimento a mani nude fino alla fine dello scontro.</DrawSidearm_gizmoTooltipUnarmedWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>Clic destro per rimuovere il combattimento a mani nude forzato.</DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>
+<DrawSidearm_blocked>Arma inutilizzabile</DrawSidearm_blocked>
+
+<Alert_MissingSidearm_label>Colono senza arma secondaria</Alert_MissingSidearm_label>
+
+<Alert_MissingSidearm_desc>A questi coloni mancano una o più armi secondarie:\n\n{0}</Alert_MissingSidearm_desc>
+
+
+
+<Brainscope_PawnNull>Il colono è nullo</Brainscope_PawnNull>
+<Brainscope_Idle>Inattivo:</Brainscope_Idle>
+<Brainscope_Job>Lavoro:</Brainscope_Job>
+<Brainscope_LastJob>Ultimo lavoro:</Brainscope_LastJob>
+<Brainscope_JobDriver>JobDriver:</Brainscope_JobDriver>
+<Brainscope_DefaultRanged>dist. pred.:</Brainscope_DefaultRanged>
+<Brainscope_PreferredMelee>misch. pref.:</Brainscope_PreferredMelee>
+<Brainscope_Forced>forzata:</Brainscope_Forced>
+<Brainscope_NoneYet>ancora nessuna</Brainscope_NoneYet>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- The weapons the speed-bias sliders in the settings show at their slow, middle and fast ends. -->
+	<Dreadarm.SimpleSidearms.Rimworld.SpeedBiasIconsDef>
+		<defName>SpeedBiasIcons</defName>
+		<melee>
+			<li>MeleeWeapon_Club</li>
+			<li>MeleeWeapon_LongSword</li>
+			<li>MeleeWeapon_Knife</li>
+		</melee>
+		<ranged>
+			<li>Gun_Revolver</li>
+			<li>Gun_Autopistol</li>
+			<li>Gun_MachinePistol</li>
+		</ranged>
+	</Dreadarm.SimpleSidearms.Rimworld.SpeedBiasIconsDef>
+
+</Defs>

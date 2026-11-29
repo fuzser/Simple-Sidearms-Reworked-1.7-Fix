@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Concept_SimpleSidearmsBasic.label>SS : Armes secondaires</Concept_SimpleSidearmsBasic.label>
+  <Concept_SimpleSidearmsBasic.helpText>Simple Sidearms\n\nPour équiper une arme comme arme secondaire, faites un clic droit dessus et choisissez l'option Équiper comme arme secondaire.\n\nPar défaut, les colons utilisent le type d'arme qu'ils maîtrisent le mieux ou qui les passionne. Les utilisateurs d'armes à distance passeront aussi à une arme de mêlée lorsqu'ils sont engagés au corps à corps. Ce comportement peut être modifié dans les paramètres du mod.</Concept_SimpleSidearmsBasic.helpText>
+
+  <Concept_SidearmsDropping.label>SS : Lâcher des armes secondaires</Concept_SidearmsDropping.label>
+  <Concept_SidearmsDropping.helpText>Les armes secondaires sur fond gris sont actuellement dans l'inventaire d'un colon et prêtes à l'emploi. Clic droit pour les lâcher.</Concept_SidearmsDropping.helpText>
+
+  <Concept_SidearmsMissing.label>SS : Armes secondaires manquantes</Concept_SidearmsMissing.label>
+  <Concept_SidearmsMissing.helpText>Les armes secondaires sur fond violet foncé manquent actuellement à l'équipement d'un colon. Il tentera de les remplacer dès que possible, si une arme convenable peut être trouvée. Clic droit pour oublier l'arme secondaire.</Concept_SidearmsMissing.helpText>
+
+  <Concept_SimpleSidearmsPreference.label>SS : Préférence d'arme</Concept_SimpleSidearmsPreference.label>
+  <Concept_SimpleSidearmsPreference.helpText>L'utilisation des armes secondaires peut être configurée individuellement pour chaque colon. Les options sont : \nUtiliser les armes à distance\nUtiliser les armes qui passionnent le colon ou qu'il maîtrise\nUtiliser les armes de mêlée</Concept_SimpleSidearmsPreference.helpText>
+
+  <Concept_SimpleSidearmsAdvancedRanged.label>SS : Contrôles avancés (distance)</Concept_SimpleSidearmsAdvancedRanged.label>
+  <Concept_SimpleSidearmsAdvancedRanged.helpText>Faites un clic gauche sur une arme à distance portée pour la définir comme arme à distance par défaut. Si la préférence d'arme du colon est réglée sur distance (ou sur compétence pour un colon plus doué au tir), c'est cette arme que le colon équipera hors combat actif. Elle sera aussi utilisée pour chasser. \n\nCliquez à nouveau sur une arme à distance par défaut pour forcer son utilisation quels que soient la portée et le DPS. \n\nClic droit pour retirer l'utilisation forcée ou le statut par défaut.</Concept_SimpleSidearmsAdvancedRanged.helpText>
+
+  <Concept_SimpleSidearmsAdvancedMelee.label>SS : Contrôles avancés (mêlée)</Concept_SimpleSidearmsAdvancedMelee.label>
+  <Concept_SimpleSidearmsAdvancedMelee.helpText>Faites un clic gauche sur une arme de mêlée portée pour la définir comme arme de mêlée préférée. Le colon utilisera cette arme lorsque sa préférence d'arme est réglée sur mêlée (ou sur compétence pour un colon plus doué en mêlée) et lorsqu'il est forcé au corps à corps, tant que l'automatisation est activée. \n\nCliquez à nouveau sur une arme de mêlée préférée pour forcer son utilisation en permanence. \n\nClic droit pour retirer l'utilisation forcée ou la préférence.</Concept_SimpleSidearmsAdvancedMelee.helpText>
+
+  <Concept_SimpleSidearmsAdvancedDrafted.label>SS : Contrôles avancés (mobilisé)</Concept_SimpleSidearmsAdvancedDrafted.label>
+  <Concept_SimpleSidearmsAdvancedDrafted.helpText>Faites un clic gauche sur une arme portée par un colon mobilisé pour forcer son utilisation jusqu'à la fin du combat. \n\nNotez que la plupart des modifications de l'équipement d'armes secondaires nécessitent que le personnage ne soit pas mobilisé.</Concept_SimpleSidearmsAdvancedDrafted.helpText>
+
+  <Concept_SimpleSidearmsLosingWeapons.label>SS : Perte d'armes</Concept_SimpleSidearmsLosingWeapons.label>
+  <Concept_SimpleSidearmsLosingWeapons.helpText>Selon les paramètres, Simple Sidearms peut amener les colons à lâcher leurs armes dans diverses situations (par défaut, lors d'attaques en mêlée). Pas d'inquiétude : vos colons récupéreront leurs armes après le combat. \n\nCette fonctionnalité est personnalisable : consultez les paramètres du mod pour en savoir plus.</Concept_SimpleSidearmsLosingWeapons.helpText>
+
+</LanguageData>

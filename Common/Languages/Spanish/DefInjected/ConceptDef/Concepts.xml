@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Concept_SimpleSidearmsBasic.label>SS: Armas secundarias</Concept_SimpleSidearmsBasic.label>
+  <Concept_SimpleSidearmsBasic.helpText>Simple Sidearms\n\nPara equipar armas como armas secundarias, haz clic derecho sobre ellas y elige la opción de equipar como arma secundaria.\n\nPor defecto, los colonos usan el tipo de arma en el que tienen más habilidad o pasión. Quienes usan armas a distancia también cambian a un arma cuerpo a cuerpo cuando entran en combate cercano. Este comportamiento se puede cambiar en los ajustes del mod.</Concept_SimpleSidearmsBasic.helpText>
+
+  <Concept_SidearmsDropping.label>SS: Soltar armas secundarias</Concept_SidearmsDropping.label>
+  <Concept_SidearmsDropping.helpText>Las armas secundarias con fondo gris están en el inventario de un colono y se pueden usar. Haz clic derecho para soltarlas.</Concept_SidearmsDropping.helpText>
+
+  <Concept_SidearmsMissing.label>SS: Armas secundarias perdidas</Concept_SidearmsMissing.label>
+  <Concept_SidearmsMissing.helpText>Las armas secundarias con fondo morado oscuro faltan ahora mismo en el equipo de un colono. Intentará reponerlas en cuanto pueda, siempre que encuentre alguna. Haz clic derecho para olvidar el arma secundaria.</Concept_SidearmsMissing.helpText>
+
+  <Concept_SimpleSidearmsPreference.label>SS: Preferencia de armas</Concept_SimpleSidearmsPreference.label>
+  <Concept_SimpleSidearmsPreference.helpText>El uso de armas secundarias se puede configurar para cada colono por separado. Las opciones son:\nUsar armas a distancia\nUsar las armas en las que el colono tiene pasión o habilidad\nUsar armas cuerpo a cuerpo</Concept_SimpleSidearmsPreference.helpText>
+
+  <Concept_SimpleSidearmsAdvancedRanged.label>SS: Controles avanzados (a distancia)</Concept_SimpleSidearmsAdvancedRanged.label>
+  <Concept_SimpleSidearmsAdvancedRanged.helpText>Haz clic izquierdo en un arma a distancia que lleve el colono para fijarla como arma a distancia por defecto. Si la preferencia de armas del colono es a distancia (o por habilidad en un colono más hábil con armas a distancia), será el arma que equipe cuando no esté en pleno combate. También la usará para cazar.\n\nVuelve a hacer clic en el arma a distancia por defecto para forzar su uso sin importar el alcance ni el DPS.\n\nHaz clic derecho para quitar el uso forzado o el estado de arma por defecto.</Concept_SimpleSidearmsAdvancedRanged.helpText>
+
+  <Concept_SimpleSidearmsAdvancedMelee.label>SS: Controles avanzados (cuerpo a cuerpo)</Concept_SimpleSidearmsAdvancedMelee.label>
+  <Concept_SimpleSidearmsAdvancedMelee.helpText>Haz clic izquierdo en un arma cuerpo a cuerpo que lleve el colono para fijarla como arma cuerpo a cuerpo preferida. El colono usará esta arma cuando su preferencia de armas sea cuerpo a cuerpo (o por habilidad en un colono más hábil cuerpo a cuerpo) y cuando se vea obligado a luchar cuerpo a cuerpo, si la automatización está activada.\n\nVuelve a hacer clic en el arma cuerpo a cuerpo preferida para forzar su uso en todo momento.\n\nHaz clic derecho para quitar el uso forzado o la preferencia.</Concept_SimpleSidearmsAdvancedMelee.helpText>
+
+  <Concept_SimpleSidearmsAdvancedDrafted.label>SS: Controles avanzados (reclutado)</Concept_SimpleSidearmsAdvancedDrafted.label>
+  <Concept_SimpleSidearmsAdvancedDrafted.helpText>Haz clic izquierdo en un arma que lleve un colono reclutado para forzar su uso hasta el final del combate.\n\nTen en cuenta que la mayoría de los cambios en las armas secundarias solo se pueden hacer cuando el colono no está reclutado.</Concept_SimpleSidearmsAdvancedDrafted.helpText>
+
+  <Concept_SimpleSidearmsLosingWeapons.label>SS: Perder armas</Concept_SimpleSidearmsLosingWeapons.label>
+  <Concept_SimpleSidearmsLosingWeapons.helpText>Según los ajustes, Simple Sidearms puede hacer que los colonos suelten sus armas en distintas situaciones (por defecto, al ser atacados cuerpo a cuerpo). No te preocupes: tus colonos recogerán sus armas después de la pelea.\n\nEsta función es configurable. Echa un vistazo a los ajustes del mod para saber más.</Concept_SimpleSidearmsLosingWeapons.helpText>
+
+</LanguageData>

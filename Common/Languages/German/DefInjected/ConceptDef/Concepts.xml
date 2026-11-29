@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Concept_SimpleSidearmsBasic.label>SS: Seitenwaffen</Concept_SimpleSidearmsBasic.label>
+  <Concept_SimpleSidearmsBasic.helpText>Simple Sidearms\n\nUm Waffen als Seitenwaffen auszurüsten, klicke sie mit der rechten Maustaste an und wähle die Option zum Ausrüsten als Seitenwaffe.\n\nStandardmäßig nutzen Kolonisten die Waffenart, in der sie am geübtesten sind oder für die sie Hingabe haben. Fernkämpfer wechseln außerdem zu einer Nahkampfwaffe, wenn sie in einen Nahkampf geraten. Dieses Verhalten lässt sich in den Mod-Einstellungen ändern.</Concept_SimpleSidearmsBasic.helpText>
+
+  <Concept_SidearmsDropping.label>SS: Seitenwaffen fallen lassen</Concept_SidearmsDropping.label>
+  <Concept_SidearmsDropping.helpText>Seitenwaffen mit grauem Hintergrund befinden sich gerade im Inventar eines Kolonisten und können genutzt werden. Rechtsklick, um sie fallen zu lassen.</Concept_SidearmsDropping.helpText>
+
+  <Concept_SidearmsMissing.label>SS: Fehlende Seitenwaffen</Concept_SidearmsMissing.label>
+  <Concept_SidearmsMissing.helpText>Seitenwaffen mit dunkelviolettem Hintergrund fehlen gerade in der Ausrüstung eines Kolonisten. Er versucht, sie bei der nächsten Gelegenheit zu ersetzen, sofern sich Ersatz finden lässt. Rechtsklick, um die Seitenwaffe zu vergessen.</Concept_SidearmsMissing.helpText>
+
+  <Concept_SimpleSidearmsPreference.label>SS: Waffenvorliebe</Concept_SimpleSidearmsPreference.label>
+  <Concept_SimpleSidearmsPreference.helpText>Die Nutzung von Seitenwaffen lässt sich für jeden Kolonisten einzeln einstellen. Die Optionen sind:\nFernkampfwaffen nutzen\nWaffen nutzen, in denen der Kolonist geübt ist oder für die er Hingabe hat\nNahkampfwaffen nutzen</Concept_SimpleSidearmsPreference.helpText>
+
+  <Concept_SimpleSidearmsAdvancedRanged.label>SS: Erweiterte Steuerung (Fernkampf)</Concept_SimpleSidearmsAdvancedRanged.label>
+  <Concept_SimpleSidearmsAdvancedRanged.helpText>Linksklick auf eine getragene Fernkampfwaffe legt sie als Standard-Fernkampfwaffe fest. Ist die Waffenvorliebe des Kolonisten auf Fernkampf gestellt (oder auf Fertigkeit bei einem Kolonisten, der im Fernkampf geübter ist), rüstet er diese Waffe aus, wenn er nicht aktiv kämpft. Sie wird auch bei der Jagd genutzt.\n\nEin erneuter Klick auf die Standard-Fernkampfwaffe erzwingt ihre Nutzung unabhängig von Reichweite und Schaden pro Sekunde.\n\nRechtsklick hebt die erzwungene Nutzung bzw. den Standardstatus auf.</Concept_SimpleSidearmsAdvancedRanged.helpText>
+
+  <Concept_SimpleSidearmsAdvancedMelee.label>SS: Erweiterte Steuerung (Nahkampf)</Concept_SimpleSidearmsAdvancedMelee.label>
+  <Concept_SimpleSidearmsAdvancedMelee.helpText>Linksklick auf eine getragene Nahkampfwaffe legt sie als bevorzugte Nahkampfwaffe fest. Der Kolonist nutzt diese Waffe, wenn seine Waffenvorliebe auf Nahkampf gestellt ist (oder auf Fertigkeit bei einem Kolonisten, der im Nahkampf geübter ist) und wenn er bei aktiver Automatik in einen Nahkampf gezwungen wird.\n\nEin erneuter Klick auf die bevorzugte Nahkampfwaffe erzwingt ihre Nutzung zu jeder Zeit.\n\nRechtsklick hebt die erzwungene Nutzung bzw. die Vorliebe auf.</Concept_SimpleSidearmsAdvancedMelee.helpText>
+
+  <Concept_SimpleSidearmsAdvancedDrafted.label>SS: Erweiterte Steuerung (Kampfmodus)</Concept_SimpleSidearmsAdvancedDrafted.label>
+  <Concept_SimpleSidearmsAdvancedDrafted.helpText>Linksklick auf eine getragene Waffe im Kampfmodus erzwingt ihre Nutzung bis zum Ende des Kampfes.\n\nBeachte, dass die meisten Änderungen an der Seitenwaffen-Ausrüstung nur außerhalb des Kampfmodus möglich sind.</Concept_SimpleSidearmsAdvancedDrafted.helpText>
+
+  <Concept_SimpleSidearmsLosingWeapons.label>SS: Waffen verlieren</Concept_SimpleSidearmsLosingWeapons.label>
+  <Concept_SimpleSidearmsLosingWeapons.helpText>Je nach Einstellungen kann Simple Sidearms dazu führen, dass Kolonisten in verschiedenen Situationen ihre Waffen fallen lassen (standardmäßig bei Angriffen im Nahkampf). Keine Sorge: Deine Kolonisten holen ihre Waffen nach dem Kampf wieder.\n\nDiese Funktion ist anpassbar. Mehr dazu findest du in den Mod-Einstellungen.</Concept_SimpleSidearmsLosingWeapons.helpText>
+
+</LanguageData>

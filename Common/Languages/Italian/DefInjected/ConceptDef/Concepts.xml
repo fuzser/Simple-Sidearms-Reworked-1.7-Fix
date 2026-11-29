@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Concept_SimpleSidearmsBasic.label>SS: Armi secondarie</Concept_SimpleSidearmsBasic.label>
+  <Concept_SimpleSidearmsBasic.helpText>Simple Sidearms\n\nPer equipaggiare un'arma come arma secondaria, cliccala con il tasto destro e scegli l'opzione per equipaggiarla come arma secondaria.\n\nDi base, i coloni usano il tipo di arma in cui sono più abili o per cui hanno passione. Chi usa armi a distanza passa anche a un'arma da mischia quando viene ingaggiato in corpo a corpo. Questo comportamento si può cambiare nelle impostazioni della mod.</Concept_SimpleSidearmsBasic.helpText>
+
+  <Concept_SidearmsDropping.label>SS: Lasciare le armi secondarie</Concept_SidearmsDropping.label>
+  <Concept_SidearmsDropping.helpText>Le armi secondarie con sfondo grigio sono nell'inventario di un colono e possono essere usate. Clic destro per lasciarle a terra.</Concept_SidearmsDropping.helpText>
+
+  <Concept_SidearmsMissing.label>SS: Armi secondarie mancanti</Concept_SidearmsMissing.label>
+  <Concept_SidearmsMissing.helpText>Le armi secondarie con sfondo viola scuro mancano dall'equipaggiamento di un colono. Il colono cercherà di sostituirle alla prima occasione, se ne trova di adatte. Clic destro per dimenticare l'arma secondaria.</Concept_SidearmsMissing.helpText>
+
+  <Concept_SimpleSidearmsPreference.label>SS: Preferenza d'arma</Concept_SimpleSidearmsPreference.label>
+  <Concept_SimpleSidearmsPreference.helpText>L'uso delle armi secondarie si può impostare per ogni colono. Le opzioni sono:\nUsa armi a distanza\nUsa le armi in cui il colono è abile o per cui ha passione\nUsa armi da mischia</Concept_SimpleSidearmsPreference.helpText>
+
+  <Concept_SimpleSidearmsAdvancedRanged.label>SS: Controlli avanzati (distanza)</Concept_SimpleSidearmsAdvancedRanged.label>
+  <Concept_SimpleSidearmsAdvancedRanged.helpText>Clic sinistro su un'arma a distanza trasportata per impostarla come arma a distanza predefinita. Se la preferenza d'arma del colono è impostata su distanza (o su abilità per un colono più abile con le armi a distanza), il colono equipaggerà quest'arma quando non combatte attivamente. Verrà usata anche durante la caccia.\n\nClicca di nuovo sull'arma a distanza predefinita per forzarne l'uso indipendentemente da gittata e DPS.\n\nClic destro per rimuovere l'uso forzato o lo stato predefinito.</Concept_SimpleSidearmsAdvancedRanged.helpText>
+
+  <Concept_SimpleSidearmsAdvancedMelee.label>SS: Controlli avanzati (mischia)</Concept_SimpleSidearmsAdvancedMelee.label>
+  <Concept_SimpleSidearmsAdvancedMelee.helpText>Clic sinistro su un'arma da mischia trasportata per impostarla come arma da mischia preferita. Il colono userà quest'arma quando la preferenza d'arma è impostata su mischia (o su abilità per un colono più abile in mischia) e quando è costretto al corpo a corpo, se l'automazione è attiva.\n\nClicca di nuovo sull'arma da mischia preferita per forzarne l'uso in ogni momento.\n\nClic destro per rimuovere l'uso forzato o la preferenza.</Concept_SimpleSidearmsAdvancedMelee.helpText>
+
+  <Concept_SimpleSidearmsAdvancedDrafted.label>SS: Controlli avanzati (mobilitato)</Concept_SimpleSidearmsAdvancedDrafted.label>
+  <Concept_SimpleSidearmsAdvancedDrafted.helpText>Clic sinistro su un'arma trasportata mentre il colono è mobilitato per forzarne l'uso fino alla fine del combattimento.\n\nNota che la maggior parte delle modifiche all'equipaggiamento di armi secondarie richiede che il colono non sia mobilitato.</Concept_SimpleSidearmsAdvancedDrafted.helpText>
+
+  <Concept_SimpleSidearmsLosingWeapons.label>SS: Perdere le armi</Concept_SimpleSidearmsLosingWeapons.label>
+  <Concept_SimpleSidearmsLosingWeapons.helpText>A seconda delle impostazioni, Simple Sidearms può far cadere le armi ai coloni in varie situazioni (di base, quando vengono attaccati in mischia). Niente paura: i tuoi coloni recupereranno le armi dopo lo scontro.\n\nQuesta funzione è personalizzabile: dai un'occhiata alle impostazioni della mod per saperne di più.</Concept_SimpleSidearmsLosingWeapons.helpText>
+
+</LanguageData>

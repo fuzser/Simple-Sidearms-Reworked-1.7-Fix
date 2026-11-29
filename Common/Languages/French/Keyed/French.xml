@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<FirstTimeSettingsWarning>Première utilisation de Simple Sidearms ?
+
+Cette icône indique que les paramètres du mod n'ont pas encore été configurés. Elle disparaîtra dès la première ouverture du menu des paramètres.
+
+Cliquez pour ouvrir les paramètres maintenant.</FirstTimeSettingsWarning>
+
+<ActiveTab_desc></ActiveTab_desc>
+<ActiveTab_title>Onglets de configuration</ActiveTab_title>
+<ToolAutoSwitch_desc>Les personnages doivent-ils prendre l'outil ou l'arme qui améliore les statistiques de leur tâche actuelle ?</ToolAutoSwitch_desc>
+<ToolAutoSwitch_title>Changement auto d'outil</ToolAutoSwitch_title>
+<OptimalMelee_desc>Les personnages doivent-ils passer automatiquement à une arme de mêlée avec un meilleur DPS ?</OptimalMelee_desc>
+<OptimalMelee_title>Utiliser la meilleure arme de mêlée</OptimalMelee_title>
+<CQCAutoSwitch_desc>Les personnages doivent-ils sortir leur arme secondaire de mêlée lorsqu'ils sont attaqués au corps à corps ?</CQCAutoSwitch_desc>
+<CQCAutoSwitch_title>Changement auto en combat de mêlée</CQCAutoSwitch_title>
+<CQCTargetOnly_desc>Les personnages doivent-ils réagir uniquement aux attaques de leur cible actuelle ?</CQCTargetOnly_desc>
+<CQCTargetOnly_title>Changer seulement si la cible attaque</CQCTargetOnly_title>
+
+<DropMode_desc>Dans quelles situations les personnages peuvent-ils perdre leur arme en la laissant tomber au lieu de la ranger dans leur inventaire ?</DropMode_desc>
+<DropMode_title>Conditions de perte d'arme</DropMode_title>
+<FumbleRecoveryChance_title>Chance d'éviter de lâcher son arme</FumbleRecoveryChance_title>
+<FumbleRecoveryChance_hint>L'axe vertical est la chance d'éviter de lâcher son arme
+L'axe horizontal est la compétence de mêlée ou de tir (la meilleure des deux)</FumbleRecoveryChance_hint>
+<SS_CurveAddPoint>Ajouter un point en [{0} - {1}]</SS_CurveAddPoint>
+<SS_CurveMovePoint>Déplacer le point de [{0} - {1}] vers [{2} - {3}]</SS_CurveMovePoint>
+<SS_CurveRemovePoint>Supprimer le point en [{0} - {1}]</SS_CurveRemovePoint>
+
+<ReEquipOutOfCombat_desc>Après avoir lâché une arme, la rééquiper automatiquement après le combat, une fois hors de danger immédiat.</ReEquipOutOfCombat_desc>
+<ReEquipOutOfCombat_title>Rééquiper les armes lâchées</ReEquipOutOfCombat_title>
+<ReEquipBest_desc>Le rééquipement automatique cherchera la meilleure arme disponible (au lieu de la plus proche)</ReEquipBest_desc>
+<ReEquipBest_title>Rééquiper la meilleure disponible</ReEquipBest_title>
+<ReEquipInCombat_desc>Rééquiper automatiquement les armes même pendant un combat, lorsque le personnage ne se bat pas activement.</ReEquipInCombat_desc>
+<ReEquipInCombat_title>Rééquiper pendant le combat</ReEquipInCombat_title>
+<SkipDangerousWeapons_desc>Interdire l'équipement automatique des armes dangereuses (cocktails Molotov, grenades à fragmentation, lance-roquettes, etc.)</SkipDangerousWeapons_desc>
+<SkipDangerousWeapons_title>Ignorer les armes dangereuses</SkipDangerousWeapons_title>
+<SkipEMPWeapons_desc>Interdire l'équipement automatique des armes IEM, y compris le choix d'arme au repos (en combat, les personnages n'équipent automatiquement des armes IEM que contre les mécanoïdes).</SkipEMPWeapons_desc>
+<SkipEMPWeapons_title>Ignorer les armes IEM</SkipEMPWeapons_title>
+
+<PreserveInventoryInCaravans_desc>Conserver les armes secondaires dans le bon inventaire au retour des caravanes. (Expérimental, développé par XT-0xFF)</PreserveInventoryInCaravans_desc>
+<PreserveInventoryInCaravans_title>Conserver les armes secondaires en caravane</PreserveInventoryInCaravans_title>
+<HideSidearmsInCaravanDialogs_desc>Masquer les armes secondaires dans les fenêtres de caravane, pour éviter de les vendre par accident. (Expérimental, développé par XT-0xFF)</HideSidearmsInCaravanDialogs_desc>
+<HideSidearmsInCaravanDialogs_title>Masquer les armes secondaires en caravane</HideSidearmsInCaravanDialogs_title>
+
+<ShowAlertsMissingSidearm_desc>Afficher des alertes pour les colons qui se souviennent d'armes secondaires qu'ils n'ont plus et pour lesquelles ils ne trouvent pas de remplacement.</ShowAlertsMissingSidearm_desc>
+<ShowAlertsMissingSidearm_title>Alertes d'armes secondaires manquantes</ShowAlertsMissingSidearm_title>
+<SidearmsPlaySounds_desc>Jouer des sons lors des changements d'arme.</SidearmsPlaySounds_desc>
+<SidearmsPlaySounds_title>Jouer des sons</SidearmsPlaySounds_title>
+<ColonyMechSidearms_desc>Permet aux mécas de votre colonie de porter et d'échanger des armes secondaires comme les colons, avec la mémoire des armes secondaires, le bouton des armes secondaires et l'échange automatique. Les mécas dotés d'une arme intégrée sont ignorés, et les mécas ne vont jamais chercher d'armes secondaires dans les stocks. Les mécas déjà présents reçoivent les armes secondaires après le rechargement de la partie. Désactiver l'option laisse les armes portées dans leur inventaire.</ColonyMechSidearms_desc>
+<ColonyMechSidearms_title>Armes secondaires pour les mécas de la colonie</ColonyMechSidearms_title>
+<ShowBrainscope_desc>Afficher un bouton de développement qui révèle l'état interne du personnage sélectionné.</ShowBrainscope_desc>
+<ShowBrainscope_title>Afficher le Brainscope</ShowBrainscope_title>
+<AllowBlockedWeaponUse_desc>Autoriser l'utilisation d'armes normalement bloquées (comme les armes intelligentes, les armes biocodées et les armes réservées à un rôle d'Ideology) - voir XKCD #1172</AllowBlockedWeaponUse_desc>
+<AllowBlockedWeaponUse_title>Autoriser les armes bloquées</AllowBlockedWeaponUse_title>
+
+<LimitCarryInfo_title>Toujours limité par la capacité de transport du personnage</LimitCarryInfo_title>
+<LimitModeAmount_title>Mode de limite du total d'armes secondaires</LimitModeAmount_title>
+<LimitModeAmountMelee_title>Mode de limite du total d'armes secondaires de mêlée</LimitModeAmountMelee_title>
+<LimitModeAmountRanged_title>Mode de limite du total d'armes secondaires à distance</LimitModeAmountRanged_title>
+<LimitModeAmount_desc>Quelles restrictions s'appliquent à l'ensemble des armes secondaires.</LimitModeAmount_desc>
+<LimitModeAmountMelee_desc>Quelles restrictions s'appliquent à l'ensemble des armes secondaires de mêlée.</LimitModeAmountMelee_desc>
+<LimitModeAmountRanged_desc>Quelles restrictions s'appliquent à l'ensemble des armes secondaires à distance.</LimitModeAmountRanged_desc>
+<LimitModeSingle_title>Mode de limite par arme secondaire</LimitModeSingle_title>
+<LimitModeSingleMelee_title>Mode de limite par arme secondaire de mêlée</LimitModeSingleMelee_title>
+<LimitModeSingleRanged_title>Mode de limite par arme secondaire à distance</LimitModeSingleRanged_title>
+<LimitModeSingle_desc>Quelles restrictions s'appliquent à chaque arme secondaire.</LimitModeSingle_desc>
+<LimitModeSingleMelee_desc>Quelles restrictions s'appliquent à chaque arme secondaire de mêlée.</LimitModeSingleMelee_desc>
+<LimitModeSingleRanged_desc>Quelles restrictions s'appliquent à chaque arme secondaire à distance.</LimitModeSingleRanged_desc>
+<LimitModeAmountTotal_title>Mode de limite du total d'armes secondaires</LimitModeAmountTotal_title>
+<LimitModeAmountTotal_desc>Quelles restrictions s'appliquent à l'ensemble des armes secondaires.</LimitModeAmountTotal_desc>
+
+<MaximumMassAmountAbsolute_desc>Masse totale maximale d'armes secondaires qu'un personnage peut porter.</MaximumMassAmountAbsolute_desc>
+<MaximumMassAmountAbsolute_title>Masse max. des armes secondaires</MaximumMassAmountAbsolute_title>
+<MaximumMassAmountRelative_desc>Masse totale maximale d'armes secondaires qu'un personnage peut porter, par rapport à sa capacité de transport.</MaximumMassAmountRelative_desc>
+<MaximumMassAmountRelative_title>Masse max. des armes secondaires</MaximumMassAmountRelative_title>
+<MaximumMassSingleAbsolute_desc>Masse maximale d'une seule arme secondaire qu'un personnage peut porter.</MaximumMassSingleAbsolute_desc>
+<MaximumMassSingleAbsolute_title>Masse max. par arme secondaire</MaximumMassSingleAbsolute_title>
+<MaximumMassSingleRelative_desc>Masse maximale d'une seule arme secondaire qu'un personnage peut porter, par rapport à sa capacité de transport.</MaximumMassSingleRelative_desc>
+<MaximumMassSingleRelative_title>Masse max. par arme secondaire</MaximumMassSingleRelative_title>
+<MaximumSlots_desc>Combien d'armes secondaires un personnage peut porter.</MaximumSlots_desc>
+<MaximumSlots_title>Emplacements</MaximumSlots_title>
+<RangedCombatAutoSwitchMaxWarmup_desc>Quel est le seuil au-delà duquel un personnage refusera d'interrompre son attaque pour passer à une arme secondaire ?</RangedCombatAutoSwitchMaxWarmup_desc>
+<RangedCombatAutoSwitchMaxWarmup_title>Pourcentage max. du temps de visée</RangedCombatAutoSwitchMaxWarmup_title>
+<RangedCombatAutoSwitch_desc>Les personnages doivent-ils passer à l'arme secondaire à distance adaptée à la portée lorsqu'ils attaquent à distance ?</RangedCombatAutoSwitch_desc>
+<RangedCombatAutoSwitch_title>Utiliser la meilleure arme à distance</RangedCombatAutoSwitch_title>
+<SeparateModes_desc>Les armes de mêlée et à distance doivent-elles avoir des restrictions communes ou séparées ?</SeparateModes_desc>
+<SeparateModes_title>Séparer mêlée/distance</SeparateModes_title>
+<SpeedSelectionBiasMelee_desc>Préférence des personnages pour les armes ayant une vitesse d'attaque plus rapide.</SpeedSelectionBiasMelee_desc>
+<SpeedSelectionBiasMelee_title>Préférence de vitesse (mêlée)</SpeedSelectionBiasMelee_title>
+<SpeedSelectionBiasRanged_desc>Préférence des personnages pour les armes ayant un temps de visée plus court.</SpeedSelectionBiasRanged_desc>
+<SpeedSelectionBiasRanged_title>Préférence de vitesse (distance)</SpeedSelectionBiasRanged_title>
+<MaximumMassAmountRelative_hint>La liste suppose une capacité de transport standard de 35 kg</MaximumMassAmountRelative_hint>
+
+<SidearmSpawnChance_desc>La chance pour tout personnage apparaissant avec une arme de posséder aussi une arme secondaire.</SidearmSpawnChance_desc>
+<SidearmSpawnChance_title>Chance d'apparition d'arme secondaire</SidearmSpawnChance_title>
+<SidearmSpawnChanceDropoff_desc>La réduction de la chance d'apparition d'une arme secondaire pour chaque arme secondaire supplémentaire.</SidearmSpawnChanceDropoff_desc>
+<SidearmSpawnChanceDropoff_title>Réduction de chance par arme supplémentaire</SidearmSpawnChanceDropoff_title>
+<SidearmBudgetMultiplier_desc>La valeur que peut avoir une arme secondaire, par rapport à l'arme principale par défaut.</SidearmBudgetMultiplier_desc>
+<SidearmBudgetMultiplier_title>Multiplicateur de budget d'arme secondaire</SidearmBudgetMultiplier_title>
+<SidearmBudgetDropoff_desc>La réduction du budget pour chaque arme secondaire supplémentaire.</SidearmBudgetDropoff_desc>
+<SidearmBudgetDropoff_title>Réduction de budget par arme supplémentaire</SidearmBudgetDropoff_title>
+<ColonistDefaultWeaponMode_desc>Le mode de préférence d'arme par défaut des personnages contrôlés par le joueur.</ColonistDefaultWeaponMode_desc>
+<ColonistDefaultWeaponMode_title>Mode d'arme par défaut des colons</ColonistDefaultWeaponMode_title>
+<NPCDefaultWeaponMode_desc>Le mode de préférence d'arme par défaut des personnages non joueurs.</NPCDefaultWeaponMode_desc>
+<NPCDefaultWeaponMode_title>Mode d'arme par défaut des PNJ</NPCDefaultWeaponMode_title>
+
+<PrimaryWeaponMode_option_Ranged>À distance</PrimaryWeaponMode_option_Ranged>
+<PrimaryWeaponMode_option_Melee>Mêlée</PrimaryWeaponMode_option_Melee>
+<PrimaryWeaponMode_option_BySkill>Selon la compétence</PrimaryWeaponMode_option_BySkill>
+<PrimaryWeaponMode_option_ByGenerated>Selon l'arme principale</PrimaryWeaponMode_option_ByGenerated>
+
+<LimitModeSingle_option_None>Pas de limite</LimitModeSingle_option_None>
+<LimitModeSingle_option_RelativeWeight>Masse relative</LimitModeSingle_option_RelativeWeight>
+<LimitModeSingle_option_AbsoluteWeight>Masse absolue</LimitModeSingle_option_AbsoluteWeight>
+<LimitModeSingle_option_Selection>Armes spécifiques</LimitModeSingle_option_Selection>
+
+<LimitModeAmount_option_None>Pas de limite</LimitModeAmount_option_None>
+<LimitModeAmount_option_RelativeWeight>Masse relative</LimitModeAmount_option_RelativeWeight>
+<LimitModeAmount_option_AbsoluteWeight>Masse absolue</LimitModeAmount_option_AbsoluteWeight>
+<LimitModeAmount_option_Slots>Emplacements</LimitModeAmount_option_Slots>
+
+<ActiveTab_option_Presets>Préréglages</ActiveTab_option_Presets>
+<ActiveTab_option_Automation>Déclencheurs</ActiveTab_option_Automation>
+<ActiveTab_option_Allowances>Limites</ActiveTab_option_Allowances>
+<ActiveTab_option_Spawning>Apparition</ActiveTab_option_Spawning>
+<ActiveTab_option_Misc>Divers</ActiveTab_option_Misc>
+
+<DropMode_option_Never>Jamais</DropMode_option_Never>
+<DropMode_option_InDistress>En détresse</DropMode_option_InDistress>
+<DropMode_option_InCombat>En combat</DropMode_option_InCombat>
+<DropMode_option_Always>Toujours</DropMode_option_Always>
+<Fumbled>Arme lâchée !</Fumbled>
+<Fumbled_dev>Arme lâchée ! ({0})</Fumbled_dev>
+
+<PresetCustom_title>Personnalisé</PresetCustom_title>
+<PresetCustom_desc>Paramètres personnalisés. Sélectionné automatiquement dès qu'une modification est faite.</PresetCustom_desc>
+<Preset0_title>Désactivé</Preset0_title>
+<Preset0_desc>Toutes les options sont désactivées. Une bonne base pour les configurations qui n'utilisent qu'une petite partie des fonctionnalités du mod.</Preset0_desc>
+<Preset1half_title>Léger</Preset1half_title>
+<Preset1half_desc>Autorise une seule arme légère comme arme secondaire.</Preset1half_desc>
+<Preset1_title>Équipement seulement</Preset1_title>
+<Preset1_desc>Autorise le port d'armes secondaires, mais rien d'autre. En gros, une extension d'inventaire pratique.</Preset1_desc>
+<Preset2_title>Basique</Preset2_title>
+<Preset2_desc>Une configuration simple. Les personnages peuvent utiliser quelques armes légères et essaieront de s'en servir dans les situations appropriées.</Preset2_desc>
+<Preset3_title>Avancé</Preset3_title>
+<Preset3_desc>Les personnages font preuve de plus de créativité dans leur choix d'armes, tout en restant dans ce qu'on peut attendre de gens ordinaires qui tentent de survivre sur un dangereux monde de la bordure.</Preset3_desc>
+<Preset4_title>Excessif</Preset4_title>
+<Preset4_desc>Prends tout ! Un minigun ? Prends-en deux ! Des lances ? J'en ai toute une collection dans mon sac à dos !</Preset4_desc>
+<Preset5_title>Mode bagarreur</Preset5_title>
+<Preset5_desc>Des armes secondaires de mêlée pour tout le monde.</Preset5_desc>
+
+<SidearmPickupFail_NoFreeSpace>Pas de place disponible</SidearmPickupFail_NoFreeSpace>
+<SidearmPickupFail_TooHeavyForSidearmMelee>Trop lourd pour une arme secondaire de mêlée</SidearmPickupFail_TooHeavyForSidearmMelee>
+<SidearmPickupFail_TooHeavyForSidearmRanged>Trop lourd pour une arme secondaire à distance</SidearmPickupFail_TooHeavyForSidearmRanged>
+<SidearmPickupFail_TooHeavyForSidearm>Trop lourd pour une arme secondaire</SidearmPickupFail_TooHeavyForSidearm>
+<SidearmPickupFail_SidearmsTooHeavyMelee>Équipement de mêlée trop lourd</SidearmPickupFail_SidearmsTooHeavyMelee>
+<SidearmPickupFail_SidearmsTooHeavyRanged>Équipement à distance trop lourd</SidearmPickupFail_SidearmsTooHeavyRanged>
+<SidearmPickupFail_SidearmsTooHeavyInTotal>Équipement trop lourd</SidearmPickupFail_SidearmsTooHeavyInTotal>
+<SidearmPickupFail_NotASidearm>Pas une arme secondaire</SidearmPickupFail_NotASidearm>
+<SidearmPickupFail_NotASidearmMelee>Pas une arme secondaire</SidearmPickupFail_NotASidearmMelee>
+<SidearmPickupFail_NotASidearmRanged>Pas une arme secondaire</SidearmPickupFail_NotASidearmRanged>
+<SidearmPickupFail_AllSlotsFull>Emplacements pleins</SidearmPickupFail_AllSlotsFull>
+<SidearmPickupFail_MeleeSlotsFull>Emplacements de mêlée pleins</SidearmPickupFail_MeleeSlotsFull>
+<SidearmPickupFail_RangedSlotsFull>Emplacements à distance pleins</SidearmPickupFail_RangedSlotsFull>
+<SidearmPickupFail_NotAToolForPacifist>Pas un outil. {0} est incapable de violence.</SidearmPickupFail_NotAToolForPacifist>
+<SidearmPickupFail_NotYetBladelinkBonded>Pas encore lié</SidearmPickupFail_NotYetBladelinkBonded>
+<SidearmPickupPass>Aucun problème</SidearmPickupPass>
+
+<AsSidearm> comme arme secondaire</AsSidearm>
+<AsTool> comme outil</AsTool>
+
+<ConsideredSidearms>Armes secondaires</ConsideredSidearms>
+<NotConsideredSidearms>Pas des armes secondaires</NotConsideredSidearms>
+
+<DrawSidearm_gizmoTitle>Armes secondaires</DrawSidearm_gizmoTitle>
+<DrawSidearm_gizmoTooltip>Clic gauche sur une arme pour la définir comme préférée ou la dégainer.
+Clic droit sur une arme pour la lâcher ou retirer sa préférence.</DrawSidearm_gizmoTooltip>
+
+<SidearmPreference_Ranged>Utiliser les armes à distance.</SidearmPreference_Ranged>
+<SidearmPreference_Skill>Utiliser les armes selon ses compétences ou passions.</SidearmPreference_Skill>
+<SidearmPreference_Melee>Utiliser les armes de mêlée.</SidearmPreference_Melee>
+
+<DrawSidearm_gizmoTooltipRanged>Clic gauche pour définir {0} comme arme à distance par défaut.
+Clic droit pour lâcher {0}.</DrawSidearm_gizmoTooltipRanged>
+<DrawSidearm_gizmoTooltipMelee>Clic gauche pour définir {0} comme arme de mêlée préférée.
+Clic droit pour lâcher {0}.</DrawSidearm_gizmoTooltipMelee>
+<DrawSidearm_gizmoTooltipRangedDefault>Clic gauche pour forcer l'utilisation de {0}.
+Clic droit pour ne plus utiliser {0} comme arme à distance par défaut.</DrawSidearm_gizmoTooltipRangedDefault>
+<DrawSidearm_gizmoTooltipMeleePreferred>Clic gauche pour forcer l'utilisation de {0}.
+Clic droit pour retirer {0} comme arme de mêlée préférée.</DrawSidearm_gizmoTooltipMeleePreferred>
+<DrawSidearm_gizmoTooltipForced>Clic droit pour ne plus forcer l'utilisation de {0}.</DrawSidearm_gizmoTooltipForced>
+<DrawSidearm_gizmoTooltipWhileDrafted>Clic gauche pour forcer l'utilisation de {0} jusqu'à la fin du combat.</DrawSidearm_gizmoTooltipWhileDrafted>
+<DrawSidearm_gizmoTooltipForcedWhileDrafted>Clic droit pour ne plus forcer l'utilisation de {0}.</DrawSidearm_gizmoTooltipForcedWhileDrafted>
+<DrawSidearm_gizmoTooltipMemory>Clic droit pour oublier {0}.</DrawSidearm_gizmoTooltipMemory>
+<DrawSidearm_gizmoTooltipMemoryWhileDrafted>Aucune interaction possible pendant la mobilisation.</DrawSidearm_gizmoTooltipMemoryWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmed>Clic gauche pour définir le combat à mains nues comme option de mêlée préférée.</DrawSidearm_gizmoTooltipUnarmed>
+<DrawSidearm_gizmoTooltipUnarmedPreferred>Clic gauche pour forcer le combat à mains nues.
+Clic droit pour retirer le combat à mains nues comme option de mêlée préférée.</DrawSidearm_gizmoTooltipUnarmedPreferred>
+<DrawSidearm_gizmoTooltipUnarmedForced>Clic droit pour ne plus forcer le combat à mains nues.</DrawSidearm_gizmoTooltipUnarmedForced>
+<DrawSidearm_gizmoTooltipUnarmedWhileDrafted>Clic gauche pour forcer le combat à mains nues jusqu'à la fin du combat.</DrawSidearm_gizmoTooltipUnarmedWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>Clic droit pour ne plus forcer le combat à mains nues.</DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>
+<DrawSidearm_blocked>Arme inutilisable</DrawSidearm_blocked>
+
+<Alert_MissingSidearm_label>Colon sans arme secondaire</Alert_MissingSidearm_label>
+<Alert_MissingSidearm_desc>Il manque une ou plusieurs armes secondaires à ces colons :\n\n{0}</Alert_MissingSidearm_desc>
+
+<Brainscope_PawnNull>Aucun personnage (null)</Brainscope_PawnNull>
+<Brainscope_Idle>Inactif :</Brainscope_Idle>
+<Brainscope_Job>Tâche :</Brainscope_Job>
+<Brainscope_LastJob>Tâche préc. :</Brainscope_LastJob>
+<Brainscope_JobDriver>JobDriver :</Brainscope_JobDriver>
+<Brainscope_DefaultRanged>Dist. déf. :</Brainscope_DefaultRanged>
+<Brainscope_PreferredMelee>Mêlée préf. :</Brainscope_PreferredMelee>
+<Brainscope_Forced>Forcée :</Brainscope_Forced>
+<Brainscope_NoneYet>aucune pour l'instant</Brainscope_NoneYet>
+
+</LanguageData>

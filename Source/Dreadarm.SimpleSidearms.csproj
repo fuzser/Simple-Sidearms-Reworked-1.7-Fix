@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Dreadarm.SimpleSidearms</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net10.0</TargetFramework>
+	<RimWorldDir>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\..\..'))</RimWorldDir>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+	  <HintPath>$(RimWorldDir)\Assembly-CSharp.dll</HintPath>
+    </Reference>
+	<Reference Include="0Harmony">
+	  <HintPath>$(RimWorldDir)\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
+	</Reference>
+    <Reference Include="UnityStubs">
+	  <HintPath>$(RimWorldDir)\UnityStubs.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

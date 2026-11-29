@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <EquipSecondary.reportString>s'équipe d'un(e) TargetA comme arme secondaire.</EquipSecondary.reportString>
+  <ReequipSecondary.reportString>se rééquipe d'un(e) TargetA comme arme secondaire.</ReequipSecondary.reportString>
+  <ReequipSecondaryCombat.reportString>se rééquipe d'un(e) TargetA comme arme secondaire.</ReequipSecondaryCombat.reportString>
+
+</LanguageData>

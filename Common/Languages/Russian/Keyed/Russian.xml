@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<FirstTimeSettingsWarning>Впервые запускаете Simple Sidearms?
+
+Этот значок означает, что настройки мода ещё не открывались. Он исчезнет при первом открытии меню настроек.
+
+Щёлкните, чтобы перейти к настройкам.</FirstTimeSettingsWarning>
+
+<ActiveTab_desc></ActiveTab_desc>
+<ActiveTab_title>Вкладки настроек</ActiveTab_title>
+<ToolAutoSwitch_desc>Должны ли персонажи переключаться на инструменты или оружие, повышающие характеристики для текущей работы?</ToolAutoSwitch_desc>
+<ToolAutoSwitch_title>Автосмена инструментов</ToolAutoSwitch_title>
+<OptimalMelee_desc>Должны ли персонажи автоматически переключаться на оружие ближнего боя с бо́льшим уроном в секунду?</OptimalMelee_desc>
+<OptimalMelee_title>Лучшее оружие ближнего боя</OptimalMelee_title>
+<CQCAutoSwitch_desc>Должны ли персонажи переключаться на запасное оружие ближнего боя, когда их атакуют вплотную?</CQCAutoSwitch_desc>
+<CQCAutoSwitch_title>Автосмена в ближнем бою</CQCAutoSwitch_title>
+<CQCTargetOnly_desc>Должны ли персонажи реагировать только на атаки своей текущей цели?</CQCTargetOnly_desc>
+<CQCTargetOnly_title>Смена только при атаке цели</CQCTargetOnly_title>
+
+<DropMode_desc>В каких ситуациях персонажи могут выронить оружие вместо того, чтобы убрать его в груз?</DropMode_desc>
+<DropMode_title>Когда можно выронить оружие</DropMode_title>
+<FumbleRecoveryChance_title>Шанс не выронить оружие</FumbleRecoveryChance_title>
+<FumbleRecoveryChance_hint>Вертикальная ось: шанс не выронить оружие
+Горизонтальная ось: навык ближнего боя или стрельбы (лучший из двух)</FumbleRecoveryChance_hint>
+<SS_CurveAddPoint>Добавить точку [{0} - {1}]</SS_CurveAddPoint>
+<SS_CurveMovePoint>Переместить точку [{0} - {1}] в [{2} - {3}]</SS_CurveMovePoint>
+<SS_CurveRemovePoint>Удалить точку [{0} - {1}]</SS_CurveRemovePoint>
+
+<ReEquipOutOfCombat_desc>Автоматически подбирать выроненное оружие после боя, когда непосредственная опасность миновала.</ReEquipOutOfCombat_desc>
+<ReEquipOutOfCombat_title>Подбирать выроненное оружие</ReEquipOutOfCombat_title>
+<ReEquipBest_desc>При автоподборе искать лучшее доступное оружие (а не ближайшее).</ReEquipBest_desc>
+<ReEquipBest_title>Подбирать лучшее доступное</ReEquipBest_title>
+<ReEquipInCombat_desc>Автоматически подбирать оружие даже во время боя, если персонаж не сражается прямо сейчас.</ReEquipInCombat_desc>
+<ReEquipInCombat_title>Подбирать во время боя</ReEquipInCombat_title>
+
+<SkipDangerousWeapons_desc>Запретить автоматически брать опасное оружие (коктейли Молотова, осколочные гранаты, ракетомёты и т. п.).</SkipDangerousWeapons_desc>
+<SkipDangerousWeapons_title>Пропускать опасное оружие</SkipDangerousWeapons_title>
+<SkipEMPWeapons_desc>Запретить автоматически брать ЭМИ-оружие, в том числе при выборе оружия вне боя (в бою персонажи автоматически берут ЭМИ-оружие только против механоидов).</SkipEMPWeapons_desc>
+<SkipEMPWeapons_title>Пропускать ЭМИ-оружие</SkipEMPWeapons_title>
+
+<PreserveInventoryInCaravans_desc>Сохранять запасное оружие в грузе нужного персонажа по возвращении каравана. (Экспериментально, реализовано XT-0xFF)</PreserveInventoryInCaravans_desc>
+<PreserveInventoryInCaravans_title>Сохранять запасное оружие в караванах</PreserveInventoryInCaravans_title>
+
+<HideSidearmsInCaravanDialogs_desc>Скрывать запасное оружие в окнах каравана, чтобы случайно его не продать. (Экспериментально, реализовано XT-0xFF)</HideSidearmsInCaravanDialogs_desc>
+<HideSidearmsInCaravanDialogs_title>Скрывать запасное оружие в окнах каравана</HideSidearmsInCaravanDialogs_title>
+
+<ShowAlertsMissingSidearm_desc>Показывать оповещения о поселенцах, которые помнят о запасном оружии, которого у них больше нет и которому не нашлось замены.</ShowAlertsMissingSidearm_desc>
+<ShowAlertsMissingSidearm_title>Оповещать об утерянном запасном оружии</ShowAlertsMissingSidearm_title>
+
+<SidearmsPlaySounds_desc>Проигрывать звуки при смене оружия.</SidearmsPlaySounds_desc>
+<SidearmsPlaySounds_title>Звуки</SidearmsPlaySounds_title>
+<ColonyMechSidearms_desc>Мехи колонии носят и меняют запасное оружие как колонисты: с памятью запасного оружия, кнопкой запасного оружия и автоматической сменой. Мехи со встроенным оружием пропускаются, и мехи никогда не забирают запасное оружие со склада. Уже существующие мехи получают запасное оружие после перезагрузки сохранения. При отключении носимое оружие остаётся в их инвентаре.</ColonyMechSidearms_desc>
+<ColonyMechSidearms_title>Запасное оружие для мехов колонии</ColonyMechSidearms_title>
+
+<ShowBrainscope_desc>Показывать кнопку инструмента разработчика, которая раскрывает внутреннее состояние выбранных персонажей.</ShowBrainscope_desc>
+<ShowBrainscope_title>Показывать Brainscope</ShowBrainscope_title>
+
+<AllowBlockedWeaponUse_desc>Разрешить использовать оружие, которое обычно недоступно (например, оружие с личностью, биокодированное оружие и оружие, ограниченное ролями Ideology). См. XKCD #1172</AllowBlockedWeaponUse_desc>
+<AllowBlockedWeaponUse_title>Разрешить недоступное оружие</AllowBlockedWeaponUse_title>
+
+<LimitCarryInfo_title>Всегда ограничено грузоподъёмностью персонажа</LimitCarryInfo_title>
+
+
+<LimitModeAmount_title>Ограничение всего запасного оружия</LimitModeAmount_title>
+<LimitModeAmountMelee_title>Ограничение всего запасного оружия ближнего боя</LimitModeAmountMelee_title>
+<LimitModeAmountRanged_title>Ограничение всего запасного оружия дальнего боя</LimitModeAmountRanged_title>
+<LimitModeAmount_desc>Какие ограничения действуют на всё запасное оружие вместе.</LimitModeAmount_desc>
+<LimitModeAmountMelee_desc>Какие ограничения действуют на всё запасное оружие ближнего боя вместе.</LimitModeAmountMelee_desc>
+<LimitModeAmountRanged_desc>Какие ограничения действуют на всё запасное оружие дальнего боя вместе.</LimitModeAmountRanged_desc>
+<LimitModeSingle_title>Ограничение одного запасного оружия</LimitModeSingle_title>
+<LimitModeSingleMelee_title>Ограничение одного запасного оружия ближнего боя</LimitModeSingleMelee_title>
+<LimitModeSingleRanged_title>Ограничение одного запасного оружия дальнего боя</LimitModeSingleRanged_title>
+<LimitModeSingle_desc>Какие ограничения действуют на каждое запасное оружие по отдельности.</LimitModeSingle_desc>
+<LimitModeSingleMelee_desc>Какие ограничения действуют на каждое запасное оружие ближнего боя по отдельности.</LimitModeSingleMelee_desc>
+<LimitModeSingleRanged_desc>Какие ограничения действуют на каждое запасное оружие дальнего боя по отдельности.</LimitModeSingleRanged_desc>
+
+<LimitModeAmountTotal_title>Ограничение всего запасного оружия</LimitModeAmountTotal_title>
+<LimitModeAmountTotal_desc>Какие ограничения действуют на всё запасное оружие вместе.</LimitModeAmountTotal_desc>
+
+<MaximumMassAmountAbsolute_desc>Наибольшая общая масса запасного оружия, которую может нести персонаж.</MaximumMassAmountAbsolute_desc>
+<MaximumMassAmountAbsolute_title>Макс. масса запасного оружия</MaximumMassAmountAbsolute_title>
+<MaximumMassAmountRelative_desc>Наибольшая общая масса запасного оружия, которую может нести персонаж, относительно его грузоподъёмности.</MaximumMassAmountRelative_desc>
+<MaximumMassAmountRelative_title>Макс. масса запасного оружия</MaximumMassAmountRelative_title>
+<MaximumMassSingleAbsolute_desc>Наибольшая масса одного запасного оружия, которое может нести персонаж.</MaximumMassSingleAbsolute_desc>
+<MaximumMassSingleAbsolute_title>Макс. масса одного оружия</MaximumMassSingleAbsolute_title>
+<MaximumMassSingleRelative_desc>Наибольшая масса одного запасного оружия, которое может нести персонаж, относительно его грузоподъёмности.</MaximumMassSingleRelative_desc>
+<MaximumMassSingleRelative_title>Макс. масса одного оружия</MaximumMassSingleRelative_title>
+<MaximumSlots_desc>Сколько единиц запасного оружия может нести персонаж.</MaximumSlots_desc>
+<MaximumSlots_title>Ячейки</MaximumSlots_title>
+<RangedCombatAutoSwitchMaxWarmup_desc>После какого процента изготовки персонаж откажется прерывать атаку, чтобы сменить оружие на запасное?</RangedCombatAutoSwitchMaxWarmup_desc>
+<RangedCombatAutoSwitchMaxWarmup_title>Макс. процент изготовки</RangedCombatAutoSwitchMaxWarmup_title>
+<RangedCombatAutoSwitch_desc>Должны ли персонажи при стрельбе переключаться на запасное оружие дальнего боя, подходящее для дистанции?</RangedCombatAutoSwitch_desc>
+<RangedCombatAutoSwitch_title>Лучшее оружие дальнего боя</RangedCombatAutoSwitch_title>
+<SeparateModes_desc>Должны ли оружие ближнего и дальнего боя иметь общие или раздельные ограничения?</SeparateModes_desc>
+<SeparateModes_title>Раздельно ближний/дальний</SeparateModes_title>
+<SpeedSelectionBiasMelee_desc>Насколько персонажи предпочитают оружие с более высокой скоростью атаки.</SpeedSelectionBiasMelee_desc>
+<SpeedSelectionBiasMelee_title>Упор на скорость (ближний бой)</SpeedSelectionBiasMelee_title>
+<SpeedSelectionBiasRanged_desc>Насколько персонажи предпочитают оружие с более быстрой изготовкой.</SpeedSelectionBiasRanged_desc>
+<SpeedSelectionBiasRanged_title>Упор на скорость (дальний бой)</SpeedSelectionBiasRanged_title>
+<MaximumMassAmountRelative_hint>Значения указаны для стандартной грузоподъёмности 35 кг</MaximumMassAmountRelative_hint>
+
+<SidearmSpawnChance_desc>Шанс, что персонаж, появившийся с оружием, получит и запасное оружие.</SidearmSpawnChance_desc>
+<SidearmSpawnChance_title>Шанс появления запасного оружия</SidearmSpawnChance_title>
+<SidearmSpawnChanceDropoff_desc>На сколько снижается шанс появления за каждое дополнительное запасное оружие.</SidearmSpawnChanceDropoff_desc>
+<SidearmSpawnChanceDropoff_title>Снижение шанса за доп. оружие</SidearmSpawnChanceDropoff_title>
+<SidearmBudgetMultiplier_desc>Сколько может стоить запасное оружие относительно стандартного основного оружия.</SidearmBudgetMultiplier_desc>
+<SidearmBudgetMultiplier_title>Множитель бюджета запасного оружия</SidearmBudgetMultiplier_title>
+<SidearmBudgetDropoff_desc>На сколько снижается бюджет за каждое дополнительное запасное оружие.</SidearmBudgetDropoff_desc>
+<SidearmBudgetDropoff_title>Снижение бюджета за доп. оружие</SidearmBudgetDropoff_title>
+<ColonistDefaultWeaponMode_desc>Режим предпочтения оружия по умолчанию для персонажей под управлением игрока.</ColonistDefaultWeaponMode_desc>
+<ColonistDefaultWeaponMode_title>Режим оружия поселенцев по умолчанию</ColonistDefaultWeaponMode_title>
+<NPCDefaultWeaponMode_desc>Режим предпочтения оружия по умолчанию для NPC.</NPCDefaultWeaponMode_desc>
+<NPCDefaultWeaponMode_title>Режим оружия NPC по умолчанию</NPCDefaultWeaponMode_title>
+
+<PrimaryWeaponMode_option_Ranged>Дальний бой</PrimaryWeaponMode_option_Ranged>
+<PrimaryWeaponMode_option_Melee>Ближний бой</PrimaryWeaponMode_option_Melee>
+<PrimaryWeaponMode_option_BySkill>По навыку</PrimaryWeaponMode_option_BySkill>
+<PrimaryWeaponMode_option_ByGenerated>По основному</PrimaryWeaponMode_option_ByGenerated>
+
+
+<LimitModeSingle_option_None>Без ограничений</LimitModeSingle_option_None>
+<LimitModeSingle_option_RelativeWeight>Относительная масса</LimitModeSingle_option_RelativeWeight>
+<LimitModeSingle_option_AbsoluteWeight>Абсолютная масса</LimitModeSingle_option_AbsoluteWeight>
+<LimitModeSingle_option_Selection>Выбранное оружие</LimitModeSingle_option_Selection>
+
+<LimitModeAmount_option_None>Без ограничений</LimitModeAmount_option_None>
+<LimitModeAmount_option_RelativeWeight>Относительная масса</LimitModeAmount_option_RelativeWeight>
+<LimitModeAmount_option_AbsoluteWeight>Абсолютная масса</LimitModeAmount_option_AbsoluteWeight>
+<LimitModeAmount_option_Slots>Ячейки</LimitModeAmount_option_Slots>
+
+<ActiveTab_option_Presets>Пресеты</ActiveTab_option_Presets>
+<ActiveTab_option_Automation>Триггеры</ActiveTab_option_Automation>
+<ActiveTab_option_Allowances>Ограничения</ActiveTab_option_Allowances>
+<ActiveTab_option_Spawning>Появление</ActiveTab_option_Spawning>
+<ActiveTab_option_Misc>Прочее</ActiveTab_option_Misc>
+
+<DropMode_option_Never>Никогда</DropMode_option_Never>
+<DropMode_option_InDistress>При нападении</DropMode_option_InDistress>
+<DropMode_option_InCombat>В бою</DropMode_option_InCombat>
+<DropMode_option_Always>Всегда</DropMode_option_Always>
+
+<Fumbled>Оружие выпало!</Fumbled>
+<Fumbled_dev>Оружие выпало! ({0})</Fumbled_dev>
+
+
+
+<PresetCustom_title>Свой</PresetCustom_title>
+<PresetCustom_desc>Собственные настройки. Выбирается автоматически при любом изменении.</PresetCustom_desc>
+<Preset0_title>Отключено</Preset0_title>
+<Preset0_desc>Все параметры отключены. Хорошая основа для конфигураций, использующих лишь малую часть возможностей мода.</Preset0_desc>
+<Preset1half_title>Облегчённый</Preset1half_title>
+<Preset1half_desc>Разрешает одно лёгкое оружие в качестве запасного.</Preset1half_desc>
+<Preset1_title>Только снаряжение</Preset1_title>
+<Preset1_desc>Разрешает носить запасное оружие, но ничего больше. По сути, удобное расширение груза.</Preset1_desc>
+<Preset2_title>Базовый</Preset2_title>
+<Preset2_desc>Простая настройка. Персонажи могут носить несколько единиц лёгкого оружия и будут стараться применять их в подходящих ситуациях.</Preset2_desc>
+<Preset3_title>Продвинутый</Preset3_title>
+<Preset3_desc>Персонажи выбирают оружие изобретательнее, но всё ещё в пределах того, чего можно ожидать от обычных людей, пытающихся выжить в опасном окраинном мире.</Preset3_desc>
+<Preset4_title>Избыточный</Preset4_title>
+<Preset4_desc>Берите всё! Миниган? Берите два! Копья? У меня в рюкзаке целая коллекция!</Preset4_desc>
+<Preset5_title>Режим драчуна</Preset5_title>
+<Preset5_desc>Запасное оружие ближнего боя для всех.</Preset5_desc>
+
+
+<SidearmPickupFail_NoFreeSpace>Нет свободного места</SidearmPickupFail_NoFreeSpace>
+<SidearmPickupFail_TooHeavyForSidearmMelee>Слишком тяжёлое для запасного оружия ближнего боя</SidearmPickupFail_TooHeavyForSidearmMelee>
+<SidearmPickupFail_TooHeavyForSidearmRanged>Слишком тяжёлое для запасного оружия дальнего боя</SidearmPickupFail_TooHeavyForSidearmRanged>
+<SidearmPickupFail_TooHeavyForSidearm>Слишком тяжёлое для запасного оружия</SidearmPickupFail_TooHeavyForSidearm>
+<SidearmPickupFail_SidearmsTooHeavyMelee>Набор ближнего боя слишком тяжёлый</SidearmPickupFail_SidearmsTooHeavyMelee>
+<SidearmPickupFail_SidearmsTooHeavyRanged>Набор дальнего боя слишком тяжёлый</SidearmPickupFail_SidearmsTooHeavyRanged>
+<SidearmPickupFail_SidearmsTooHeavyInTotal>Набор слишком тяжёлый</SidearmPickupFail_SidearmsTooHeavyInTotal>
+<SidearmPickupFail_NotASidearm>Не запасное оружие</SidearmPickupFail_NotASidearm>
+<SidearmPickupFail_NotASidearmMelee>Не запасное оружие</SidearmPickupFail_NotASidearmMelee>
+<SidearmPickupFail_NotASidearmRanged>Не запасное оружие</SidearmPickupFail_NotASidearmRanged>
+<SidearmPickupFail_AllSlotsFull>Ячейки заняты</SidearmPickupFail_AllSlotsFull>
+<SidearmPickupFail_MeleeSlotsFull>Ячейки ближнего боя заняты</SidearmPickupFail_MeleeSlotsFull>
+<SidearmPickupFail_RangedSlotsFull>Ячейки дальнего боя заняты</SidearmPickupFail_RangedSlotsFull>
+<SidearmPickupFail_NotAToolForPacifist>Не инструмент. {0} не может причинять насилие.</SidearmPickupFail_NotAToolForPacifist>
+<SidearmPickupFail_NotYetBladelinkBonded>Связь ещё не сформирована</SidearmPickupFail_NotYetBladelinkBonded>
+<SidearmPickupPass>Без проблем</SidearmPickupPass>
+<AsSidearm> как запасным оружием</AsSidearm>
+<AsTool> как инструментом</AsTool>
+
+
+
+
+<ConsideredSidearms>Запасное оружие</ConsideredSidearms>
+<NotConsideredSidearms>Не запасное оружие</NotConsideredSidearms>
+
+
+
+<DrawSidearm_gizmoTitle>Запасное оружие</DrawSidearm_gizmoTitle>
+<DrawSidearm_gizmoTooltip>Левый щелчок по оружию делает его предпочтительным или берёт его в руки.
+Правый щелчок по оружию выбрасывает его или снимает предпочтение.</DrawSidearm_gizmoTooltip>
+<SidearmPreference_Ranged>Использовать оружие дальнего боя.</SidearmPreference_Ranged>
+<SidearmPreference_Skill>Использовать оружие по своему навыку или интересу.</SidearmPreference_Skill>
+<SidearmPreference_Melee>Использовать оружие ближнего боя.</SidearmPreference_Melee>
+<DrawSidearm_gizmoTooltipRanged>Левый щелчок: сделать оружием дальнего боя по умолчанию ({0}).
+Правый щелчок: выбросить ({0}).</DrawSidearm_gizmoTooltipRanged>
+<DrawSidearm_gizmoTooltipMelee>Левый щелчок: сделать предпочтительным оружием ближнего боя ({0}).
+Правый щелчок: выбросить ({0}).</DrawSidearm_gizmoTooltipMelee>
+<DrawSidearm_gizmoTooltipRangedDefault>Левый щелчок: использовать принудительно ({0}).
+Правый щелчок: убрать статус оружия дальнего боя по умолчанию ({0}).</DrawSidearm_gizmoTooltipRangedDefault>
+<DrawSidearm_gizmoTooltipMeleePreferred>Левый щелчок: использовать принудительно ({0}).
+Правый щелчок: снять предпочтение ближнего боя ({0}).</DrawSidearm_gizmoTooltipMeleePreferred>
+<DrawSidearm_gizmoTooltipForced>Правый щелчок: отменить принудительное использование ({0}).</DrawSidearm_gizmoTooltipForced>
+<DrawSidearm_gizmoTooltipWhileDrafted>Левый щелчок: использовать принудительно до конца боя ({0}).</DrawSidearm_gizmoTooltipWhileDrafted>
+<DrawSidearm_gizmoTooltipForcedWhileDrafted>Правый щелчок: отменить принудительное использование ({0}).</DrawSidearm_gizmoTooltipForcedWhileDrafted>
+<DrawSidearm_gizmoTooltipMemory>Правый щелчок: забыть об этом оружии ({0}).</DrawSidearm_gizmoTooltipMemory>
+<DrawSidearm_gizmoTooltipMemoryWhileDrafted>Недоступно в режиме призыва.</DrawSidearm_gizmoTooltipMemoryWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmed>Левый щелчок: сделать рукопашный бой предпочтительным вариантом ближнего боя.</DrawSidearm_gizmoTooltipUnarmed>
+<DrawSidearm_gizmoTooltipUnarmedPreferred>Левый щелчок: принудительно сражаться врукопашную.
+Правый щелчок: снять предпочтение рукопашного боя.</DrawSidearm_gizmoTooltipUnarmedPreferred>
+<DrawSidearm_gizmoTooltipUnarmedForced>Правый щелчок: отменить принудительный рукопашный бой.</DrawSidearm_gizmoTooltipUnarmedForced>
+<DrawSidearm_gizmoTooltipUnarmedWhileDrafted>Левый щелчок: принудительно сражаться врукопашную до конца боя.</DrawSidearm_gizmoTooltipUnarmedWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>Правый щелчок: отменить принудительный рукопашный бой.</DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>
+<DrawSidearm_blocked>Оружие недоступно</DrawSidearm_blocked>
+
+<Alert_MissingSidearm_label>Поселенец без запасного оружия</Alert_MissingSidearm_label>
+
+<Alert_MissingSidearm_desc>У этих поселенцев не хватает запасного оружия:\n\n{0}</Alert_MissingSidearm_desc>
+
+<Brainscope_PawnNull>Персонаж отсутствует (null)</Brainscope_PawnNull>
+<Brainscope_Idle>Без дела:</Brainscope_Idle>
+<Brainscope_Job>Работа:</Brainscope_Job>
+<Brainscope_LastJob>Пред. работа:</Brainscope_LastJob>
+<Brainscope_JobDriver>JobDriver:</Brainscope_JobDriver>
+<Brainscope_DefaultRanged>Дальн. умолч.:</Brainscope_DefaultRanged>
+<Brainscope_PreferredMelee>Предп. ближн.:</Brainscope_PreferredMelee>
+<Brainscope_Forced>Принудит.:</Brainscope_Forced>
+<Brainscope_NoneYet>пока нет</Brainscope_NoneYet>
+
+</LanguageData>

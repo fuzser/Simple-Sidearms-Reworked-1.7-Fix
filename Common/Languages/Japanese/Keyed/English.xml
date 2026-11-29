@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+<FirstTimeSettingsWarning>Simple Sidearms を使うのは初めてですか?
+
+このアイコンは,Mod 設定がまだ行われていないことを示しています.設定画面を一度開くと消えます.
+
+クリックして今すぐ設定を開きます.</FirstTimeSettingsWarning>
+
+<ActiveTab_desc></ActiveTab_desc>
+<ActiveTab_title>設定タブ</ActiveTab_title>
+<ToolAutoSwitch_desc>キャラクターが現在の作業に能力ボーナスのある道具や武器へ持ち替えるようにしますか?</ToolAutoSwitch_desc>
+<ToolAutoSwitch_title>道具の自動持ち替え</ToolAutoSwitch_title>
+<OptimalMelee_desc>キャラクターがより DPS の高い近接武器へ自動で持ち替えるようにしますか?</OptimalMelee_desc>
+<OptimalMelee_title>最適な近接武器を使う</OptimalMelee_title>
+<CQCAutoSwitch_desc>近接攻撃を受けたとき,キャラクターが近接用のサイドアームへ持ち替えるようにしますか?</CQCAutoSwitch_desc>
+<CQCAutoSwitch_title>近接戦闘時の自動持ち替え</CQCAutoSwitch_title>
+<CQCTargetOnly_desc>キャラクターが現在の攻撃目標からの攻撃にのみ反応するようにしますか?</CQCTargetOnly_desc>
+<CQCTargetOnly_title>目標からの攻撃時のみ持ち替え</CQCTargetOnly_title>
+
+<DropMode_desc>どのような状況で,キャラクターが武器を所持品にしまえずに取り落としてしまう可能性がありますか?</DropMode_desc>
+<DropMode_title>武器を取り落とす条件</DropMode_title>
+<FumbleRecoveryChance_title>武器を取り落とさない確率</FumbleRecoveryChance_title>
+<FumbleRecoveryChance_hint>縦軸は取り落とさない確率
+横軸は格闘または射撃のスキル (高いほう)</FumbleRecoveryChance_hint>
+<SS_CurveAddPoint>[{0} - {1}] に点を追加</SS_CurveAddPoint>
+<SS_CurveMovePoint>[{0} - {1}] の点を [{2} - {3}] へ移動</SS_CurveMovePoint>
+<SS_CurveRemovePoint>[{0} - {1}] の点を削除</SS_CurveRemovePoint>
+
+<ReEquipOutOfCombat_desc>武器を取り落とした後,戦闘が終わって差し迫った危険がなくなったら自動で装備し直します.</ReEquipOutOfCombat_desc>
+<ReEquipOutOfCombat_title>落とした武器を装備し直す</ReEquipOutOfCombat_title>
+<ReEquipBest_desc>自動で装備し直すとき,最も近い武器ではなく,利用できる最良の武器を探します.</ReEquipBest_desc>
+<ReEquipBest_title>最良の武器を装備し直す</ReEquipBest_title>
+<ReEquipInCombat_desc>戦闘中でも,実際に戦っていないときは武器を自動で装備し直します.</ReEquipInCombat_desc>
+<ReEquipInCombat_title>戦闘中も装備し直す</ReEquipInCombat_title>
+
+<SkipDangerousWeapons_desc>危険な武器 (火炎瓶,破片手榴弾,ロケットランチャーなど) の自動装備を禁止します.</SkipDangerousWeapons_desc>
+<SkipDangerousWeapons_title>危険な武器を除外</SkipDangerousWeapons_title>
+<SkipEMPWeapons_desc>EMP 武器の自動装備を禁止します.待機中の武器選択も含みます (戦闘中は,メカノイドに対してのみ EMP 武器を自動装備します).</SkipEMPWeapons_desc>
+<SkipEMPWeapons_title>EMP 武器を除外</SkipEMPWeapons_title>
+
+<PreserveInventoryInCaravans_desc>キャラバン隊から戻ったとき,サイドアームを正しいキャラクターの所持品に保ちます.(実験的機能,XT-0xFF による実装)</PreserveInventoryInCaravans_desc>
+<PreserveInventoryInCaravans_title>キャラバン隊でもサイドアームを保持</PreserveInventoryInCaravans_title>
+
+<HideSidearmsInCaravanDialogs_desc>誤って売却しないよう,キャラバン隊の画面でサイドアームを非表示にします.(実験的機能,XT-0xFF による実装)</HideSidearmsInCaravanDialogs_desc>
+<HideSidearmsInCaravanDialogs_title>キャラバン隊の画面でサイドアームを隠す</HideSidearmsInCaravanDialogs_title>
+
+<ShowAlertsMissingSidearm_desc>持っていたはずのサイドアームを失い,代わりも見つけられない入植者がいるときに警告を表示します.</ShowAlertsMissingSidearm_desc>
+<ShowAlertsMissingSidearm_title>サイドアーム紛失の警告を表示</ShowAlertsMissingSidearm_title>
+
+<SidearmsPlaySounds_desc>武器を持ち替えるときに効果音を鳴らします.</SidearmsPlaySounds_desc>
+<SidearmsPlaySounds_title>効果音を鳴らす</SidearmsPlaySounds_title>
+<ColonyMechSidearms_desc>コロニーのメカが入植者と同じようにサイドアームを持ち替えられるようにします（サイドアームの記憶、サイドアームのボタン、自動切り替え）。武器が内蔵されたメカは対象外で、メカが保管場所からサイドアームを取りに行くことはありません。既存のメカはセーブを読み込み直した後にサイドアームを使えるようになります。オフにしても、持っている武器はインベントリに残ります。</ColonyMechSidearms_desc>
+<ColonyMechSidearms_title>コロニーのメカにサイドアーム</ColonyMechSidearms_title>
+
+<ShowBrainscope_desc>選択したキャラクターの内部状態を表示する開発者用ギズモを表示します.</ShowBrainscope_desc>
+<ShowBrainscope_title>Brainscope を表示</ShowBrainscope_title>
+
+<AllowBlockedWeaponUse_desc>通常は使用できない武器 (ペルソナ武器,バイオコード武器,思想の役割専用武器など) の使用を許可します.XKCD #1172 も参照</AllowBlockedWeaponUse_desc>
+<AllowBlockedWeaponUse_title>使用不可の武器を許可</AllowBlockedWeaponUse_title>
+
+<LimitCarryInfo_title>常にキャラクターの輸送能力による制限を受けます</LimitCarryInfo_title>
+
+
+<LimitModeAmount_title>サイドアーム全体の制限方式</LimitModeAmount_title>
+<LimitModeAmountMelee_title>近接サイドアーム全体の制限方式</LimitModeAmountMelee_title>
+<LimitModeAmountRanged_title>遠距離サイドアーム全体の制限方式</LimitModeAmountRanged_title>
+<LimitModeAmount_desc>すべてのサイドアームに対する制限です.</LimitModeAmount_desc>
+<LimitModeAmountMelee_desc>すべての近接サイドアームに対する制限です.</LimitModeAmountMelee_desc>
+<LimitModeAmountRanged_desc>すべての遠距離サイドアームに対する制限です.</LimitModeAmountRanged_desc>
+<LimitModeSingle_title>個別サイドアームの制限方式</LimitModeSingle_title>
+<LimitModeSingleMelee_title>個別近接サイドアームの制限方式</LimitModeSingleMelee_title>
+<LimitModeSingleRanged_title>個別遠距離サイドアームの制限方式</LimitModeSingleRanged_title>
+<LimitModeSingle_desc>サイドアーム 1 つごとに対する制限です.</LimitModeSingle_desc>
+<LimitModeSingleMelee_desc>近接サイドアーム 1 つごとに対する制限です.</LimitModeSingleMelee_desc>
+<LimitModeSingleRanged_desc>遠距離サイドアーム 1 つごとに対する制限です.</LimitModeSingleRanged_desc>
+
+<LimitModeAmountTotal_title>サイドアーム全体の制限方式</LimitModeAmountTotal_title>
+<LimitModeAmountTotal_desc>すべてのサイドアームに対する制限です.</LimitModeAmountTotal_desc>
+
+<MaximumMassAmountAbsolute_desc>キャラクターが持てるサイドアームの合計重量の上限です.</MaximumMassAmountAbsolute_desc>
+<MaximumMassAmountAbsolute_title>サイドアームの最大重量</MaximumMassAmountAbsolute_title>
+<MaximumMassAmountRelative_desc>キャラクターが持てるサイドアームの合計重量の上限 (輸送能力に対する割合) です.</MaximumMassAmountRelative_desc>
+<MaximumMassAmountRelative_title>サイドアームの最大重量</MaximumMassAmountRelative_title>
+<MaximumMassSingleAbsolute_desc>キャラクターが持てるサイドアーム 1 つあたりの重量の上限です.</MaximumMassSingleAbsolute_desc>
+<MaximumMassSingleAbsolute_title>1 つあたりの最大重量</MaximumMassSingleAbsolute_title>
+<MaximumMassSingleRelative_desc>キャラクターが持てるサイドアーム 1 つあたりの重量の上限 (輸送能力に対する割合) です.</MaximumMassSingleRelative_desc>
+<MaximumMassSingleRelative_title>1 つあたりの最大重量</MaximumMassSingleRelative_title>
+<MaximumSlots_desc>キャラクターが持てるサイドアームの数です.</MaximumSlots_desc>
+<MaximumSlots_title>スロット数</MaximumSlots_title>
+<RangedCombatAutoSwitchMaxWarmup_desc>攻撃の準備がどこまで進んだら,サイドアームへの持ち替えのために攻撃を中断しなくなるかのしきい値です.</RangedCombatAutoSwitchMaxWarmup_desc>
+<RangedCombatAutoSwitchMaxWarmup_title>準備時間の上限 (%)</RangedCombatAutoSwitchMaxWarmup_title>
+<RangedCombatAutoSwitch_desc>遠距離攻撃時,キャラクターが距離に適した遠距離サイドアームへ持ち替えるようにしますか?</RangedCombatAutoSwitch_desc>
+<RangedCombatAutoSwitch_title>最適な遠距離武器を使う</RangedCombatAutoSwitch_title>
+<SeparateModes_desc>近接武器と遠距離武器で制限を共通にするか,別々にするかを選びます.</SeparateModes_desc>
+<SeparateModes_title>近接/遠距離を分ける</SeparateModes_title>
+<SpeedSelectionBiasMelee_desc>攻撃速度の速い武器をどれだけ優先して選ぶかです.</SpeedSelectionBiasMelee_desc>
+<SpeedSelectionBiasMelee_title>速度優先度 (近接)</SpeedSelectionBiasMelee_title>
+<SpeedSelectionBiasRanged_desc>準備時間の短い武器をどれだけ優先して選ぶかです.</SpeedSelectionBiasRanged_desc>
+<SpeedSelectionBiasRanged_title>速度優先度 (遠距離)</SpeedSelectionBiasRanged_title>
+<MaximumMassAmountRelative_hint>表示は標準の輸送能力 35 kg を想定しています</MaximumMassAmountRelative_hint>
+
+<SidearmSpawnChance_desc>武器を持って出現するキャラクターが,サイドアームも持っている確率です.</SidearmSpawnChance_desc>
+<SidearmSpawnChance_title>サイドアーム出現率</SidearmSpawnChance_title>
+<SidearmSpawnChanceDropoff_desc>サイドアームが 1 つ増えるごとに,出現率が下がる量です.</SidearmSpawnChanceDropoff_desc>
+<SidearmSpawnChanceDropoff_title>追加分の出現率の減少</SidearmSpawnChanceDropoff_title>
+<SidearmBudgetMultiplier_desc>サイドアームの価値の上限です.デフォルトの主武器を基準にします.</SidearmBudgetMultiplier_desc>
+<SidearmBudgetMultiplier_title>サイドアームの予算倍率</SidearmBudgetMultiplier_title>
+<SidearmBudgetDropoff_desc>サイドアームが 1 つ増えるごとに,予算が減る量です.</SidearmBudgetDropoff_desc>
+<SidearmBudgetDropoff_title>追加分の予算の減少</SidearmBudgetDropoff_title>
+<ColonistDefaultWeaponMode_desc>プレイヤーが操作する入植者の,デフォルトの武器優先方式です.</ColonistDefaultWeaponMode_desc>
+<ColonistDefaultWeaponMode_title>入植者のデフォルトの武器方式</ColonistDefaultWeaponMode_title>
+<NPCDefaultWeaponMode_desc>NPC の,デフォルトの武器優先方式です.</NPCDefaultWeaponMode_desc>
+<NPCDefaultWeaponMode_title>NPC のデフォルトの武器方式</NPCDefaultWeaponMode_title>
+
+<PrimaryWeaponMode_option_Ranged>遠距離</PrimaryWeaponMode_option_Ranged>
+<PrimaryWeaponMode_option_Melee>近接</PrimaryWeaponMode_option_Melee>
+<PrimaryWeaponMode_option_BySkill>スキルによる</PrimaryWeaponMode_option_BySkill>
+<PrimaryWeaponMode_option_ByGenerated>主武器による</PrimaryWeaponMode_option_ByGenerated>
+
+
+<LimitModeSingle_option_None>制限なし</LimitModeSingle_option_None>
+<LimitModeSingle_option_RelativeWeight>重量 (割合)</LimitModeSingle_option_RelativeWeight>
+<LimitModeSingle_option_AbsoluteWeight>重量 (絶対値)</LimitModeSingle_option_AbsoluteWeight>
+<LimitModeSingle_option_Selection>武器を指定</LimitModeSingle_option_Selection>
+
+<LimitModeAmount_option_None>制限なし</LimitModeAmount_option_None>
+<LimitModeAmount_option_RelativeWeight>重量 (割合)</LimitModeAmount_option_RelativeWeight>
+<LimitModeAmount_option_AbsoluteWeight>重量 (絶対値)</LimitModeAmount_option_AbsoluteWeight>
+<LimitModeAmount_option_Slots>スロット数</LimitModeAmount_option_Slots>
+
+<ActiveTab_option_Presets>プリセット</ActiveTab_option_Presets>
+<ActiveTab_option_Automation>自動化</ActiveTab_option_Automation>
+<ActiveTab_option_Allowances>制限</ActiveTab_option_Allowances>
+<ActiveTab_option_Spawning>出現</ActiveTab_option_Spawning>
+<ActiveTab_option_Misc>その他</ActiveTab_option_Misc>
+
+<DropMode_option_Never>しない</DropMode_option_Never>
+<DropMode_option_InDistress>窮地のとき</DropMode_option_InDistress>
+<DropMode_option_InCombat>戦闘中</DropMode_option_InCombat>
+<DropMode_option_Always>常に</DropMode_option_Always>
+
+<Fumbled>取り落とした!</Fumbled>
+<Fumbled_dev>取り落とした! ({0})</Fumbled_dev>
+
+
+
+<PresetCustom_title>カスタム</PresetCustom_title>
+<PresetCustom_desc>カスタム設定です.設定を変更すると自動で選択されます.</PresetCustom_desc>
+<Preset0_title>無効</Preset0_title>
+<Preset0_desc>すべてのオプションを無効にします.この Mod の機能を一部だけ使う設定の土台に向いています.</Preset0_desc>
+<Preset1half_title>ライト</Preset1half_title>
+<Preset1half_desc>軽い武器を 1 つだけサイドアームとして持てます.</Preset1half_desc>
+<Preset1_title>装備のみ</Preset1_title>
+<Preset1_desc>サイドアームを装備できるだけで,それ以外は何もしません.実質的には便利な所持品の拡張です.</Preset1_desc>
+<Preset2_title>基本</Preset2_title>
+<Preset2_desc>シンプルな設定です.キャラクターは軽い武器をいくつか持ち,状況に応じて使い分けようとします.</Preset2_desc>
+<Preset3_title>上級</Preset3_title>
+<Preset3_desc>キャラクターは武器選びにより工夫を凝らしますが,危険な辺境惑星で生き延びようとする普通の人々に可能な範囲にとどまります.</Preset3_desc>
+<Preset4_title>過剰</Preset4_title>
+<Preset4_desc>全部持っていけ! ミニガン? 2 丁持っていけ! 槍? リュックにコレクションが丸ごと入ってるぞ!</Preset4_desc>
+<Preset5_title>格闘家モード</Preset5_title>
+<Preset5_desc>全員に近接サイドアームを.</Preset5_desc>
+
+
+<SidearmPickupFail_NoFreeSpace>空きがない</SidearmPickupFail_NoFreeSpace>
+<SidearmPickupFail_TooHeavyForSidearmMelee>近接サイドアームとしては重すぎる</SidearmPickupFail_TooHeavyForSidearmMelee>
+<SidearmPickupFail_TooHeavyForSidearmRanged>遠距離サイドアームとしては重すぎる</SidearmPickupFail_TooHeavyForSidearmRanged>
+<SidearmPickupFail_TooHeavyForSidearm>サイドアームとしては重すぎる</SidearmPickupFail_TooHeavyForSidearm>
+<SidearmPickupFail_SidearmsTooHeavyMelee>近接装備が重すぎる</SidearmPickupFail_SidearmsTooHeavyMelee>
+<SidearmPickupFail_SidearmsTooHeavyRanged>遠距離装備が重すぎる</SidearmPickupFail_SidearmsTooHeavyRanged>
+<SidearmPickupFail_SidearmsTooHeavyInTotal>装備が重すぎる</SidearmPickupFail_SidearmsTooHeavyInTotal>
+<SidearmPickupFail_NotASidearm>サイドアームではない</SidearmPickupFail_NotASidearm>
+<SidearmPickupFail_NotASidearmMelee>サイドアームではない</SidearmPickupFail_NotASidearmMelee>
+<SidearmPickupFail_NotASidearmRanged>サイドアームではない</SidearmPickupFail_NotASidearmRanged>
+<SidearmPickupFail_AllSlotsFull>スロットが満杯</SidearmPickupFail_AllSlotsFull>
+<SidearmPickupFail_MeleeSlotsFull>近接スロットが満杯</SidearmPickupFail_MeleeSlotsFull>
+<SidearmPickupFail_RangedSlotsFull>遠距離スロットが満杯</SidearmPickupFail_RangedSlotsFull>
+<SidearmPickupFail_NotAToolForPacifist>道具ではありません.{0}は暴力行為ができません.</SidearmPickupFail_NotAToolForPacifist>
+<SidearmPickupFail_NotYetBladelinkBonded>まだ絆を結んでいない</SidearmPickupFail_NotYetBladelinkBonded>
+<SidearmPickupPass>問題なし</SidearmPickupPass>
+<AsSidearm> (サイドアームとして)</AsSidearm>
+<AsTool> (道具として)</AsTool>
+
+
+
+
+<ConsideredSidearms>サイドアーム</ConsideredSidearms>
+<NotConsideredSidearms>サイドアーム以外</NotConsideredSidearms>
+
+
+
+<DrawSidearm_gizmoTitle>サイドアーム</DrawSidearm_gizmoTitle>
+<DrawSidearm_gizmoTooltip>武器を左クリックすると,優先武器に設定するか,その武器を構えます.
+武器を右クリックすると,手放すか,優先設定を解除します.</DrawSidearm_gizmoTooltip>
+<SidearmPreference_Ranged>遠距離武器を使う.</SidearmPreference_Ranged>
+<SidearmPreference_Skill>自分のスキルや情熱に応じた武器を使う.</SidearmPreference_Skill>
+<SidearmPreference_Melee>近接武器を使う.</SidearmPreference_Melee>
+<DrawSidearm_gizmoTooltipRanged>左クリックで{0}をデフォルトの遠距離武器に設定します.
+右クリックで{0}を手放します.</DrawSidearm_gizmoTooltipRanged>
+<DrawSidearm_gizmoTooltipMelee>左クリックで{0}を優先の近接武器に設定します.
+右クリックで{0}を手放します.</DrawSidearm_gizmoTooltipMelee>
+<DrawSidearm_gizmoTooltipRangedDefault>左クリックで{0}の使用を強制します.
+右クリックで{0}のデフォルトの遠距離武器の設定を解除します.</DrawSidearm_gizmoTooltipRangedDefault>
+<DrawSidearm_gizmoTooltipMeleePreferred>左クリックで{0}の使用を強制します.
+右クリックで{0}の近接武器の優先設定を解除します.</DrawSidearm_gizmoTooltipMeleePreferred>
+<DrawSidearm_gizmoTooltipForced>右クリックで{0}の使用の強制を解除します.</DrawSidearm_gizmoTooltipForced>
+<DrawSidearm_gizmoTooltipWhileDrafted>左クリックで,戦闘終了まで{0}の使用を強制します.</DrawSidearm_gizmoTooltipWhileDrafted>
+<DrawSidearm_gizmoTooltipForcedWhileDrafted>右クリックで{0}の使用の強制を解除します.</DrawSidearm_gizmoTooltipForcedWhileDrafted>
+<DrawSidearm_gizmoTooltipMemory>右クリックで{0}のことを忘れさせます.</DrawSidearm_gizmoTooltipMemory>
+<DrawSidearm_gizmoTooltipMemoryWhileDrafted>徴兵中は操作できません.</DrawSidearm_gizmoTooltipMemoryWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmed>左クリックで素手での戦闘を近接の優先選択肢に設定します.</DrawSidearm_gizmoTooltipUnarmed>
+<DrawSidearm_gizmoTooltipUnarmedPreferred>左クリックで素手での戦闘を強制します.
+右クリックで素手での戦闘の優先設定を解除します.</DrawSidearm_gizmoTooltipUnarmedPreferred>
+<DrawSidearm_gizmoTooltipUnarmedForced>右クリックで素手での戦闘の強制を解除します.</DrawSidearm_gizmoTooltipUnarmedForced>
+<DrawSidearm_gizmoTooltipUnarmedWhileDrafted>左クリックで,戦闘終了まで素手での戦闘を強制します.</DrawSidearm_gizmoTooltipUnarmedWhileDrafted>
+<DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>右クリックで素手での戦闘の強制を解除します.</DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>
+<DrawSidearm_blocked>使用できない武器</DrawSidearm_blocked>
+
+<Alert_MissingSidearm_label>サイドアームを失った入植者</Alert_MissingSidearm_label>
+
+<Alert_MissingSidearm_desc>次の入植者はサイドアームを 1 つ以上失っています:\n\n{0}</Alert_MissingSidearm_desc>
+
+<Brainscope_PawnNull>キャラクターが null です</Brainscope_PawnNull>
+<Brainscope_Idle>待機中:</Brainscope_Idle>
+<Brainscope_Job>仕事:</Brainscope_Job>
+<Brainscope_LastJob>前の仕事:</Brainscope_LastJob>
+<Brainscope_JobDriver>JobDriver:</Brainscope_JobDriver>
+<Brainscope_DefaultRanged>デフォルト遠距離:</Brainscope_DefaultRanged>
+<Brainscope_PreferredMelee>優先近接:</Brainscope_PreferredMelee>
+<Brainscope_Forced>強制:</Brainscope_Forced>
+<Brainscope_NoneYet>まだなし</Brainscope_NoneYet>
+
+</LanguageData>

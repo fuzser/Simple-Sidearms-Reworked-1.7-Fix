@@ -1,0 +1,10 @@
+Upstream Simple Sidearms by PeteTimesSix
+https://github.com/PeteTimesSix/SimpleSidearms
+https://steamcommunity.com/sharedfiles/filedetails/?id=927155256
+Baseline: 093d15fe29bf923051bebe0e7289cbabd4177f46
+
+The upstream tree at this baseline has no project-level LICENSE or NOTICE file.
+This record does not grant a new licence for inherited code, textures or
+translations. Existing source and assembly notices are retained. Original
+contributors and translators retain their credit and rights in their work.
+Dreadarm independently maintains this rework; it is not an endorsed release.

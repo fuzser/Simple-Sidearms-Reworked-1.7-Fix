@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Concept_SimpleSidearmsBasic.label>SS: サイドアーム</Concept_SimpleSidearmsBasic.label>
+  <Concept_SimpleSidearmsBasic.helpText>Simple Sidearms\n\n武器をサイドアームとして装備するには,武器を右クリックして「装備する (サイドアームとして)」の項目を選びます.\n\nデフォルトでは,入植者は最もスキルが高いか情熱を持つ種類の武器を使います.遠距離武器の使い手は,接近戦になると近接武器に持ち替えます.この挙動は Mod 設定で変更できます.</Concept_SimpleSidearmsBasic.helpText>
+
+  <Concept_SidearmsDropping.label>SS: サイドアームを手放す</Concept_SidearmsDropping.label>
+  <Concept_SidearmsDropping.helpText>背景が灰色のサイドアームは,現在入植者の所持品にあり,使用できます.右クリックで手放します.</Concept_SidearmsDropping.helpText>
+
+  <Concept_SidearmsMissing.label>SS: 失われたサイドアーム</Concept_SidearmsMissing.label>
+  <Concept_SidearmsMissing.helpText>背景が暗い紫色のサイドアームは,現在入植者の装備から失われています.見つかりさえすれば,入植者はできるだけ早く代わりを手に入れようとします.右クリックでそのサイドアームを忘れさせます.</Concept_SidearmsMissing.helpText>
+
+  <Concept_SimpleSidearmsPreference.label>SS: 武器の優先設定</Concept_SimpleSidearmsPreference.label>
+  <Concept_SimpleSidearmsPreference.helpText>サイドアームの使い方は入植者ごとに設定できます.選択肢は次のとおりです: \n遠距離武器を使う\n入植者が情熱を持つかスキルの高い武器を使う\n近接武器を使う</Concept_SimpleSidearmsPreference.helpText>
+
+  <Concept_SimpleSidearmsAdvancedRanged.label>SS: 高度な操作 (遠距離)</Concept_SimpleSidearmsAdvancedRanged.label>
+  <Concept_SimpleSidearmsAdvancedRanged.helpText>持っている遠距離武器を左クリックすると,デフォルトの遠距離武器に設定します.入植者の武器の優先設定が遠距離 (または,遠距離武器のスキルのほうが高い入植者でスキルによる設定) の場合,戦闘中でないときはこの武器を装備します.狩猟のときにもこの武器を使います.\n\nデフォルトの遠距離武器をもう一度クリックすると,距離や DPS に関係なくその武器の使用を強制します.\n\n右クリックで強制使用やデフォルト設定を解除します.</Concept_SimpleSidearmsAdvancedRanged.helpText>
+
+  <Concept_SimpleSidearmsAdvancedMelee.label>SS: 高度な操作 (近接)</Concept_SimpleSidearmsAdvancedMelee.label>
+  <Concept_SimpleSidearmsAdvancedMelee.helpText>持っている近接武器を左クリックすると,優先の近接武器に設定します.自動化が有効な間,武器の優先設定が近接 (または,近接武器のスキルのほうが高い入植者でスキルによる設定) のときや,接近戦を強いられたときに,入植者はこの武器を使います.\n\n優先の近接武器をもう一度クリックすると,常にその武器の使用を強制します.\n\n右クリックで強制使用や優先設定を解除します.</Concept_SimpleSidearmsAdvancedMelee.helpText>
+
+  <Concept_SimpleSidearmsAdvancedDrafted.label>SS: 高度な操作 (徴兵中)</Concept_SimpleSidearmsAdvancedDrafted.label>
+  <Concept_SimpleSidearmsAdvancedDrafted.helpText>徴兵中に持っている武器を左クリックすると,戦闘終了までその武器の使用を強制します.\n\nサイドアームの装備に関する変更の多くは,徴兵されていないときにしか行えない点に注意してください.</Concept_SimpleSidearmsAdvancedDrafted.helpText>
+
+  <Concept_SimpleSidearmsLosingWeapons.label>SS: 武器を失う</Concept_SimpleSidearmsLosingWeapons.label>
+  <Concept_SimpleSidearmsLosingWeapons.helpText>設定によっては,Simple Sidearms によって入植者がさまざまな状況で武器を取り落とすことがあります (デフォルトでは近接攻撃を受けたとき).心配はいりません.入植者は戦闘後に武器を回収します.\n\nこれはカスタマイズできる機能です.詳しくは Mod 設定画面を確認してください.</Concept_SimpleSidearmsLosingWeapons.helpText>
+
+</LanguageData>

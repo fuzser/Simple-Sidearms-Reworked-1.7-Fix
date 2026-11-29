@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Races inherit BasePawn's comps; the comp keeps itself only on races that carry sidearms (SidearmCarriers). -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="BasePawn"]/comps</xpath>
+    <value>
+      <li Class="Dreadarm.SimpleSidearms.Rimworld.CompProperties_SidearmMemory" />
+    </value>
+  </Operation>
+  <!-- Races that cut comp inheritance (DLC and modded races, under any def element name) miss BasePawn's list. Core
+       has none. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/*[race]/comps[@Inherit="False" or @Inherit="false"]</xpath>
+    <success>Always</success>
+    <value>
+      <li Class="Dreadarm.SimpleSidearms.Rimworld.CompProperties_SidearmMemory" />
+    </value>
+  </Operation>
+</Patch>

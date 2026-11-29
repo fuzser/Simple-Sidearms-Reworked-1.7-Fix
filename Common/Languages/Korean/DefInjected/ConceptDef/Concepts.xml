@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Concept_SimpleSidearmsBasic.label>SS: 보조 무기</Concept_SimpleSidearmsBasic.label>
+  <Concept_SimpleSidearmsBasic.helpText>Simple Sidearms\n\n무기를 보조 무기로 착용하려면 무기를 오른쪽 클릭하고 보조 무기 착용 옵션을 선택하세요.\n\n기본적으로 정착민은 가장 기술이 높거나 열정이 있는 종류의 무기를 사용합니다. 원거리 무기를 쓰는 정착민은 근접전에 휘말리면 근접 무기로 전환하기도 합니다. 이 동작은 모드 설정에서 바꿀 수 있습니다.</Concept_SimpleSidearmsBasic.helpText>
+
+  <Concept_SidearmsDropping.label>SS: 보조 무기 떨어뜨리기</Concept_SidearmsDropping.label>
+  <Concept_SidearmsDropping.helpText>배경이 회색인 보조 무기는 현재 정착민의 소지품에 있으며 사용할 수 있습니다. 오른쪽 클릭하면 떨어뜨립니다.</Concept_SidearmsDropping.helpText>
+
+  <Concept_SidearmsMissing.label>SS: 잃어버린 보조 무기</Concept_SidearmsMissing.label>
+  <Concept_SidearmsMissing.helpText>배경이 짙은 보라색인 보조 무기는 현재 정착민의 장비 구성에서 빠져 있습니다. 정착민은 대체할 무기를 찾을 수 있다면 가능한 한 빨리 채워 넣으려 합니다. 오른쪽 클릭하면 그 보조 무기를 잊습니다.</Concept_SidearmsMissing.helpText>
+
+  <Concept_SimpleSidearmsPreference.label>SS: 무기 선호</Concept_SimpleSidearmsPreference.label>
+  <Concept_SimpleSidearmsPreference.helpText>보조 무기 사용 방식은 정착민마다 따로 설정할 수 있습니다. 선택지는 다음과 같습니다: \n원거리 무기 사용\n정착민의 열정이나 기술에 맞는 무기 사용 \n근접 무기 사용</Concept_SimpleSidearmsPreference.helpText>
+
+  <Concept_SimpleSidearmsAdvancedRanged.label>SS: 고급 조작 (원거리)</Concept_SimpleSidearmsAdvancedRanged.label>
+  <Concept_SimpleSidearmsAdvancedRanged.helpText>지니고 있는 원거리 무기를 왼쪽 클릭하면 기본 원거리 무기로 설정합니다. 정착민의 무기 선호가 원거리로 설정되어 있으면(또는 기술 기준이면서 사격 기술이 더 높으면), 직접 전투 중이 아닐 때 이 무기를 착용합니다. 사냥할 때도 이 무기를 사용합니다. \n\n기본 원거리 무기를 다시 클릭하면 사거리나 초당 피해량에 관계없이 강제로 사용합니다. \n\n오른쪽 클릭하면 강제 사용이나 기본 설정을 해제합니다.</Concept_SimpleSidearmsAdvancedRanged.helpText>
+
+  <Concept_SimpleSidearmsAdvancedMelee.label>SS: 고급 조작 (근접)</Concept_SimpleSidearmsAdvancedMelee.label>
+  <Concept_SimpleSidearmsAdvancedMelee.helpText>지니고 있는 근접 무기를 왼쪽 클릭하면 선호 근접 무기로 설정합니다. 자동화가 켜져 있으면, 정착민은 무기 선호가 근접으로 설정되어 있을 때(또는 기술 기준이면서 격투 기술이 더 높을 때)와 근접전에 휘말렸을 때 이 무기를 사용합니다. \n\n선호 근접 무기를 다시 클릭하면 항상 강제로 사용합니다. \n\n오른쪽 클릭하면 강제 사용이나 선호 설정을 해제합니다.</Concept_SimpleSidearmsAdvancedMelee.helpText>
+
+  <Concept_SimpleSidearmsAdvancedDrafted.label>SS: 고급 조작 (소집)</Concept_SimpleSidearmsAdvancedDrafted.label>
+  <Concept_SimpleSidearmsAdvancedDrafted.helpText>소집 중에 지니고 있는 무기를 왼쪽 클릭하면 전투가 끝날 때까지 강제로 사용합니다. \n\n보조 무기 구성을 바꾸는 대부분의 조작은 소집 상태가 아닐 때만 할 수 있습니다.</Concept_SimpleSidearmsAdvancedDrafted.helpText>
+
+  <Concept_SimpleSidearmsLosingWeapons.label>SS: 무기 잃어버리기</Concept_SimpleSidearmsLosingWeapons.label>
+  <Concept_SimpleSidearmsLosingWeapons.helpText>설정에 따라 Simple Sidearms는 여러 상황에서 정착민이 무기를 떨어뜨리게 할 수 있습니다(기본값은 근접 공격을 받을 때). 걱정하지 마세요. 정착민은 싸움이 끝나면 무기를 되찾으러 갑니다. \n\n이 기능은 직접 조정할 수 있습니다. 자세한 내용은 모드 설정 창을 확인하세요.</Concept_SimpleSidearmsLosingWeapons.helpText>
+
+</LanguageData>

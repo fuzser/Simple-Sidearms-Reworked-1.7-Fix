@@ -1,0 +1,7 @@
+Source/bin/
+Source/obj/
+1.6/
+About/PublishedFileId.txt
+*.user
+*.suo
+*.log

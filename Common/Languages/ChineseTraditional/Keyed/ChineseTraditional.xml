@@ -1,0 +1,210 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <FirstTimeSettingsWarning>第一次使用 Simple Sidearms？
+
+這個圖示表示此模組的設定尚未調整過。第一次開啟設定選單後，它就會消失。
+
+點擊立即前往設定。</FirstTimeSettingsWarning>
+
+  <ActiveTab_desc></ActiveTab_desc>
+  <ActiveTab_title>設定分頁</ActiveTab_title>
+  <ToolAutoSwitch_desc>角色是否應依目前的工作，自動切換為具有對應屬性加成的工具或武器？</ToolAutoSwitch_desc>
+  <ToolAutoSwitch_title>自動切換工具</ToolAutoSwitch_title>
+  <OptimalMelee_desc>角色是否應自動切換為 DPS 更高的近戰武器？</OptimalMelee_desc>
+  <OptimalMelee_title>使用最佳近戰武器</OptimalMelee_title>
+  <CQCAutoSwitch_desc>角色遭受近戰攻擊時，是否應切換為攜帶的近戰副武器？</CQCAutoSwitch_desc>
+  <CQCAutoSwitch_title>近戰自動切換</CQCAutoSwitch_title>
+  <CQCTargetOnly_desc>角色是否只對目前目標發動的攻擊做出反應？</CQCTargetOnly_desc>
+  <CQCTargetOnly_title>僅在遭目標攻擊時切換</CQCTargetOnly_title>
+
+  <DropMode_desc>在哪些情況下，角色可能手忙腳亂而讓武器掉在地上，而不是收進物品欄？</DropMode_desc>
+  <DropMode_title>武器脫手條件</DropMode_title>
+  <FumbleRecoveryChance_title>避免武器脫手的機率</FumbleRecoveryChance_title>
+  <FumbleRecoveryChance_hint>縱軸為避免脫手的機率
+橫軸為格鬥或射擊技能（取較高者）</FumbleRecoveryChance_hint>
+  <SS_CurveAddPoint>在 [{0} - {1}] 新增節點</SS_CurveAddPoint>
+  <SS_CurveMovePoint>將 [{0} - {1}] 的節點移至 [{2} - {3}]</SS_CurveMovePoint>
+  <SS_CurveRemovePoint>移除 [{0} - {1}] 的節點</SS_CurveRemovePoint>
+
+  <ReEquipOutOfCombat_desc>武器掉落後，在戰鬥結束且脫離眼前的危險時自動重新裝備。</ReEquipOutOfCombat_desc>
+  <ReEquipOutOfCombat_title>重新裝備掉落的武器</ReEquipOutOfCombat_title>
+  <ReEquipBest_desc>自動重新裝備時會尋找可用的最佳武器（而不是最近的武器）。</ReEquipBest_desc>
+  <ReEquipBest_title>重新裝備最佳可用武器</ReEquipBest_title>
+  <ReEquipInCombat_desc>即使在戰鬥中，只要沒有正在交戰，也會自動重新裝備武器。</ReEquipInCombat_desc>
+  <ReEquipInCombat_title>戰鬥中重新裝備</ReEquipInCombat_title>
+  <SkipDangerousWeapons_desc>不自動裝備危險武器（莫洛托夫燃燒瓶、手榴彈、火箭砲等）。</SkipDangerousWeapons_desc>
+  <SkipDangerousWeapons_title>略過危險武器</SkipDangerousWeapons_title>
+  <SkipEMPWeapons_desc>不自動裝備 EMP 武器，包括閒置時挑選武器（戰鬥中，角色只會在對抗機械族時自動裝備 EMP 武器）。</SkipEMPWeapons_desc>
+  <SkipEMPWeapons_title>略過 EMP 武器</SkipEMPWeapons_title>
+  <PreserveInventoryInCaravans_desc>旅隊返回時，將副武器保留在正確的物品欄中。（實驗性功能，由 XT-0xFF 實作）</PreserveInventoryInCaravans_desc>
+  <PreserveInventoryInCaravans_title>旅隊中保留副武器</PreserveInventoryInCaravans_title>
+  <HideSidearmsInCaravanDialogs_desc>在旅隊介面中隱藏副武器，以免不小心賣掉。（實驗性功能，由 XT-0xFF 實作）</HideSidearmsInCaravanDialogs_desc>
+  <HideSidearmsInCaravanDialogs_title>在旅隊介面中隱藏副武器</HideSidearmsInCaravanDialogs_title>
+  <ShowAlertsMissingSidearm_desc>當殖民者記得自己曾有某件副武器，但現在已不見且找不到替代品時，顯示警示。</ShowAlertsMissingSidearm_desc>
+  <ShowAlertsMissingSidearm_title>顯示遺失副武器警示</ShowAlertsMissingSidearm_title>
+  <SidearmsPlaySounds_desc>切換武器時播放音效。</SidearmsPlaySounds_desc>
+  <SidearmsPlaySounds_title>播放音效</SidearmsPlaySounds_title>
+  <ColonyMechSidearms_desc>讓殖民地機械體像殖民者一樣攜帶並切換副武器，包括副武器記憶、副武器按鈕和自動切換。帶有內建武器的機械體會被跳過，機械體也不會從倉庫取用副武器。已有的機械體在重新載入存檔後獲得副武器。關閉後，攜帶的武器會留在其物品欄中。</ColonyMechSidearms_desc>
+  <ColonyMechSidearms_title>殖民地機械體使用副武器</ColonyMechSidearms_title>
+  <ShowBrainscope_desc>顯示一個開發者工具按鈕，用來查看所選角色的內部狀態。</ShowBrainscope_desc>
+  <ShowBrainscope_title>顯示 Brainscope</ShowBrainscope_title>
+  <AllowBlockedWeaponUse_desc>允許使用通常受限的武器（例如羈絆武器、生物鎖武器，以及受「理念」職位限制的武器）- 參見 XKCD #1172</AllowBlockedWeaponUse_desc>
+  <AllowBlockedWeaponUse_title>允許使用受限武器</AllowBlockedWeaponUse_title>
+
+  <LimitCarryInfo_title>一律受角色的運送攜帶量限制</LimitCarryInfo_title>
+  <LimitModeAmount_title>副武器總量限制模式</LimitModeAmount_title>
+  <LimitModeAmountMelee_title>近戰副武器總量限制模式</LimitModeAmountMelee_title>
+  <LimitModeAmountRanged_title>遠程副武器總量限制模式</LimitModeAmountRanged_title>
+  <LimitModeAmount_desc>攜帶全部副武器的限制條件。</LimitModeAmount_desc>
+  <LimitModeAmountMelee_desc>攜帶全部近戰副武器的限制條件。</LimitModeAmountMelee_desc>
+  <LimitModeAmountRanged_desc>攜帶全部遠程副武器的限制條件。</LimitModeAmountRanged_desc>
+  <LimitModeSingle_title>單件副武器限制模式</LimitModeSingle_title>
+  <LimitModeSingleMelee_title>單件近戰副武器限制模式</LimitModeSingleMelee_title>
+  <LimitModeSingleRanged_title>單件遠程副武器限制模式</LimitModeSingleRanged_title>
+  <LimitModeSingle_desc>攜帶單件副武器的限制條件。</LimitModeSingle_desc>
+  <LimitModeSingleMelee_desc>攜帶單件近戰副武器的限制條件。</LimitModeSingleMelee_desc>
+  <LimitModeSingleRanged_desc>攜帶單件遠程副武器的限制條件。</LimitModeSingleRanged_desc>
+  <LimitModeAmountTotal_title>副武器總量限制模式</LimitModeAmountTotal_title>
+  <LimitModeAmountTotal_desc>攜帶全部副武器的限制條件。</LimitModeAmountTotal_desc>
+  <MaximumMassAmountAbsolute_desc>角色可攜帶的副武器總重量上限。</MaximumMassAmountAbsolute_desc>
+  <MaximumMassAmountAbsolute_title>最大重量（全部）</MaximumMassAmountAbsolute_title>
+  <MaximumMassAmountRelative_desc>角色可攜帶的副武器總重量上限，以其運送攜帶量的比例計算。</MaximumMassAmountRelative_desc>
+  <MaximumMassAmountRelative_title>最大重量（全部）</MaximumMassAmountRelative_title>
+  <MaximumMassSingleAbsolute_desc>角色可攜帶的單件副武器重量上限。</MaximumMassSingleAbsolute_desc>
+  <MaximumMassSingleAbsolute_title>最大重量（每件）</MaximumMassSingleAbsolute_title>
+  <MaximumMassSingleRelative_desc>角色可攜帶的單件副武器重量上限，以其運送攜帶量的比例計算。</MaximumMassSingleRelative_desc>
+  <MaximumMassSingleRelative_title>最大重量（每件）</MaximumMassSingleRelative_title>
+  <MaximumSlots_desc>角色可攜帶的副武器數量。</MaximumSlots_desc>
+  <MaximumSlots_title>槽位</MaximumSlots_title>
+  <RangedCombatAutoSwitchMaxWarmup_desc>攻擊的瞄準進度超過此門檻後，角色就不會中斷攻擊去切換副武器。</RangedCombatAutoSwitchMaxWarmup_desc>
+  <RangedCombatAutoSwitchMaxWarmup_title>最大瞄準進度百分比</RangedCombatAutoSwitchMaxWarmup_title>
+  <RangedCombatAutoSwitch_desc>進行遠程攻擊時，角色是否應切換為射程合適的遠程副武器？</RangedCombatAutoSwitch_desc>
+  <RangedCombatAutoSwitch_title>使用最佳遠程武器</RangedCombatAutoSwitch_title>
+  <SeparateModes_desc>近戰武器與遠程武器應共用限制，還是分開限制？</SeparateModes_desc>
+  <SeparateModes_title>分開近戰/遠程</SeparateModes_title>
+  <SpeedSelectionBiasMelee_desc>角色偏好選擇攻擊速度較快的武器的程度。</SpeedSelectionBiasMelee_desc>
+  <SpeedSelectionBiasMelee_title>速度偏好（近戰）</SpeedSelectionBiasMelee_title>
+  <SpeedSelectionBiasRanged_desc>角色偏好選擇瞄準時間較短的武器的程度。</SpeedSelectionBiasRanged_desc>
+  <SpeedSelectionBiasRanged_title>速度偏好（遠程）</SpeedSelectionBiasRanged_title>
+  <MaximumMassAmountRelative_hint>列表以標準運送攜帶量 35 kg 計算</MaximumMassAmountRelative_hint>
+  <SidearmSpawnChance_desc>任何帶著武器生成的角色同時攜帶副武器的機率。</SidearmSpawnChance_desc>
+  <SidearmSpawnChance_title>副武器生成機率</SidearmSpawnChance_title>
+  <SidearmSpawnChanceDropoff_desc>每多一件副武器，生成副武器的機率所降低的數值。</SidearmSpawnChanceDropoff_desc>
+  <SidearmSpawnChanceDropoff_title>額外生成機率降低</SidearmSpawnChanceDropoff_title>
+  <SidearmBudgetMultiplier_desc>副武器可值多少錢，以預設主武器的價值為基準。</SidearmBudgetMultiplier_desc>
+  <SidearmBudgetMultiplier_title>副武器預算倍率</SidearmBudgetMultiplier_title>
+  <SidearmBudgetDropoff_desc>每多一件副武器，預算所降低的數值。</SidearmBudgetDropoff_desc>
+  <SidearmBudgetDropoff_title>額外副武器預算降低</SidearmBudgetDropoff_title>
+  <ColonistDefaultWeaponMode_desc>玩家控制角色的預設武器偏好模式。</ColonistDefaultWeaponMode_desc>
+  <ColonistDefaultWeaponMode_title>殖民者預設武器模式</ColonistDefaultWeaponMode_title>
+  <NPCDefaultWeaponMode_desc>NPC 角色的預設武器偏好模式。</NPCDefaultWeaponMode_desc>
+  <NPCDefaultWeaponMode_title>NPC 預設武器模式</NPCDefaultWeaponMode_title>
+
+  <PrimaryWeaponMode_option_Ranged>遠程</PrimaryWeaponMode_option_Ranged>
+  <PrimaryWeaponMode_option_Melee>近戰</PrimaryWeaponMode_option_Melee>
+  <PrimaryWeaponMode_option_BySkill>依技能</PrimaryWeaponMode_option_BySkill>
+  <PrimaryWeaponMode_option_ByGenerated>依主武器</PrimaryWeaponMode_option_ByGenerated>
+  <LimitModeSingle_option_None>無限制</LimitModeSingle_option_None>
+  <LimitModeSingle_option_RelativeWeight>相對重量</LimitModeSingle_option_RelativeWeight>
+  <LimitModeSingle_option_AbsoluteWeight>絕對重量</LimitModeSingle_option_AbsoluteWeight>
+  <LimitModeSingle_option_Selection>指定武器</LimitModeSingle_option_Selection>
+  <LimitModeAmount_option_None>無限制</LimitModeAmount_option_None>
+  <LimitModeAmount_option_RelativeWeight>相對重量</LimitModeAmount_option_RelativeWeight>
+  <LimitModeAmount_option_AbsoluteWeight>絕對重量</LimitModeAmount_option_AbsoluteWeight>
+  <LimitModeAmount_option_Slots>槽位</LimitModeAmount_option_Slots>
+  <ActiveTab_option_Presets>預設方案</ActiveTab_option_Presets>
+  <ActiveTab_option_Automation>觸發條件</ActiveTab_option_Automation>
+  <ActiveTab_option_Allowances>限制</ActiveTab_option_Allowances>
+  <ActiveTab_option_Spawning>生成</ActiveTab_option_Spawning>
+  <ActiveTab_option_Misc>其他</ActiveTab_option_Misc>
+  <DropMode_option_Never>從不</DropMode_option_Never>
+  <DropMode_option_InDistress>遇險時</DropMode_option_InDistress>
+  <DropMode_option_InCombat>戰鬥中</DropMode_option_InCombat>
+  <DropMode_option_Always>總是</DropMode_option_Always>
+
+  <Fumbled>武器脫手！</Fumbled>
+  <Fumbled_dev>武器脫手！（{0}）</Fumbled_dev>
+
+  <PresetCustom_title>自訂</PresetCustom_title>
+  <PresetCustom_desc>自訂設定。做出任何變更時會自動選取。</PresetCustom_desc>
+  <Preset0_title>停用</Preset0_title>
+  <Preset0_desc>停用所有選項。適合作為只使用本模組少部分功能的設定基礎。</Preset0_desc>
+  <Preset1half_title>輕量</Preset1half_title>
+  <Preset1half_desc>允許攜帶一件輕型武器作為副武器。</Preset1half_desc>
+  <Preset1_title>僅限配備</Preset1_title>
+  <Preset1_desc>允許裝備副武器，但沒有其他功能。基本上就是方便的物品欄擴充。</Preset1_desc>
+  <Preset2_title>基本</Preset2_title>
+  <Preset2_desc>簡單的設定。角色可以使用幾件輕型武器，並會在適當的情況下嘗試使用。</Preset2_desc>
+  <Preset3_title>進階</Preset3_title>
+  <Preset3_desc>角色在選擇武器時更有創意，但仍不超出在危險的邊緣世界掙扎求生的普通人所能做到的範圍。</Preset3_desc>
+  <Preset4_title>過度武裝</Preset4_title>
+  <Preset4_desc>通通帶上！旋轉機槍？帶兩把！長矛？我背包裡有一整套收藏！</Preset4_desc>
+  <Preset5_title>格鬥狂模式</Preset5_title>
+  <Preset5_desc>所有人都攜帶近戰副武器。</Preset5_desc>
+
+  <SidearmPickupFail_NoFreeSpace>沒有空間</SidearmPickupFail_NoFreeSpace>
+  <SidearmPickupFail_TooHeavyForSidearmMelee>作為近戰副武器太重</SidearmPickupFail_TooHeavyForSidearmMelee>
+  <SidearmPickupFail_TooHeavyForSidearmRanged>作為遠程副武器太重</SidearmPickupFail_TooHeavyForSidearmRanged>
+  <SidearmPickupFail_TooHeavyForSidearm>作為副武器太重</SidearmPickupFail_TooHeavyForSidearm>
+  <SidearmPickupFail_SidearmsTooHeavyMelee>近戰配備過重</SidearmPickupFail_SidearmsTooHeavyMelee>
+  <SidearmPickupFail_SidearmsTooHeavyRanged>遠程配備過重</SidearmPickupFail_SidearmsTooHeavyRanged>
+  <SidearmPickupFail_SidearmsTooHeavyInTotal>配備過重</SidearmPickupFail_SidearmsTooHeavyInTotal>
+  <SidearmPickupFail_NotASidearm>不是副武器</SidearmPickupFail_NotASidearm>
+  <SidearmPickupFail_NotASidearmMelee>不是副武器</SidearmPickupFail_NotASidearmMelee>
+  <SidearmPickupFail_NotASidearmRanged>不是副武器</SidearmPickupFail_NotASidearmRanged>
+  <SidearmPickupFail_AllSlotsFull>槽位已滿</SidearmPickupFail_AllSlotsFull>
+  <SidearmPickupFail_MeleeSlotsFull>近戰槽位已滿</SidearmPickupFail_MeleeSlotsFull>
+  <SidearmPickupFail_RangedSlotsFull>遠程槽位已滿</SidearmPickupFail_RangedSlotsFull>
+  <SidearmPickupFail_NotAToolForPacifist>不是工具。{0}無法進行暴力相關行為。</SidearmPickupFail_NotAToolForPacifist>
+  <SidearmPickupFail_NotYetBladelinkBonded>尚未綁定</SidearmPickupFail_NotYetBladelinkBonded>
+  <SidearmPickupPass>沒有問題</SidearmPickupPass>
+
+  <AsSidearm>（作為副武器）</AsSidearm>
+  <AsTool>（作為工具）</AsTool>
+  <ConsideredSidearms>副武器</ConsideredSidearms>
+  <NotConsideredSidearms>非副武器</NotConsideredSidearms>
+
+  <DrawSidearm_gizmoTitle>副武器</DrawSidearm_gizmoTitle>
+  <DrawSidearm_gizmoTooltip>左鍵點擊武器可將其設為偏好武器或取出。
+右鍵點擊武器可將其丟下或清除偏好。</DrawSidearm_gizmoTooltip>
+
+  <SidearmPreference_Ranged>使用遠程武器。</SidearmPreference_Ranged>
+  <SidearmPreference_Skill>依自身技能或熱情使用武器。</SidearmPreference_Skill>
+  <SidearmPreference_Melee>使用近戰武器。</SidearmPreference_Melee>
+
+  <DrawSidearm_gizmoTooltipRanged>左鍵點擊將{0}設為預設遠程武器。
+右鍵點擊丟下{0}。</DrawSidearm_gizmoTooltipRanged>
+  <DrawSidearm_gizmoTooltipMelee>左鍵點擊將{0}設為偏好近戰武器。
+右鍵點擊丟下{0}。</DrawSidearm_gizmoTooltipMelee>
+  <DrawSidearm_gizmoTooltipRangedDefault>左鍵點擊強制使用{0}。
+右鍵點擊取消{0}的預設遠程武器設定。</DrawSidearm_gizmoTooltipRangedDefault>
+  <DrawSidearm_gizmoTooltipMeleePreferred>左鍵點擊強制使用{0}。
+右鍵點擊取消{0}的偏好近戰武器設定。</DrawSidearm_gizmoTooltipMeleePreferred>
+  <DrawSidearm_gizmoTooltipForced>右鍵點擊取消強制使用{0}。</DrawSidearm_gizmoTooltipForced>
+  <DrawSidearm_gizmoTooltipWhileDrafted>左鍵點擊在戰鬥結束前強制使用{0}。</DrawSidearm_gizmoTooltipWhileDrafted>
+  <DrawSidearm_gizmoTooltipForcedWhileDrafted>右鍵點擊取消強制使用{0}。</DrawSidearm_gizmoTooltipForcedWhileDrafted>
+  <DrawSidearm_gizmoTooltipMemory>右鍵點擊忘記{0}。</DrawSidearm_gizmoTooltipMemory>
+  <DrawSidearm_gizmoTooltipMemoryWhileDrafted>徵召時無法操作。</DrawSidearm_gizmoTooltipMemoryWhileDrafted>
+  <DrawSidearm_gizmoTooltipUnarmed>左鍵點擊將徒手戰鬥設為偏好的近戰選項。</DrawSidearm_gizmoTooltipUnarmed>
+  <DrawSidearm_gizmoTooltipUnarmedPreferred>左鍵點擊強制徒手戰鬥。
+右鍵點擊取消將徒手戰鬥設為偏好的近戰選項。</DrawSidearm_gizmoTooltipUnarmedPreferred>
+  <DrawSidearm_gizmoTooltipUnarmedForced>右鍵點擊取消強制徒手戰鬥。</DrawSidearm_gizmoTooltipUnarmedForced>
+  <DrawSidearm_gizmoTooltipUnarmedWhileDrafted>左鍵點擊在戰鬥結束前強制徒手戰鬥。</DrawSidearm_gizmoTooltipUnarmedWhileDrafted>
+  <DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>右鍵點擊取消強制徒手戰鬥。</DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>
+  <DrawSidearm_blocked>武器無法使用</DrawSidearm_blocked>
+
+  <Alert_MissingSidearm_label>殖民者遺失副武器</Alert_MissingSidearm_label>
+  <Alert_MissingSidearm_desc>這些殖民者遺失了一件或多件副武器：\n\n{0}</Alert_MissingSidearm_desc>
+
+  <Brainscope_PawnNull>角色為空</Brainscope_PawnNull>
+  <Brainscope_Idle>閒置：</Brainscope_Idle>
+  <Brainscope_Job>工作：</Brainscope_Job>
+  <Brainscope_LastJob>上個工作：</Brainscope_LastJob>
+  <Brainscope_JobDriver>JobDriver：</Brainscope_JobDriver>
+  <Brainscope_DefaultRanged>預設遠程：</Brainscope_DefaultRanged>
+  <Brainscope_PreferredMelee>偏好近戰：</Brainscope_PreferredMelee>
+  <Brainscope_Forced>強制：</Brainscope_Forced>
+  <Brainscope_NoneYet>尚無</Brainscope_NoneYet>
+
+</LanguageData>

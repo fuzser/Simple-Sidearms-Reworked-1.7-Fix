@@ -1,0 +1,224 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <FirstTimeSettingsWarning>Simple Sidearms를 처음 실행하셨나요?
+
+이 아이콘은 모드 설정이 아직 구성되지 않았다는 표시입니다. 설정 메뉴를 처음 열면 사라집니다.
+
+클릭하면 지금 설정으로 이동합니다.</FirstTimeSettingsWarning>
+
+  <ActiveTab_desc></ActiveTab_desc>
+  <ActiveTab_title>설정 탭</ActiveTab_title>
+  <ToolAutoSwitch_desc>현재 작업에 능력치 보너스를 주는 도구/무기로 자동 전환합니까?</ToolAutoSwitch_desc>
+  <ToolAutoSwitch_title>도구 자동 전환</ToolAutoSwitch_title>
+  <OptimalMelee_desc>근접 초당 피해량이 더 높은 근접 무기로 자동 전환합니까?</OptimalMelee_desc>
+  <OptimalMelee_title>최적의 근접 무기 사용</OptimalMelee_title>
+  <CQCAutoSwitch_desc>근접 공격을 받으면 근접 보조 무기로 전환합니까?</CQCAutoSwitch_desc>
+  <CQCAutoSwitch_title>근접전 자동 전환</CQCAutoSwitch_title>
+  <CQCTargetOnly_desc>현재 공격 대상의 공격에만 반응합니까?</CQCTargetOnly_desc>
+  <CQCTargetOnly_title>대상이 공격할 때만 전환</CQCTargetOnly_title>
+
+  <DropMode_desc>어떤 상황에서 무기를 소지품에 넣지 못하고 놓쳐서 떨어뜨릴 수 있습니까?</DropMode_desc>
+  <DropMode_title>무기를 놓치는 조건</DropMode_title>
+  <FumbleRecoveryChance_title>무기를 놓치지 않을 확률</FumbleRecoveryChance_title>
+  <FumbleRecoveryChance_hint>세로축은 무기를 놓치지 않을 확률입니다
+가로축은 격투 또는 사격 기술 중 더 높은 쪽입니다</FumbleRecoveryChance_hint>
+  <SS_CurveAddPoint>[{0} - {1}] 지점 추가</SS_CurveAddPoint>
+  <SS_CurveMovePoint>[{0} - {1}] 지점을 [{2} - {3}](으)로 이동</SS_CurveMovePoint>
+  <SS_CurveRemovePoint>[{0} - {1}] 지점 제거</SS_CurveRemovePoint>
+
+  <ReEquipOutOfCombat_desc>무기를 떨어뜨린 뒤, 전투가 끝나고 당장의 위험에서 벗어나면 자동으로 다시 착용합니다.</ReEquipOutOfCombat_desc>
+  <ReEquipOutOfCombat_title>떨어뜨린 무기 다시 착용</ReEquipOutOfCombat_title>
+  <ReEquipBest_desc>자동 재착용 시 가장 가까운 무기 대신 사용 가능한 가장 좋은 무기를 찾습니다.</ReEquipBest_desc>
+  <ReEquipBest_title>가장 좋은 무기 다시 착용</ReEquipBest_title>
+  <ReEquipInCombat_desc>전투 중이라도 직접 싸우고 있지 않을 때는 무기를 자동으로 다시 착용합니다.</ReEquipInCombat_desc>
+  <ReEquipInCombat_title>전투 중 다시 착용</ReEquipInCombat_title>
+
+  <SkipDangerousWeapons_desc>위험한 무기(화염병, 파편 수류탄, 로켓 발사기 등)는 자동으로 착용하지 않습니다.</SkipDangerousWeapons_desc>
+  <SkipDangerousWeapons_title>위험한 무기 제외</SkipDangerousWeapons_title>
+  <SkipEMPWeapons_desc>EMP 무기는 평상시 무기 선택을 포함해 자동으로 착용하지 않습니다. (전투 중에는 메카노이드를 상대할 때만 EMP 무기를 자동으로 착용합니다.)</SkipEMPWeapons_desc>
+  <SkipEMPWeapons_title>EMP 무기 제외</SkipEMPWeapons_title>
+
+  <PreserveInventoryInCaravans_desc>상단에서 돌아올 때 보조 무기를 올바른 소지품에 유지합니다. (실험적 기능, XT-0xFF 구현)</PreserveInventoryInCaravans_desc>
+  <PreserveInventoryInCaravans_title>상단 이동 중 보조 무기 유지</PreserveInventoryInCaravans_title>
+
+  <HideSidearmsInCaravanDialogs_desc>실수로 팔지 않도록 상단 창에서 보조 무기를 숨깁니다. (실험적 기능, XT-0xFF 구현)</HideSidearmsInCaravanDialogs_desc>
+  <HideSidearmsInCaravanDialogs_title>상단 창에서 보조 무기 숨기기</HideSidearmsInCaravanDialogs_title>
+
+  <ShowAlertsMissingSidearm_desc>가지고 있던 보조 무기를 잃어버렸는데 대체할 무기를 찾지 못한 정착민이 있으면 알림을 표시합니다.</ShowAlertsMissingSidearm_desc>
+  <ShowAlertsMissingSidearm_title>보조 무기 분실 알림 표시</ShowAlertsMissingSidearm_title>
+
+  <SidearmsPlaySounds_desc>무기를 바꿀 때 소리를 재생합니다.</SidearmsPlaySounds_desc>
+  <SidearmsPlaySounds_title>소리 재생</SidearmsPlaySounds_title>
+  <ColonyMechSidearms_desc>정착지 메카노이드가 정착민처럼 보조 무기를 들고 바꿀 수 있게 합니다. 보조 무기 기억, 보조 무기 버튼, 자동 교체가 적용됩니다. 무기가 내장된 메카노이드는 제외되며, 메카노이드는 창고에서 보조 무기를 가져오지 않습니다. 이미 있는 메카노이드는 저장 파일을 다시 불러온 뒤 보조 무기를 쓸 수 있습니다. 끄면 들고 있던 무기는 소지품에 남습니다.</ColonyMechSidearms_desc>
+  <ColonyMechSidearms_title>정착지 메카노이드의 보조 무기</ColonyMechSidearms_title>
+
+  <ShowBrainscope_desc>선택한 캐릭터의 내부 상태를 보여주는 개발자 도구 기즈모를 표시합니다.</ShowBrainscope_desc>
+  <ShowBrainscope_title>Brainscope 표시</ShowBrainscope_title>
+
+  <AllowBlockedWeaponUse_desc>원래는 사용할 수 없는 무기(영혼무기, 생체인증 무기, 사상 지위 전용 무기 등)의 사용을 허용합니다. XKCD #1172 참고</AllowBlockedWeaponUse_desc>
+  <AllowBlockedWeaponUse_title>사용 불가 무기 허용</AllowBlockedWeaponUse_title>
+
+  <LimitCarryInfo_title>항상 운반 수량에 따라 제한됩니다</LimitCarryInfo_title>
+
+  <LimitModeAmount_title>전체 보조 무기 제한 방식</LimitModeAmount_title>
+  <LimitModeAmountMelee_title>전체 근접 보조 무기 제한 방식</LimitModeAmountMelee_title>
+  <LimitModeAmountRanged_title>전체 원거리 보조 무기 제한 방식</LimitModeAmountRanged_title>
+  <LimitModeAmount_desc>모든 보조 무기에 적용할 제한입니다.</LimitModeAmount_desc>
+  <LimitModeAmountMelee_desc>모든 근접 보조 무기에 적용할 제한입니다.</LimitModeAmountMelee_desc>
+  <LimitModeAmountRanged_desc>모든 원거리 보조 무기에 적용할 제한입니다.</LimitModeAmountRanged_desc>
+  <LimitModeSingle_title>개별 보조 무기 제한 방식</LimitModeSingle_title>
+  <LimitModeSingleMelee_title>개별 근접 보조 무기 제한 방식</LimitModeSingleMelee_title>
+  <LimitModeSingleRanged_title>개별 원거리 보조 무기 제한 방식</LimitModeSingleRanged_title>
+  <LimitModeSingle_desc>보조 무기 하나하나에 적용할 제한입니다.</LimitModeSingle_desc>
+  <LimitModeSingleMelee_desc>근접 보조 무기 하나하나에 적용할 제한입니다.</LimitModeSingleMelee_desc>
+  <LimitModeSingleRanged_desc>원거리 보조 무기 하나하나에 적용할 제한입니다.</LimitModeSingleRanged_desc>
+
+  <LimitModeAmountTotal_title>전체 보조 무기 제한 방식</LimitModeAmountTotal_title>
+  <LimitModeAmountTotal_desc>모든 보조 무기에 적용할 제한입니다.</LimitModeAmountTotal_desc>
+
+  <MaximumMassAmountAbsolute_desc>캐릭터가 지닐 수 있는 보조 무기의 최대 총 질량입니다.</MaximumMassAmountAbsolute_desc>
+  <MaximumMassAmountAbsolute_title>보조 무기 최대 질량</MaximumMassAmountAbsolute_title>
+  <MaximumMassAmountRelative_desc>캐릭터가 지닐 수 있는 보조 무기의 최대 총 질량을 운반 수량에 대한 비율로 나타냅니다.</MaximumMassAmountRelative_desc>
+  <MaximumMassAmountRelative_title>보조 무기 최대 질량</MaximumMassAmountRelative_title>
+  <MaximumMassSingleAbsolute_desc>캐릭터가 지닐 수 있는 보조 무기 하나의 최대 질량입니다.</MaximumMassSingleAbsolute_desc>
+  <MaximumMassSingleAbsolute_title>보조 무기당 최대 질량</MaximumMassSingleAbsolute_title>
+  <MaximumMassSingleRelative_desc>캐릭터가 지닐 수 있는 보조 무기 하나의 최대 질량을 운반 수량에 대한 비율로 나타냅니다.</MaximumMassSingleRelative_desc>
+  <MaximumMassSingleRelative_title>보조 무기당 최대 질량</MaximumMassSingleRelative_title>
+  <MaximumSlots_desc>캐릭터가 지닐 수 있는 보조 무기의 개수입니다.</MaximumSlots_desc>
+  <MaximumSlots_title>슬롯</MaximumSlots_title>
+  <RangedCombatAutoSwitchMaxWarmup_desc>조준이 이 비율 이상 진행되면 공격을 중단하고 보조 무기로 바꾸지 않습니다.</RangedCombatAutoSwitchMaxWarmup_desc>
+  <RangedCombatAutoSwitchMaxWarmup_title>최대 조준 진행률</RangedCombatAutoSwitchMaxWarmup_title>
+  <RangedCombatAutoSwitch_desc>원거리 공격 시 사거리에 알맞은 원거리 보조 무기로 전환합니까?</RangedCombatAutoSwitch_desc>
+  <RangedCombatAutoSwitch_title>최적의 원거리 무기 사용</RangedCombatAutoSwitch_title>
+  <SeparateModes_desc>근접 무기와 원거리 무기의 제한을 공유합니까, 따로 둡니까?</SeparateModes_desc>
+  <SeparateModes_title>근접/원거리 분리</SeparateModes_title>
+  <SpeedSelectionBiasMelee_desc>공격 속도가 빠른 무기를 고르는 경향입니다.</SpeedSelectionBiasMelee_desc>
+  <SpeedSelectionBiasMelee_title>속도 선호도 (근접)</SpeedSelectionBiasMelee_title>
+  <SpeedSelectionBiasRanged_desc>조준 시간이 짧은 무기를 고르는 경향입니다.</SpeedSelectionBiasRanged_desc>
+  <SpeedSelectionBiasRanged_title>속도 선호도 (원거리)</SpeedSelectionBiasRanged_title>
+  <MaximumMassAmountRelative_hint>목록은 표준 운반 수량 35 kg을 기준으로 합니다</MaximumMassAmountRelative_hint>
+
+  <SidearmSpawnChance_desc>무기를 가지고 생성되는 캐릭터가 보조 무기도 가질 확률입니다.</SidearmSpawnChance_desc>
+  <SidearmSpawnChance_title>보조 무기 생성 확률</SidearmSpawnChance_title>
+  <SidearmSpawnChanceDropoff_desc>보조 무기가 하나 늘어날 때마다 다음 보조 무기의 생성 확률이 줄어드는 양입니다.</SidearmSpawnChanceDropoff_desc>
+  <SidearmSpawnChanceDropoff_title>추가 생성 확률 감소</SidearmSpawnChanceDropoff_title>
+  <SidearmBudgetMultiplier_desc>기본 주무기의 가치를 기준으로 보조 무기에 쓸 수 있는 금액입니다.</SidearmBudgetMultiplier_desc>
+  <SidearmBudgetMultiplier_title>보조 무기 예산 배수</SidearmBudgetMultiplier_title>
+  <SidearmBudgetDropoff_desc>보조 무기가 하나 늘어날 때마다 예산이 줄어드는 양입니다.</SidearmBudgetDropoff_desc>
+  <SidearmBudgetDropoff_title>추가 보조 무기 예산 감소</SidearmBudgetDropoff_title>
+  <ColonistDefaultWeaponMode_desc>플레이어가 조종하는 정착민의 기본 무기 선호 방식입니다.</ColonistDefaultWeaponMode_desc>
+  <ColonistDefaultWeaponMode_title>정착민 기본 무기 방식</ColonistDefaultWeaponMode_title>
+  <NPCDefaultWeaponMode_desc>NPC의 기본 무기 선호 방식입니다.</NPCDefaultWeaponMode_desc>
+  <NPCDefaultWeaponMode_title>NPC 기본 무기 방식</NPCDefaultWeaponMode_title>
+
+  <PrimaryWeaponMode_option_Ranged>원거리</PrimaryWeaponMode_option_Ranged>
+  <PrimaryWeaponMode_option_Melee>근접</PrimaryWeaponMode_option_Melee>
+  <PrimaryWeaponMode_option_BySkill>기술에 따라</PrimaryWeaponMode_option_BySkill>
+  <PrimaryWeaponMode_option_ByGenerated>주무기에 따라</PrimaryWeaponMode_option_ByGenerated>
+
+  <LimitModeSingle_option_None>제한 없음</LimitModeSingle_option_None>
+  <LimitModeSingle_option_RelativeWeight>질량 비율</LimitModeSingle_option_RelativeWeight>
+  <LimitModeSingle_option_AbsoluteWeight>질량 고정값</LimitModeSingle_option_AbsoluteWeight>
+  <LimitModeSingle_option_Selection>특정 무기</LimitModeSingle_option_Selection>
+
+  <LimitModeAmount_option_None>제한 없음</LimitModeAmount_option_None>
+  <LimitModeAmount_option_RelativeWeight>질량 비율</LimitModeAmount_option_RelativeWeight>
+  <LimitModeAmount_option_AbsoluteWeight>질량 고정값</LimitModeAmount_option_AbsoluteWeight>
+  <LimitModeAmount_option_Slots>슬롯</LimitModeAmount_option_Slots>
+
+  <ActiveTab_option_Presets>프리셋</ActiveTab_option_Presets>
+  <ActiveTab_option_Automation>자동 전환</ActiveTab_option_Automation>
+  <ActiveTab_option_Allowances>제한</ActiveTab_option_Allowances>
+  <ActiveTab_option_Spawning>생성</ActiveTab_option_Spawning>
+  <ActiveTab_option_Misc>기타</ActiveTab_option_Misc>
+
+  <DropMode_option_Never>안 함</DropMode_option_Never>
+  <DropMode_option_InDistress>위기 상황</DropMode_option_InDistress>
+  <DropMode_option_InCombat>전투 중</DropMode_option_InCombat>
+  <DropMode_option_Always>항상</DropMode_option_Always>
+
+  <Fumbled>놓쳤다!</Fumbled>
+  <Fumbled_dev>놓쳤다! ({0})</Fumbled_dev>
+
+  <PresetCustom_title>사용자 지정</PresetCustom_title>
+  <PresetCustom_desc>사용자 지정 설정입니다. 설정을 바꾸면 자동으로 선택됩니다.</PresetCustom_desc>
+  <Preset0_title>비활성화</Preset0_title>
+  <Preset0_desc>모든 옵션을 끕니다. 모드 기능의 일부만 쓰는 구성을 만들 때 좋은 출발점입니다.</Preset0_desc>
+  <Preset1half_title>라이트</Preset1half_title>
+  <Preset1half_desc>가벼운 무기 하나만 보조 무기로 허용합니다.</Preset1half_desc>
+  <Preset1_title>장비 구성만</Preset1_title>
+  <Preset1_desc>보조 무기 착용만 허용하고 나머지는 모두 끕니다. 사실상 편리한 소지품 확장입니다.</Preset1_desc>
+  <Preset2_title>기본</Preset2_title>
+  <Preset2_desc>간단한 구성입니다. 정착민이 가벼운 무기 몇 개를 지니고 알맞은 상황에 사용하려 합니다.</Preset2_desc>
+  <Preset3_title>고급</Preset3_title>
+  <Preset3_desc>정착민이 무기를 더 창의적으로 고르지만, 위험한 변방계에서 살아남으려는 평범한 사람에게 기대할 만한 범위를 벗어나지는 않습니다.</Preset3_desc>
+  <Preset4_title>과잉</Preset4_title>
+  <Preset4_desc>전부 챙겨! 미니건? 두 개 챙겨! 창? 배낭에 한가득 있다고!</Preset4_desc>
+  <Preset5_title>싸움꾼 모드</Preset5_title>
+  <Preset5_desc>모두에게 근접 보조 무기를.</Preset5_desc>
+
+  <SidearmPickupFail_NoFreeSpace>남은 공간 없음</SidearmPickupFail_NoFreeSpace>
+  <SidearmPickupFail_TooHeavyForSidearmMelee>근접 보조 무기로 쓰기에는 너무 무거움</SidearmPickupFail_TooHeavyForSidearmMelee>
+  <SidearmPickupFail_TooHeavyForSidearmRanged>원거리 보조 무기로 쓰기에는 너무 무거움</SidearmPickupFail_TooHeavyForSidearmRanged>
+  <SidearmPickupFail_TooHeavyForSidearm>보조 무기로 쓰기에는 너무 무거움</SidearmPickupFail_TooHeavyForSidearm>
+  <SidearmPickupFail_SidearmsTooHeavyMelee>근접 장비 구성이 너무 무거움</SidearmPickupFail_SidearmsTooHeavyMelee>
+  <SidearmPickupFail_SidearmsTooHeavyRanged>원거리 장비 구성이 너무 무거움</SidearmPickupFail_SidearmsTooHeavyRanged>
+  <SidearmPickupFail_SidearmsTooHeavyInTotal>장비 구성이 너무 무거움</SidearmPickupFail_SidearmsTooHeavyInTotal>
+  <SidearmPickupFail_NotASidearm>보조 무기 아님</SidearmPickupFail_NotASidearm>
+  <SidearmPickupFail_NotASidearmMelee>보조 무기 아님</SidearmPickupFail_NotASidearmMelee>
+  <SidearmPickupFail_NotASidearmRanged>보조 무기 아님</SidearmPickupFail_NotASidearmRanged>
+  <SidearmPickupFail_AllSlotsFull>슬롯 가득 참</SidearmPickupFail_AllSlotsFull>
+  <SidearmPickupFail_MeleeSlotsFull>근접 슬롯 가득 참</SidearmPickupFail_MeleeSlotsFull>
+  <SidearmPickupFail_RangedSlotsFull>원거리 슬롯 가득 참</SidearmPickupFail_RangedSlotsFull>
+  <SidearmPickupFail_NotAToolForPacifist>도구가 아닙니다. {0}(은)는 싸울 수 없습니다.</SidearmPickupFail_NotAToolForPacifist>
+  <SidearmPickupFail_NotYetBladelinkBonded>아직 결속되지 않음</SidearmPickupFail_NotYetBladelinkBonded>
+  <SidearmPickupPass>문제 없음</SidearmPickupPass>
+  <AsSidearm> (보조 무기)</AsSidearm>
+  <AsTool> (도구)</AsTool>
+
+  <ConsideredSidearms>보조 무기</ConsideredSidearms>
+  <NotConsideredSidearms>보조 무기 아님</NotConsideredSidearms>
+
+  <DrawSidearm_gizmoTitle>보조 무기</DrawSidearm_gizmoTitle>
+  <DrawSidearm_gizmoTooltip>무기를 왼쪽 클릭하면 선호 무기로 설정하거나 꺼내 듭니다.
+무기를 오른쪽 클릭하면 떨어뜨리거나 선호 설정을 해제합니다.</DrawSidearm_gizmoTooltip>
+  <SidearmPreference_Ranged>원거리 무기를 사용합니다.</SidearmPreference_Ranged>
+  <SidearmPreference_Skill>자신의 기술이나 열정에 따라 무기를 사용합니다.</SidearmPreference_Skill>
+  <SidearmPreference_Melee>근접 무기를 사용합니다.</SidearmPreference_Melee>
+  <DrawSidearm_gizmoTooltipRanged>왼쪽 클릭: {0}(을)를 기본 원거리 무기로 설정합니다.
+오른쪽 클릭: {0}(을)를 떨어뜨립니다.</DrawSidearm_gizmoTooltipRanged>
+  <DrawSidearm_gizmoTooltipMelee>왼쪽 클릭: {0}(을)를 선호 근접 무기로 설정합니다.
+오른쪽 클릭: {0}(을)를 떨어뜨립니다.</DrawSidearm_gizmoTooltipMelee>
+  <DrawSidearm_gizmoTooltipRangedDefault>왼쪽 클릭: {0}(을)를 강제로 사용합니다.
+오른쪽 클릭: {0}의 기본 원거리 무기 설정을 해제합니다.</DrawSidearm_gizmoTooltipRangedDefault>
+  <DrawSidearm_gizmoTooltipMeleePreferred>왼쪽 클릭: {0}(을)를 강제로 사용합니다.
+오른쪽 클릭: {0}의 선호 근접 무기 설정을 해제합니다.</DrawSidearm_gizmoTooltipMeleePreferred>
+  <DrawSidearm_gizmoTooltipForced>오른쪽 클릭: {0}의 강제 사용을 해제합니다.</DrawSidearm_gizmoTooltipForced>
+  <DrawSidearm_gizmoTooltipWhileDrafted>왼쪽 클릭: 전투가 끝날 때까지 {0}(을)를 강제로 사용합니다.</DrawSidearm_gizmoTooltipWhileDrafted>
+  <DrawSidearm_gizmoTooltipForcedWhileDrafted>오른쪽 클릭: {0}의 강제 사용을 해제합니다.</DrawSidearm_gizmoTooltipForcedWhileDrafted>
+  <DrawSidearm_gizmoTooltipMemory>오른쪽 클릭: {0}(을)를 잊습니다.</DrawSidearm_gizmoTooltipMemory>
+  <DrawSidearm_gizmoTooltipMemoryWhileDrafted>소집 중에는 조작할 수 없습니다.</DrawSidearm_gizmoTooltipMemoryWhileDrafted>
+  <DrawSidearm_gizmoTooltipUnarmed>왼쪽 클릭: 맨손 전투를 선호 근접 방식으로 설정합니다.</DrawSidearm_gizmoTooltipUnarmed>
+  <DrawSidearm_gizmoTooltipUnarmedPreferred>왼쪽 클릭: 맨손 전투를 강제합니다.
+오른쪽 클릭: 맨손 전투의 선호 근접 방식 설정을 해제합니다.</DrawSidearm_gizmoTooltipUnarmedPreferred>
+  <DrawSidearm_gizmoTooltipUnarmedForced>오른쪽 클릭: 맨손 전투 강제를 해제합니다.</DrawSidearm_gizmoTooltipUnarmedForced>
+  <DrawSidearm_gizmoTooltipUnarmedWhileDrafted>왼쪽 클릭: 전투가 끝날 때까지 맨손 전투를 강제합니다.</DrawSidearm_gizmoTooltipUnarmedWhileDrafted>
+  <DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>오른쪽 클릭: 맨손 전투 강제를 해제합니다.</DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>
+  <DrawSidearm_blocked>사용할 수 없는 무기</DrawSidearm_blocked>
+
+  <Alert_MissingSidearm_label>정착민 보조 무기 분실</Alert_MissingSidearm_label>
+
+  <Alert_MissingSidearm_desc>다음 정착민들이 보조 무기를 하나 이상 잃어버렸습니다:\n\n{0}</Alert_MissingSidearm_desc>
+
+  <Brainscope_PawnNull>캐릭터가 null입니다</Brainscope_PawnNull>
+  <Brainscope_Idle>대기 중:</Brainscope_Idle>
+  <Brainscope_Job>작업:</Brainscope_Job>
+  <Brainscope_LastJob>이전 작업:</Brainscope_LastJob>
+  <Brainscope_JobDriver>JobDriver:</Brainscope_JobDriver>
+  <Brainscope_DefaultRanged>기본 원거리:</Brainscope_DefaultRanged>
+  <Brainscope_PreferredMelee>선호 근접:</Brainscope_PreferredMelee>
+  <Brainscope_Forced>강제:</Brainscope_Forced>
+  <Brainscope_NoneYet>아직 없음</Brainscope_NoneYet>
+
+</LanguageData>
