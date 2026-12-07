@@ -2,7 +2,7 @@
 <ModMetaData>
   <name>Simple Sidearms - Reworked - 1.7 Fix (Continued) — Original by PeteTimesSix; Reworked by Dreadarm</name>
   <author>WorldLeader</author>
-  <packageId>Dreadarm.SimpleSidearms</packageId>
+  <packageId>worldleader.simplesidearmsreworked</packageId>
   <modVersion>1.6.1-fix.2</modVersion>
   <url>https://github.com/fuzser/Simple-Sidearms-Reworked-1.7-Fix</url>
   <supportedVersions>
@@ -19,6 +19,7 @@
     <li>brrainz.harmony</li>
   </loadAfter>
   <incompatibleWith>
+    <li>Dreadarm.SimpleSidearms</li>
     <li>PeteTimesSix.SimpleSidearms</li>
   </incompatibleWith>
   <description>English
