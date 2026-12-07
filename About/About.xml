@@ -19,7 +19,6 @@
     <li>brrainz.harmony</li>
   </loadAfter>
   <incompatibleWith>
-    <li>Dreadarm.SimpleSidearms</li>
     <li>PeteTimesSix.SimpleSidearms</li>
   </incompatibleWith>
   <description>English
